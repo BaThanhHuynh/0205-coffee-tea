@@ -15,11 +15,11 @@ export interface MasterpieceMarqueeProps {
 }
 
 const DEFAULT_SEGMENTS: MarqueeSegment[] = [
-  { text: "Tất cả", className: "text-[#160D08]" },
+  { text: "Tất cả", className: "text-[#1D120C]" },
   { text: "tạo nên", className: "text-[#D4500A] inline-block translate-y-1" },
-  { text: "một", className: "text-[#160D08]" },
-  { text: "kiệt tác", className: "text-[#986231] inline-block -translate-y-1" },
-  { text: "dành riêng", className: "text-[#160D08]" },
+  { text: "một", className: "text-[#1D120C]" },
+  { text: "kiệt tác", className: "text-[#B57F4A] inline-block -translate-y-1" },
+  { text: "dành riêng", className: "text-[#1D120C]" },
   { text: "cho bạn", className: "text-[#D4500A] inline-block translate-y-1" },
 ];
 
@@ -36,7 +36,7 @@ export default function MasterpieceMarquee({
   return (
     <section
       aria-label={ariaLabel}
-      className={`relative z-20 overflow-hidden bg-[#EADFCB] border-t border-b border-[rgba(28,16,10,0.1)] select-none pointer-events-none ${
+      className={`relative z-20 overflow-hidden bg-[#F4EFE6] border-t border-b border-[rgba(36,22,15,0.08)] select-none pointer-events-none ${
         isLarge ? "py-16 sm:py-24 lg:py-28" : "py-10 sm:py-14"
       }`}
     >
@@ -45,14 +45,14 @@ export default function MasterpieceMarquee({
         className="pointer-events-none absolute inset-y-0 left-0 w-12 sm:w-24 z-10"
         style={{
           background:
-            "linear-gradient(to right, #EADFCB 0%, rgba(234,223,203,0) 100%)",
+            "linear-gradient(to right, #F4EFE6 0%, rgba(244,239,230,0) 100%)",
         }}
       />
       <div
         className="pointer-events-none absolute inset-y-0 right-0 w-12 sm:w-24 z-10"
         style={{
           background:
-            "linear-gradient(to left, #EADFCB 0%, rgba(234,223,203,0) 100%)",
+            "linear-gradient(to left, #F4EFE6 0%, rgba(244,239,230,0) 100%)",
         }}
       />
 

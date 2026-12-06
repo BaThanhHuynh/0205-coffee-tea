@@ -58,8 +58,8 @@ export default function MenuPageClient() {
             onMouseEnter={() => setHoveredMenuId(item.id)}
             className={`rounded-2xl border p-4 sm:p-6 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-6 transition-colors duration-300 cursor-default ${
               isHovered
-                ? "bg-[#F3EBDD] border-[#986231]/60 shadow-[0_12px_34px_rgba(28,16,10,0.08)]"
-                : "bg-[#F3EBDD]/72 border-[rgba(28,16,10,0.1)]"
+                ? "bg-[#FAF7F2] border-[#B57F4A]/55 shadow-[0_12px_34px_rgba(36,22,15,0.06)]"
+                : "bg-[#FAF7F2]/65 border-[rgba(36,22,15,0.08)]"
             }`}
           >
             <div className="flex justify-center sm:block shrink-0 pt-1 sm:pt-0">
@@ -78,20 +78,20 @@ export default function MenuPageClient() {
                   >
                     {item.badge}
                   </span>
-                  <span className="text-base font-medium text-[#855326] tabular-nums shrink-0">
+                  <span className="text-base font-medium text-[#B57F4A] tabular-nums shrink-0">
                     {item.price}
                   </span>
                 </div>
-                <h2 className="font-editorial font-bold text-[22px] sm:text-2xl italic text-[#1C100A] leading-snug">
+                <h2 className="font-editorial font-bold text-[22px] sm:text-2xl italic text-[#24160F] leading-snug">
                   {item.name}
                 </h2>
               </div>
 
-              <p className="text-xs text-[#594234] leading-relaxed">
+              <p className="text-xs text-[#6E5647] leading-relaxed">
                 {item.subtitle}
               </p>
 
-              <div className="pt-2.5 border-t border-[rgba(28,16,10,0.08)] flex items-start sm:items-center justify-between gap-3 text-xs text-[#594234]/90">
+              <div className="pt-2.5 border-t border-[rgba(36,22,15,0.06)] flex items-start sm:items-center justify-between gap-3 text-xs text-[#6E5647]/90">
                 <span className="sm:line-clamp-2 leading-relaxed">
                   {item.notes}
                 </span>
@@ -107,7 +107,7 @@ export default function MenuPageClient() {
   );
 
   return (
-    <div className="relative min-h-screen bg-[#EADFCB] text-[#1C100A] flex flex-col">
+    <div className="relative min-h-screen bg-[#F4EFE6] text-[#24160F] flex flex-col">
       <SiteHeader onOpenBooking={() => setBookingOpen(true)} />
       <IllustratedParchmentBackdrop />
 
@@ -120,7 +120,7 @@ export default function MenuPageClient() {
           >
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#594234] hover:text-[#1C100A] transition-colors"
+              className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#6E5647] hover:text-[#24160F] transition-colors"
             >
               <ArrowLeft className="w-3.5 h-3.5" strokeWidth={1.3} />
               <span>Quay lại trang chủ 0205</span>
@@ -131,13 +131,13 @@ export default function MenuPageClient() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-[rgba(28,16,10,0.12)] pb-8"
+            className="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-[rgba(36,22,15,0.1)] pb-8"
           >
             <div className="space-y-3 max-w-[58ch]">
-              <h1 className="font-editorial font-bold italic text-4xl sm:text-5xl leading-[1.1] text-[#1C100A]">
+              <h1 className="font-editorial font-bold italic text-4xl sm:text-5xl leading-[1.1] text-[#24160F]">
                 Mời Bạn Chạm Vị Hai Miền
               </h1>
-              <p className="text-base leading-[1.8] text-[#594234] font-light">
+              <p className="text-base leading-[1.8] text-[#6E5647] font-light">
                 Từ cà phê phin rang mộc giữ trọn độ đậm đà qua các dòng phin sữa
                 đá, bạc xỉu, sữa tươi, đen không đường đến những ly trà thanh
                 nhiệt dịu mát — hoa cúc, sen Trà Vinh, atiso đỏ, bí đao lá dứa
@@ -152,7 +152,7 @@ export default function MenuPageClient() {
                 whileHover={{ scale: 1.03 }}
                 whileTap={{ scale: 0.97 }}
                 transition={{ type: "spring", stiffness: 400, damping: 24 }}
-                className="inline-flex items-center gap-2.5 rounded-full bg-[#1C100A] text-[#FAF7F2] px-7 py-3.5 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#2C1B12] transition-colors cursor-pointer"
+                className="inline-flex items-center gap-2.5 rounded-full bg-[#24160F] text-[#FAF7F2] px-7 py-3.5 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#3A251A] transition-colors cursor-pointer"
               >
                 <span>Đặt Bàn Ngay</span>
                 <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={1.25} />
@@ -182,7 +182,7 @@ export default function MenuPageClient() {
                   className={`relative rounded-full px-3.5 sm:px-5 py-1.5 sm:py-2 text-[11px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.16em] font-medium transition-colors cursor-pointer border ${
                     active
                       ? "text-[#FAF7F2] border-transparent"
-                      : "bg-[#F3EBDD]/85 text-[#594234] border-[rgba(28,16,10,0.14)] hover:border-[#986231] hover:text-[#1C100A]"
+                      : "bg-[#FAF7F2]/80 text-[#6E5647] border-[rgba(36,22,15,0.12)] hover:border-[#B57F4A] hover:text-[#24160F]"
                   }`}
                 >
                   {active && (
@@ -193,7 +193,7 @@ export default function MenuPageClient() {
                         stiffness: 420,
                         damping: 32,
                       }}
-                      className="absolute inset-0 rounded-full bg-[#1C100A]"
+                      className="absolute inset-0 rounded-full bg-[#24160F]"
                       aria-hidden="true"
                     />
                   )}
@@ -212,17 +212,17 @@ export default function MenuPageClient() {
                 transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
                 className="space-y-5"
               >
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4 border-b border-[rgba(28,16,10,0.1)] pb-3">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4 border-b border-[rgba(36,22,15,0.08)] pb-3">
                   <div className="inline-flex items-center gap-2.5">
                     <Coffee
-                      className="w-4 h-4 text-[#986231] shrink-0"
+                      className="w-4 h-4 text-[#B57F4A] shrink-0"
                       strokeWidth={1.35}
                     />
-                    <h2 className="font-editorial font-bold italic text-2xl text-[#1C100A]">
+                    <h2 className="font-editorial font-bold italic text-2xl text-[#24160F]">
                       Cà Phê Phin Rang Mộc
                     </h2>
                   </div>
-                  <span className="text-xs uppercase tracking-[0.18em] sm:tracking-[0.2em] text-[#594234]">
+                  <span className="text-xs uppercase tracking-[0.18em] sm:tracking-[0.2em] text-[#6E5647]">
                     06 Món Phin Truyền Thống
                   </span>
                 </div>
@@ -237,13 +237,13 @@ export default function MenuPageClient() {
                 transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
                 className="space-y-5"
               >
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4 border-b border-[rgba(28,16,10,0.1)] pb-3">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4 border-b border-[rgba(36,22,15,0.08)] pb-3">
                   <div className="inline-flex items-center gap-2.5">
                     <Leaf
                       className="w-4 h-4 text-[#4B664C] shrink-0"
                       strokeWidth={1.35}
                     />
-                    <h2 className="font-editorial font-bold italic text-2xl text-[#1C100A]">
+                    <h2 className="font-editorial font-bold italic text-2xl text-[#24160F]">
                       Trà Thanh Nhiệt &amp; Dịu Mát
                     </h2>
                   </div>
@@ -262,13 +262,13 @@ export default function MenuPageClient() {
                 transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
                 className="space-y-5"
               >
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4 border-b border-[rgba(28,16,10,0.1)] pb-3">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4 border-b border-[rgba(36,22,15,0.08)] pb-3">
                   <div className="inline-flex items-center gap-2.5">
                     <Sparkles
                       className="w-4 h-4 text-[#9E3228] shrink-0"
                       strokeWidth={1.35}
                     />
-                    <h2 className="font-editorial font-bold italic text-2xl text-[#1C100A]">
+                    <h2 className="font-editorial font-bold italic text-2xl text-[#24160F]">
                       Đặc Trưng Hai Miền &amp; Quen Thuộc
                     </h2>
                   </div>

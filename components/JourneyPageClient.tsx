@@ -85,7 +85,7 @@ export default function JourneyPageClient() {
   );
 
   return (
-    <div className="relative min-h-screen bg-[#EADFCB] text-[#1C100A] flex flex-col">
+    <div className="relative min-h-screen bg-[#F4EFE6] text-[#24160F] flex flex-col">
       <SiteHeader onOpenBooking={() => setBookingOpen(true)} />
 
       <IllustratedParchmentBackdrop />
@@ -94,7 +94,7 @@ export default function JourneyPageClient() {
         <div className="max-w-[1320px] mx-auto px-6 md:px-14 lg:px-24 pt-4 pb-6">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#594234] hover:text-[#1C100A] transition-colors"
+            className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#6E5647] hover:text-[#24160F] transition-colors"
           >
             <ArrowLeft className="w-3.5 h-3.5" strokeWidth={1.3} />
             <span>Quay lại trang chủ 0205</span>
@@ -104,7 +104,7 @@ export default function JourneyPageClient() {
         {/* 1. HAI MIỀN ĐẤT, MỘT ĐIỂM HẸN + WHERE OUR STORY BEGINS */}
         <section
           id="chapter-oneplace"
-          className="scroll-mt-24 min-h-[64vh] flex items-center px-6 md:px-14 lg:px-24 py-20 border-t border-b border-[rgba(28,16,10,0.1)] bg-[#F3EBDD]/55"
+          className="scroll-mt-24 min-h-[64vh] flex items-center px-6 md:px-14 lg:px-24 py-20 border-t border-b border-[rgba(36,22,15,0.08)] bg-[#FAF7F2]/50"
         >
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -113,27 +113,27 @@ export default function JourneyPageClient() {
             transition={{ duration: 0.7 }}
             className="max-w-[780px] w-full mx-auto text-center space-y-6"
           >
-            <h1 className="font-editorial font-bold italic text-4xl sm:text-5xl lg:text-5xl xl:text-[58px] leading-[1.1] text-[#1C100A]">
+            <h1 className="font-editorial font-bold italic text-4xl sm:text-5xl lg:text-5xl xl:text-[58px] leading-[1.1] text-[#24160F]">
               {STORY_CHAPTERS[1].title}
             </h1>
-            <p className="font-editorial font-bold italic text-xl sm:text-2xl text-[#855326]">
+            <p className="font-editorial font-bold italic text-xl sm:text-2xl text-[#B57F4A]">
               Where Our Story Begins
             </p>
-            <p className="text-base sm:text-lg leading-[1.9] text-[#594234] font-light max-w-[60ch] mx-auto">
+            <p className="text-base sm:text-lg leading-[1.9] text-[#6E5647] font-light max-w-[60ch] mx-auto">
               {STORY_CHAPTERS[1].copy}
             </p>
 
             <div className="pt-3 flex flex-wrap items-center justify-center gap-3.5">
               <Link
                 href="/ve-chung-minh"
-                className="inline-flex items-center gap-2 rounded-full border border-[#1C100A]/25 bg-[#F3EBDD] px-7 py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#1C100A] hover:bg-[#1C100A] hover:text-[#FAF7F2] transition-colors"
+                className="inline-flex items-center gap-2 rounded-full border border-[#24160F]/25 bg-[#FAF7F2] px-7 py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#24160F] hover:bg-[#24160F] hover:text-[#FAF7F2] transition-colors"
               >
                 <span>Đọc hành trình từ sinh viên mở quán 0205</span>
                 <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={1.3} />
               </Link>
               <Link
                 href="/nguyen-lieu"
-                className="inline-flex items-center gap-2 rounded-full border border-[#986231]/50 bg-[#F3EBDD]/85 px-6 py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#1C100A] hover:border-[#1C100A] transition-colors"
+                className="inline-flex items-center gap-2 rounded-full border border-[#B57F4A]/45 bg-[#FAF7F2]/80 px-6 py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#24160F] hover:border-[#24160F] transition-colors"
               >
                 <span>Cách chọn lọc nguyên liệu</span>
                 <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={1.3} />
@@ -156,10 +156,10 @@ export default function JourneyPageClient() {
               transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
               className="lg:col-span-5 space-y-5 order-2 lg:order-1"
             >
-              <h2 className="font-editorial font-bold italic text-3xl sm:text-4xl lg:text-5xl leading-[1.12] text-[#1C100A]">
+              <h2 className="font-editorial font-bold italic text-3xl sm:text-4xl lg:text-5xl leading-[1.12] text-[#24160F]">
                 {STORY_CHAPTERS[2].title}
               </h2>
-              <p className="text-base leading-[1.8] text-[#594234] font-light">
+              <p className="text-base leading-[1.8] text-[#6E5647] font-light">
                 {STORY_CHAPTERS[2].copy}
               </p>
 
@@ -215,10 +215,10 @@ export default function JourneyPageClient() {
               transition={{ duration: 0.75, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
               className="lg:col-span-5 space-y-5"
             >
-              <h2 className="font-editorial font-bold italic text-3xl sm:text-4xl lg:text-5xl leading-[1.12] text-[#1C100A]">
+              <h2 className="font-editorial font-bold italic text-3xl sm:text-4xl lg:text-5xl leading-[1.12] text-[#24160F]">
                 {STORY_CHAPTERS[3].title}
               </h2>
-              <p className="text-base leading-[1.8] text-[#594234] font-light">
+              <p className="text-base leading-[1.8] text-[#6E5647] font-light">
                 {STORY_CHAPTERS[3].copy}
               </p>
 

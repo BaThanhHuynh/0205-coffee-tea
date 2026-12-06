@@ -64,7 +64,7 @@ export default function SiteFooter({ footerRef }: SiteFooterProps) {
   return (
     <footer
       ref={footerRef}
-      className="relative z-10 bg-[#140B06] text-[#FAF7F2] border-t border-[#FAF7F2]/10 py-7 md:py-9"
+      className="relative z-10 bg-[#1B100A] text-[#FAF7F2] border-t border-[#FAF7F2]/10 py-7 md:py-9"
     >
       <div className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-12 grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 lg:gap-10 items-start text-left">
         {/* Left: Large Logo & Brand + Copyright */}
@@ -73,10 +73,10 @@ export default function SiteFooter({ footerRef }: SiteFooterProps) {
             href="/"
             className="inline-flex items-baseline gap-3 group"
           >
-            <span className="font-editorial font-bold italic text-4xl sm:text-[46px] tracking-tight leading-none text-[#FAF7F2] group-hover:text-[#D8A36E] transition-colors">
+            <span className="font-editorial font-bold italic text-4xl sm:text-[46px] tracking-tight leading-none text-[#FAF7F2] group-hover:text-[#E5B887] transition-colors">
               0205
             </span>
-            <span className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-[#CBB197]/90">
+            <span className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-[#D7C3AE]/90">
               Coffee &amp; Tea
             </span>
           </Link>
@@ -89,7 +89,7 @@ export default function SiteFooter({ footerRef }: SiteFooterProps) {
         <div className="md:col-span-5 space-y-1.5 text-xs sm:text-sm text-[#FAF7F2]/85 font-light">
           <p className="flex items-start gap-2.5 leading-relaxed">
             <MapPin
-              className="w-4 h-4 text-[#D8A36E] shrink-0 mt-0.5"
+              className="w-4 h-4 text-[#E5B887] shrink-0 mt-0.5"
               strokeWidth={1.4}
             />
             <span>
@@ -99,7 +99,7 @@ export default function SiteFooter({ footerRef }: SiteFooterProps) {
           </p>
           <p className="flex items-center gap-2.5">
             <Mail
-              className="w-4 h-4 text-[#D8A36E] shrink-0"
+              className="w-4 h-4 text-[#E5B887] shrink-0"
               strokeWidth={1.4}
             />
             <span>
@@ -108,7 +108,7 @@ export default function SiteFooter({ footerRef }: SiteFooterProps) {
               </strong>{" "}
               <a
                 href="mailto:0205coffetea@gmail.com"
-                className="hover:text-[#D8A36E] transition-colors break-all"
+                className="hover:text-[#E5B887] transition-colors break-all"
               >
                 0205coffetea@gmail.com
               </a>
@@ -116,14 +116,14 @@ export default function SiteFooter({ footerRef }: SiteFooterProps) {
           </p>
           <p className="flex items-center gap-2.5">
             <Phone
-              className="w-4 h-4 text-[#D8A36E] shrink-0"
+              className="w-4 h-4 text-[#E5B887] shrink-0"
               strokeWidth={1.4}
             />
             <span>
               <strong className="font-semibold text-[#FAF7F2]">Hotline:</strong>{" "}
               <a
                 href="tel:0394950934"
-                className="hover:text-[#D8A36E] transition-colors tabular-nums"
+                className="hover:text-[#E5B887] transition-colors tabular-nums"
               >
                 0394950934
               </a>
@@ -148,7 +148,7 @@ export default function SiteFooter({ footerRef }: SiteFooterProps) {
                 whileHover={{ y: -2, scale: 1.06 }}
                 whileTap={{ scale: 0.94 }}
                 transition={{ type: "spring", stiffness: 400, damping: 22 }}
-                className="w-9 h-9 rounded-full border border-[#FAF7F2]/20 bg-[#21130C]/85 flex items-center justify-center text-[#FAF7F2]/85 hover:border-[#D8A36E] hover:bg-[#986231] hover:text-[#FAF7F2] transition-colors"
+                className="w-9 h-9 rounded-full border border-[#FAF7F2]/20 bg-[#2A1910]/80 flex items-center justify-center text-[#FAF7F2]/85 hover:border-[#E5B887] hover:bg-[#B57F4A] hover:text-[#FAF7F2] transition-colors"
               >
                 {social.icon}
               </motion.a>

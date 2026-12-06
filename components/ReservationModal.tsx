@@ -49,7 +49,7 @@ export default function ReservationModal({
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={handleClose}
-            className="fixed inset-0 z-50 bg-[#1C100A]/40 backdrop-blur-xs"
+            className="fixed inset-0 z-50 bg-[#24160F]/35 backdrop-blur-xs"
           />
           <motion.div
             role="dialog"
@@ -59,14 +59,14 @@ export default function ReservationModal({
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 12, scale: 0.98 }}
             transition={{ type: "spring", stiffness: 300, damping: 28 }}
-            className="fixed left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-50 w-[92%] max-w-[440px] rounded-2xl bg-[#F3EBDD] border border-[rgba(28,16,10,0.1)] shadow-2xl p-7"
+            className="fixed left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-50 w-[92%] max-w-[440px] rounded-2xl bg-[#FAF7F2] border border-[rgba(36,22,15,0.08)] shadow-2xl p-7"
           >
             <div className="flex justify-end pb-2">
               <button
                 type="button"
                 onClick={handleClose}
                 aria-label="Đóng khung đặt bàn"
-                className="w-8 h-8 rounded-full border border-[rgba(28,16,10,0.12)] flex items-center justify-center text-[#1C100A] hover:bg-[#1C100A] hover:text-[#FAF7F2] transition-colors cursor-pointer"
+                className="w-8 h-8 rounded-full border border-[rgba(36,22,15,0.1)] flex items-center justify-center text-[#24160F] hover:bg-[#24160F] hover:text-[#FAF7F2] transition-colors cursor-pointer"
               >
                 <X className="w-4 h-4" strokeWidth={1.25} />
               </button>
@@ -78,20 +78,20 @@ export default function ReservationModal({
                   <Check className="w-5 h-5" strokeWidth={1.5} />
                 </div>
                 <div className="space-y-1.5">
-                  <p className="font-editorial font-bold italic text-2xl text-[#1C100A]">
+                  <p className="font-editorial font-bold italic text-2xl text-[#24160F]">
                     Hẹn Gặp {guestName || "Bạn"} Tại 0205
                   </p>
-                  <p className="text-sm text-[#594234] font-light">
+                  <p className="text-sm text-[#6E5647] font-light">
                     Hai đứa đã giữ sẵn một bàn nhỏ cho {guests} vào lúc{" "}
-                    <span className="text-[#1C100A] font-medium">{time}</span>{" "}
+                    <span className="text-[#24160F] font-medium">{time}</span>{" "}
                     ngày{" "}
-                    <span className="text-[#1C100A] font-medium">{date}</span>.
+                    <span className="text-[#24160F] font-medium">{date}</span>.
                   </p>
                 </div>
                 <button
                   type="button"
                   onClick={handleClose}
-                  className="mt-2 rounded-full bg-[#1C100A] text-[#FAF7F2] px-7 py-2.5 text-xs uppercase tracking-[0.18em] cursor-pointer"
+                  className="mt-2 rounded-full bg-[#24160F] text-[#FAF7F2] px-7 py-2.5 text-xs uppercase tracking-[0.18em] cursor-pointer"
                 >
                   Hoàn Tất
                 </button>
@@ -99,7 +99,7 @@ export default function ReservationModal({
             ) : (
               <form onSubmit={handleSubmit} className="pt-2 space-y-4">
                 <div className="space-y-1.5">
-                  <label className="block text-xs uppercase tracking-[0.16em] text-[#594234]">
+                  <label className="block text-xs uppercase tracking-[0.16em] text-[#6E5647]">
                     Tên của bạn
                   </label>
                   <input
@@ -108,13 +108,13 @@ export default function ReservationModal({
                     value={guestName}
                     onChange={(e) => setGuestName(e.target.value)}
                     placeholder="Ví dụ: Minh Anh"
-                    className="w-full rounded-lg border border-[rgba(28,16,10,0.14)] bg-[#EADFCB]/65 px-3.5 py-2.5 text-sm text-[#1C100A] placeholder:text-[#594234]/55 focus:outline-none focus:border-[#986231]"
+                    className="w-full rounded-lg border border-[rgba(36,22,15,0.12)] bg-[#F4EFE6]/60 px-3.5 py-2.5 text-sm text-[#24160F] placeholder:text-[#6E5647]/50 focus:outline-none focus:border-[#B57F4A]"
                   />
                 </div>
 
                 <div className="grid grid-cols-2 gap-3">
                   <div className="space-y-1.5">
-                    <label className="flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#594234]">
+                    <label className="flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#6E5647]">
                       <Calendar className="w-3 h-3" strokeWidth={1.25} />
                       <span>Ngày</span>
                     </label>
@@ -122,18 +122,18 @@ export default function ReservationModal({
                       type="date"
                       value={date}
                       onChange={(e) => setDate(e.target.value)}
-                      className="w-full rounded-lg border border-[rgba(28,16,10,0.14)] bg-[#EADFCB]/65 px-3 py-2 text-sm text-[#1C100A] focus:outline-none focus:border-[#986231]"
+                      className="w-full rounded-lg border border-[rgba(36,22,15,0.12)] bg-[#F4EFE6]/60 px-3 py-2 text-sm text-[#24160F] focus:outline-none focus:border-[#B57F4A]"
                     />
                   </div>
                   <div className="space-y-1.5">
-                    <label className="flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#594234]">
+                    <label className="flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#6E5647]">
                       <Clock className="w-3 h-3" strokeWidth={1.25} />
                       <span>Giờ</span>
                     </label>
                     <select
                       value={time}
                       onChange={(e) => setTime(e.target.value)}
-                      className="w-full rounded-lg border border-[rgba(28,16,10,0.14)] bg-[#EADFCB]/65 px-3 py-2 text-sm text-[#1C100A] focus:outline-none focus:border-[#986231]"
+                      className="w-full rounded-lg border border-[rgba(36,22,15,0.12)] bg-[#F4EFE6]/60 px-3 py-2 text-sm text-[#24160F] focus:outline-none focus:border-[#B57F4A]"
                     >
                       <option value="07:30">07:30</option>
                       <option value="09:30">09:30</option>
@@ -145,7 +145,7 @@ export default function ReservationModal({
                 </div>
 
                 <div className="space-y-1.5">
-                  <label className="flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#594234]">
+                  <label className="flex items-center gap-1.5 text-xs uppercase tracking-[0.16em] text-[#6E5647]">
                     <Users className="w-3 h-3" strokeWidth={1.25} />
                     <span>Số lượng</span>
                   </label>
@@ -157,8 +157,8 @@ export default function ReservationModal({
                         onClick={() => setGuests(opt)}
                         className={`rounded-lg py-2 text-xs border transition-colors cursor-pointer ${
                           guests === opt
-                            ? "border-[#1C100A] bg-[#1C100A] text-[#FAF7F2]"
-                            : "border-[rgba(28,16,10,0.14)] bg-[#EADFCB]/55 text-[#1C100A] hover:border-[#986231]"
+                            ? "border-[#24160F] bg-[#24160F] text-[#FAF7F2]"
+                            : "border-[rgba(36,22,15,0.12)] bg-[#F4EFE6]/50 text-[#24160F] hover:border-[#B57F4A]"
                         }`}
                       >
                         {opt}
@@ -169,7 +169,7 @@ export default function ReservationModal({
 
                 <button
                   type="submit"
-                  className="w-full mt-2 rounded-full bg-[#1C100A] text-[#FAF7F2] py-3 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#2C1B12] transition-colors cursor-pointer"
+                  className="w-full mt-2 rounded-full bg-[#24160F] text-[#FAF7F2] py-3 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#3A251A] transition-colors cursor-pointer"
                 >
                   Xác Nhận Giữ Bàn
                 </button>

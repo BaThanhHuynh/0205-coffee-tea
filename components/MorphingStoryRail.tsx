@@ -99,7 +99,7 @@ export default function MorphingStoryRail({
       className="fixed left-5 xl:left-9 top-1/2 -translate-y-1/2 z-30 hidden lg:flex flex-col items-center gap-5"
     >
       <div className="relative flex flex-col items-center gap-1.5">
-        <div className="w-11 h-11 rounded-full bg-[#F3EBDD]/92 backdrop-blur-sm border border-[rgba(28,16,10,0.1)] flex items-center justify-center shadow-[0_4px_20px_rgba(28,16,10,0.06)]">
+        <div className="w-11 h-11 rounded-full bg-[#FAF7F2]/90 backdrop-blur-sm border border-[rgba(36,22,15,0.08)] flex items-center justify-center shadow-[0_4px_20px_rgba(36,22,15,0.04)]">
           <svg
             viewBox="0 0 48 48"
             className="w-6 h-6 overflow-visible"
@@ -109,7 +109,7 @@ export default function MorphingStoryRail({
             <path
               ref={pathRef}
               d={CHAPTER_SVG_PATHS[0]}
-              stroke="#1C100A"
+              stroke="#24160F"
               strokeWidth="1.2"
               strokeLinecap="round"
               strokeLinejoin="round"
@@ -117,7 +117,7 @@ export default function MorphingStoryRail({
             {activeDetailPath && (
               <path
                 d={activeDetailPath}
-                stroke="#986231"
+                stroke="#B57F4A"
                 strokeWidth="1.15"
                 strokeLinecap="round"
                 strokeLinejoin="round"
@@ -128,7 +128,7 @@ export default function MorphingStoryRail({
         </div>
         <span
           className={`text-xs tracking-[0.18em] uppercase font-medium transition-colors duration-300 ${
-            isOverDarkHero ? "text-[#FAF7F2]/85" : "text-[#594234]"
+            isOverDarkHero ? "text-[#FAF7F2]/85" : "text-[#6E5647]"
           }`}
         >
           {activeChapter.indexLabel} / 05
@@ -138,13 +138,13 @@ export default function MorphingStoryRail({
       <div className="relative flex flex-col items-center justify-between h-44 py-1">
         <div
           className={`absolute top-1 bottom-1 w-px transition-colors duration-300 ${
-            isOverDarkHero ? "bg-[#FAF7F2]/25" : "bg-[#1C100A]/12"
+            isOverDarkHero ? "bg-[#FAF7F2]/25" : "bg-[#24160F]/10"
           }`}
         />
         <div
           ref={progressBarRef}
           className={`absolute top-1 bottom-1 w-px origin-top transition-colors duration-300 ${
-            isOverDarkHero ? "bg-[#D8A36E]" : "bg-[#986231]"
+            isOverDarkHero ? "bg-[#E5B887]" : "bg-[#B57F4A]"
           }`}
           style={{ transform: "scaleY(0)" }}
         />
@@ -163,14 +163,14 @@ export default function MorphingStoryRail({
                 className={`block rounded-full transition-all duration-300 ${
                   isActive
                     ? isOverDarkHero
-                      ? "w-2 h-2 bg-[#D8A36E] ring-4 ring-[#D8A36E]/25"
+                      ? "w-2 h-2 bg-[#E5B887] ring-4 ring-[#E5B887]/25"
                       : "w-2 h-2 bg-[#9E3228] ring-4 ring-[#9E3228]/15"
                     : isOverDarkHero
                       ? "w-1.5 h-1.5 bg-[#FAF7F2]/50 group-hover:bg-[#FAF7F2] group-hover:scale-125"
-                      : "w-1.5 h-1.5 bg-[#594234]/45 group-hover:bg-[#1C100A] group-hover:scale-125"
+                      : "w-1.5 h-1.5 bg-[#6E5647]/40 group-hover:bg-[#24160F] group-hover:scale-125"
                 }`}
               />
-              <span className="pointer-events-none absolute left-7 whitespace-nowrap rounded-full bg-[#F3EBDD]/95 border border-[rgba(28,16,10,0.1)] px-3 py-1 text-xs tracking-[0.16em] uppercase text-[#1C100A] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200 shadow-sm">
+              <span className="pointer-events-none absolute left-7 whitespace-nowrap rounded-full bg-[#FAF7F2]/95 border border-[rgba(36,22,15,0.08)] px-3 py-1 text-xs tracking-[0.16em] uppercase text-[#24160F] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200 shadow-sm">
                 {chapter.indexLabel} · {chapter.title}
               </span>
             </button>

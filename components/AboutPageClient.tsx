@@ -34,7 +34,7 @@ export default function AboutPageClient({
   const [bookingOpen, setBookingOpen] = useState(false);
 
   return (
-    <div className="relative min-h-screen bg-[#EADFCB] text-[#1C100A] flex flex-col">
+    <div className="relative min-h-screen bg-[#F4EFE6] text-[#24160F] flex flex-col">
       <SiteHeader onOpenBooking={() => setBookingOpen(true)} />
       <IllustratedParchmentBackdrop />
 
@@ -48,7 +48,7 @@ export default function AboutPageClient({
           >
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#594234] hover:text-[#1C100A] transition-colors"
+              className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#6E5647] hover:text-[#24160F] transition-colors"
             >
               <ArrowLeft className="w-3.5 h-3.5" strokeWidth={1.3} />
               <span>Quay lại trang chủ 0205</span>
@@ -60,13 +60,13 @@ export default function AboutPageClient({
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-            className="space-y-6 border-b border-[rgba(28,16,10,0.12)] pb-14"
+            className="space-y-6 border-b border-[rgba(36,22,15,0.1)] pb-14"
           >
-            <h1 className="font-editorial font-bold italic text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-[#1C100A]">
+            <h1 className="font-editorial font-bold italic text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-[#24160F]">
               Từ Những Ca Phục Vụ, Cuốc Xe Grab Đến Góc Cà Phê Phin 0205
             </h1>
 
-            <p className="text-base sm:text-lg leading-[1.85] text-[#594234] font-light max-w-[65ch]">
+            <p className="text-base sm:text-lg leading-[1.85] text-[#6E5647] font-light max-w-[65ch]">
               Chào bạn, tụi mình là hai đứa sáng lập nên 0205. Quán nhỏ này
               không bắt đầu từ một kế hoạch kinh doanh hoành tráng nào cả — nó
               bắt đầu từ những năm tháng sinh viên nghèo khó, làm thêm đủ nghề
@@ -85,7 +85,7 @@ export default function AboutPageClient({
                   whileInView={{ opacity: 1, x: 0, y: 0 }}
                   viewport={{ once: true, amount: 0.2 }}
                   transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-                  className="group rounded-2xl bg-[#F3EBDD]/92 border border-[rgba(28,16,10,0.1)] p-7 sm:p-9 shadow-[0_8px_30px_rgba(28,16,10,0.06)] hover:border-[#986231]/50 transition-colors grid grid-cols-1 md:grid-cols-12 gap-6 items-start"
+                  className="group rounded-2xl bg-[#FAF7F2]/90 border border-[rgba(36,22,15,0.08)] p-7 sm:p-9 shadow-[0_8px_30px_rgba(36,22,15,0.04)] hover:border-[#B57F4A]/45 transition-colors grid grid-cols-1 md:grid-cols-12 gap-6 items-start"
                 >
                   <div className="md:col-span-4 space-y-3">
                     <div className="inline-flex items-center gap-2.5">
@@ -96,61 +96,61 @@ export default function AboutPageClient({
                           stiffness: 360,
                           damping: 20,
                         }}
-                        className="w-9 h-9 rounded-full bg-[#1C100A] text-[#FAF7F2] flex items-center justify-center"
+                        className="w-9 h-9 rounded-full bg-[#24160F] text-[#FAF7F2] flex items-center justify-center"
                       >
                         {item.icon === "heart" && (
                           <Heart
-                            className="w-4 h-4 text-[#D8A36E]"
+                            className="w-4 h-4 text-[#E5B887]"
                             strokeWidth={1.3}
                           />
                         )}
                         {item.icon === "utensils" && (
                           <Utensils
-                            className="w-4 h-4 text-[#D8A36E]"
+                            className="w-4 h-4 text-[#E5B887]"
                             strokeWidth={1.3}
                           />
                         )}
                         {item.icon === "motorbike" && (
                           <Motorbike
-                            className="w-4 h-4 text-[#D8A36E]"
+                            className="w-4 h-4 text-[#E5B887]"
                             strokeWidth={1.3}
                           />
                         )}
                         {item.icon === "coffee" && (
                           <Coffee
-                            className="w-4 h-4 text-[#D8A36E]"
+                            className="w-4 h-4 text-[#E5B887]"
                             strokeWidth={1.3}
                           />
                         )}
                       </motion.span>
-                      <span className="text-xs uppercase tracking-[0.2em] text-[#855326] font-medium">
+                      <span className="text-xs uppercase tracking-[0.2em] text-[#B57F4A] font-medium">
                         CHẶNG {item.step}
                       </span>
                     </div>
-                    <p className="text-xs uppercase tracking-[0.16em] text-[#594234]">
+                    <p className="text-xs uppercase tracking-[0.16em] text-[#6E5647]">
                       {item.label}
                     </p>
                   </div>
 
                   <div className="md:col-span-8 space-y-3">
-                    <h2 className="font-editorial font-bold italic text-2xl sm:text-3xl leading-snug text-[#1C100A]">
+                    <h2 className="font-editorial font-bold italic text-2xl sm:text-3xl leading-snug text-[#24160F]">
                       {item.title}
                     </h2>
                     {item.step === "01" ? (
-                      <p className="text-base leading-[1.85] text-[#1C100A]/85 font-light">
+                      <p className="text-base leading-[1.85] text-[#24160F]/85 font-light">
                         Ngày mới bước chân vào đại học, gia đình cả hai đều làm
                         nông, buôn bán nhỏ nên tụi mình tự nhủ phải tự lo tiền
                         trọ, tiền học. Một đứa quen cái nắng rát của{" "}
                         <Link
                           href="/hanh-trinh#chapter-tayninh"
-                          className="font-medium text-[#4B664C] underline decoration-[#4B664C]/55 underline-offset-4 hover:text-[#1C100A] hover:decoration-[#1C100A] transition-colors"
+                          className="font-medium text-[#4B664C] underline decoration-[#4B664C]/55 underline-offset-4 hover:text-[#24160F] hover:decoration-[#24160F] transition-colors"
                         >
                           Tây Ninh
                         </Link>
                         , đứa kia mang chất hiền lành từ xóm nhỏ{" "}
                         <Link
                           href="/hanh-trinh#chapter-travinh"
-                          className="font-medium text-[#855326] underline decoration-[#855326]/55 underline-offset-4 hover:text-[#1C100A] hover:decoration-[#1C100A] transition-colors"
+                          className="font-medium text-[#B57F4A] underline decoration-[#B57F4A]/55 underline-offset-4 hover:text-[#24160F] hover:decoration-[#24160F] transition-colors"
                         >
                           Trà Vinh
                         </Link>{" "}
@@ -158,7 +158,7 @@ export default function AboutPageClient({
                         nào không hay.
                       </p>
                     ) : (
-                      <p className="text-base leading-[1.85] text-[#1C100A]/85 font-light">
+                      <p className="text-base leading-[1.85] text-[#24160F]/85 font-light">
                         {item.body}
                       </p>
                     )}
@@ -174,7 +174,7 @@ export default function AboutPageClient({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-            className="rounded-2xl bg-[#140B06] text-[#FAF7F2] p-8 sm:p-12 space-y-6"
+            className="rounded-2xl bg-[#24160F] text-[#FAF7F2] p-8 sm:p-12 space-y-6"
           >
             <blockquote className="font-editorial font-bold italic text-2xl sm:text-3xl leading-[1.35] text-[#FAF7F2]">
               “Có thể quán của tụi mình còn nhỏ, bàn ghế còn mộc mạc, nhưng từng
@@ -190,7 +190,7 @@ export default function AboutPageClient({
             <div className="pt-3 flex flex-wrap gap-3.5">
               <Link
                 href="/menu"
-                className="inline-flex items-center gap-2 rounded-full bg-[#986231] text-[#FAF7F2] px-6 py-3 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#AD733E] transition-colors"
+                className="inline-flex items-center gap-2 rounded-full bg-[#B57F4A] text-[#FAF7F2] px-6 py-3 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#C9915A] transition-colors"
               >
                 <span>Menu</span>
                 <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={1.3} />

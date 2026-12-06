@@ -40,14 +40,14 @@ export function InlineLandmarkCarousel({
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.15 }}
       transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
-      className={`w-full max-w-[320px] rounded-2xl bg-[#F3EBDD]/92 backdrop-blur-md border p-2.5 shadow-[0_12px_34px_rgba(28,16,10,0.09)] transition-colors duration-300 ${
+      className={`w-full max-w-[320px] rounded-2xl bg-[#FAF7F2]/92 backdrop-blur-md border p-2.5 shadow-[0_12px_34px_rgba(36,22,15,0.07)] transition-colors duration-300 ${
         isSelected
-          ? "border-[#986231] ring-2 ring-[#986231]/22"
-          : "border-[rgba(28,16,10,0.12)] hover:border-[#986231]/65"
+          ? "border-[#B57F4A] ring-2 ring-[#B57F4A]/20"
+          : "border-[rgba(36,22,15,0.1)] hover:border-[#B57F4A]/60"
       }`}
     >
       {/* 16:10 / 4:3 Landmark Photograph Frame */}
-      <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl bg-[#DDD0BC]">
+      <div className="relative aspect-[16/10] w-full overflow-hidden rounded-xl bg-[#EAE2D3]">
         <AnimatePresence mode="wait" initial={false}>
           <motion.button
             key={current.id}
@@ -66,18 +66,18 @@ export function InlineLandmarkCarousel({
               alt={current.title}
               className="w-full h-full object-cover sepia-[0.06] contrast-[0.98] saturate-[0.94] group-hover:scale-105 transition-transform duration-500"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#1C100A]/48 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#24160F]/45 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition-opacity" />
 
-            <span className="absolute top-2.5 left-2.5 inline-flex items-center gap-1 rounded-full bg-[#F3EBDD]/92 backdrop-blur-xs px-2.5 py-0.5 text-[11px] uppercase tracking-[0.14em] text-[#1C100A] font-medium">
+            <span className="absolute top-2.5 left-2.5 inline-flex items-center gap-1 rounded-full bg-[#FAF7F2]/90 backdrop-blur-xs px-2.5 py-0.5 text-[11px] uppercase tracking-[0.14em] text-[#24160F] font-medium">
               <MapPin className="w-2.5 h-2.5 text-[#9E3228]" strokeWidth={1.5} />
               <span>{regionLabel}</span>
             </span>
 
-            <span className="absolute top-2.5 right-2.5 rounded-full bg-[#1C100A]/75 backdrop-blur-xs px-2 py-0.5 text-[11px] tracking-[0.14em] text-[#FAF7F2] tabular-nums">
+            <span className="absolute top-2.5 right-2.5 rounded-full bg-[#24160F]/72 backdrop-blur-xs px-2 py-0.5 text-[11px] tracking-[0.14em] text-[#FAF7F2] tabular-nums">
               0{index + 1} / 0{places.length}
             </span>
 
-            <span className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded-full bg-[#F3EBDD]/94 px-2.5 py-0.5 text-[11px] uppercase tracking-[0.12em] text-[#1C100A] opacity-0 group-hover:opacity-100 transition-opacity">
+            <span className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 rounded-full bg-[#FAF7F2]/92 px-2.5 py-0.5 text-[11px] uppercase tracking-[0.12em] text-[#24160F] opacity-0 group-hover:opacity-100 transition-opacity">
               <span>Chi tiết</span>
               <ArrowUpRight className="w-2.5 h-2.5" strokeWidth={1.5} />
             </span>
@@ -92,15 +92,15 @@ export function InlineLandmarkCarousel({
           onClick={() => onSelectLandmark(current)}
           className="w-full text-left group cursor-pointer focus:outline-none"
         >
-          <p className="font-editorial font-bold italic text-xl leading-snug text-[#1C100A] group-hover:text-[#9E3228] transition-colors line-clamp-1">
+          <p className="font-editorial font-bold italic text-xl leading-snug text-[#24160F] group-hover:text-[#9E3228] transition-colors line-clamp-1">
             {current.title}
           </p>
-          <p className="text-xs text-[#594234] font-light line-clamp-1 mt-0.5">
+          <p className="text-xs text-[#6E5647] font-light line-clamp-1 mt-0.5">
             {current.subtitle}
           </p>
         </button>
 
-        <div className="flex items-center justify-between pt-1.5 border-t border-[rgba(28,16,10,0.09)]">
+        <div className="flex items-center justify-between pt-1.5 border-t border-[rgba(36,22,15,0.07)]">
           <div className="flex items-center gap-1.5">
             {places.map((p, idx) => (
               <button
@@ -114,7 +114,7 @@ export function InlineLandmarkCarousel({
                 className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
                   idx === index
                     ? "w-4 bg-[#9E3228]"
-                    : "w-1.5 bg-[#594234]/35 hover:bg-[#1C100A]/65"
+                    : "w-1.5 bg-[#6E5647]/30 hover:bg-[#24160F]/60"
                 }`}
               />
             ))}
@@ -125,7 +125,7 @@ export function InlineLandmarkCarousel({
               type="button"
               onClick={handlePrev}
               aria-label={`Ảnh trước của ${regionLabel}`}
-              className="w-7 h-7 rounded-full border border-[rgba(28,16,10,0.14)] bg-[#EADFCB]/75 flex items-center justify-center text-[#1C100A] hover:bg-[#1C100A] hover:text-[#FAF7F2] transition-colors cursor-pointer"
+              className="w-7 h-7 rounded-full border border-[rgba(36,22,15,0.12)] bg-[#F4EFE6]/70 flex items-center justify-center text-[#24160F] hover:bg-[#24160F] hover:text-[#FAF7F2] transition-colors cursor-pointer"
             >
               <ChevronLeft className="w-3.5 h-3.5" strokeWidth={1.4} />
             </button>
@@ -133,7 +133,7 @@ export function InlineLandmarkCarousel({
               type="button"
               onClick={handleNext}
               aria-label={`Ảnh tiếp theo của ${regionLabel}`}
-              className="w-7 h-7 rounded-full border border-[rgba(28,16,10,0.14)] bg-[#EADFCB]/75 flex items-center justify-center text-[#1C100A] hover:bg-[#1C100A] hover:text-[#FAF7F2] transition-colors cursor-pointer"
+              className="w-7 h-7 rounded-full border border-[rgba(36,22,15,0.12)] bg-[#F4EFE6]/70 flex items-center justify-center text-[#24160F] hover:bg-[#24160F] hover:text-[#FAF7F2] transition-colors cursor-pointer"
             >
               <ChevronRight className="w-3.5 h-3.5" strokeWidth={1.4} />
             </button>
@@ -166,7 +166,7 @@ export default function SurroundingScenery({
       >
         <path
           d="M 180 610 C 420 695, 595 695, 720 665 C 845 635, 1020 695, 1260 610"
-          stroke="#594234"
+          stroke="#6E5647"
           strokeWidth="1.1"
           strokeDasharray="5 6"
           opacity={exploreMode || activeChapterId === "story-0205" ? 0.16 : 0.08}

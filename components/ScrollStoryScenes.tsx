@@ -30,7 +30,7 @@ export function IllustratedParchmentBackdrop() {
         className="absolute inset-0"
         style={{
           background:
-            "radial-gradient(circle at 50% 35%, #F3EBDD 0%, #EADFCB 58%, #DFCEB4 100%)",
+            "radial-gradient(circle at 50% 35%, #FAF7F2 0%, #F4EFE6 58%, #EFE7D9 100%)",
         }}
       />
     </div>
@@ -260,7 +260,7 @@ export function HeartWeaveHeroVisual({
             <span className="font-editorial font-bold italic text-[74px] sm:text-[106px] md:text-[128px] leading-none tracking-tight text-[#FAF7F2] drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
               0205
             </span>
-            <span className="text-2xl sm:text-[32px] md:text-[42px] lg:text-[50px] font-medium uppercase tracking-[0.15em] text-[#CBB197]/90 whitespace-nowrap drop-shadow-[0_4px_16px_rgba(0,0,0,0.45)]">
+            <span className="text-2xl sm:text-[32px] md:text-[42px] lg:text-[50px] font-medium uppercase tracking-[0.15em] text-[#D7C3AE]/90 whitespace-nowrap drop-shadow-[0_4px_16px_rgba(0,0,0,0.45)]">
               Coffee &amp; Tea
             </span>
           </motion.h1>
@@ -375,7 +375,7 @@ export function HeartWeaveHeroVisual({
             {/* Right Curve (Trà Vinh) — symmetric mirror drawing into right half of heart */}
             <motion.path
               d="M 612 40 C 515 40, 445 82, 375 65 C 348 58, 330 56, 320 69 C 336 48, 362 55, 358 80 C 355 101, 335 113, 320 124"
-              stroke="#D8A36E"
+              stroke="#E5B887"
               strokeWidth="1.75"
               strokeLinecap="round"
               initial={{ pathLength: 0.05, opacity: 0.25 }}
@@ -391,7 +391,7 @@ export function HeartWeaveHeroVisual({
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              <circle r="4.5" fill="#D8A36E" />
+              <circle r="4.5" fill="#E5B887" />
               <text
                 x="0"
                 y="-13"
@@ -413,7 +413,7 @@ export function HeartWeaveHeroVisual({
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
             >
-              <circle r="4.5" fill="#D8A36E" />
+              <circle r="4.5" fill="#E5B887" />
               <text
                 x="0"
                 y="-13"
@@ -503,7 +503,7 @@ export function TayNinhScrollScene({
         <img
           src="/images/layers/tayninh-peak.png"
           alt="Minh họa Núi Bà Đen và tuyến cáp treo Tây Ninh"
-          className="w-full h-full object-contain object-top drop-shadow-[0_12px_28px_rgba(28,16,10,0.1)]"
+          className="w-full h-full object-contain object-top drop-shadow-[0_12px_28px_rgba(36,22,15,0.08)]"
         />
 
         {/* Interactive Pin 1: Đỉnh Núi & Cáp Treo */}
@@ -512,7 +512,7 @@ export function TayNinhScrollScene({
           onMouseEnter={() => setActivePin("peak")}
           onClick={() => onSelectLandmark?.(TAY_NINH_PLACES[0])}
           aria-label="Khám phá Núi Bà Đen & Tuyến Cáp Treo"
-          className="absolute left-[36%] top-[14%] -translate-x-1/2 -translate-y-1/2 flex items-center gap-1.5 rounded-full bg-[#F3EBDD]/94 backdrop-blur-sm border border-[rgba(28,16,10,0.16)] px-2.5 py-1 text-xs uppercase tracking-[0.12em] text-[#1C100A] shadow-sm hover:border-[#9E3228] hover:scale-105 transition-all cursor-pointer"
+          className="absolute left-[36%] top-[14%] -translate-x-1/2 -translate-y-1/2 flex items-center gap-1.5 rounded-full bg-[#FAF7F2]/94 backdrop-blur-sm border border-[rgba(36,22,15,0.14)] px-2.5 py-1 text-xs uppercase tracking-[0.12em] text-[#24160F] shadow-sm hover:border-[#9E3228] hover:scale-105 transition-all cursor-pointer"
         >
           <span className="w-2 h-2 rounded-full bg-[#9E3228] animate-pulse" />
           <span>Đỉnh 986m • Cáp Treo</span>
@@ -525,8 +525,8 @@ export function TayNinhScrollScene({
           onClick={() => onSelectLandmark?.(TAY_NINH_PLACES[2])}
           aria-label="Khám phá Hồ Dầu Tiếng Tây Ninh"
           className={`absolute right-[6%] top-[62%] flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs uppercase tracking-[0.12em] backdrop-blur-sm transition-all cursor-pointer ${activePin === "pin"
-              ? "bg-[#1C100A] text-[#FAF7F2] border-[#1C100A]"
-              : "bg-[#F3EBDD]/92 text-[#594234] border-[rgba(28,16,10,0.14)] hover:text-[#1C100A] hover:border-[#986231]"
+              ? "bg-[#24160F] text-[#FAF7F2] border-[#24160F]"
+              : "bg-[#FAF7F2]/92 text-[#6E5647] border-[rgba(36,22,15,0.12)] hover:text-[#24160F] hover:border-[#B57F4A]"
             }`}
         >
           <MapPin className="w-2.5 h-2.5 text-[#9E3228]" strokeWidth={1.5} />
@@ -624,7 +624,7 @@ export function TraVinhScrollScene({
         <img
           src="/images/layers/travinh-pagoda.png"
           alt="Minh họa Chùa Khmer và cây cổ thụ Trà Vinh"
-          className="w-full h-full object-contain object-top drop-shadow-[0_12px_28px_rgba(28,16,10,0.1)]"
+          className="w-full h-full object-contain object-top drop-shadow-[0_12px_28px_rgba(36,22,15,0.08)]"
         />
 
         {/* Interactive Pin 1: Chùa Âng Cổ Tự */}
@@ -633,9 +633,9 @@ export function TraVinhScrollScene({
           onMouseEnter={() => setActivePin("pagoda")}
           onClick={() => onSelectLandmark?.(TRA_VINH_PLACES[0])}
           aria-label="Khám phá Chùa Âng Trà Vinh"
-          className="absolute left-[55%] top-[16%] -translate-x-1/2 flex items-center gap-1.5 rounded-full bg-[#F3EBDD]/94 backdrop-blur-sm border border-[rgba(28,16,10,0.16)] px-2.5 py-1 text-xs uppercase tracking-[0.12em] text-[#1C100A] shadow-sm hover:border-[#9E3228] hover:scale-105 transition-all cursor-pointer"
+          className="absolute left-[55%] top-[16%] -translate-x-1/2 flex items-center gap-1.5 rounded-full bg-[#FAF7F2]/94 backdrop-blur-sm border border-[rgba(36,22,15,0.14)] px-2.5 py-1 text-xs uppercase tracking-[0.12em] text-[#24160F] shadow-sm hover:border-[#9E3228] hover:scale-105 transition-all cursor-pointer"
         >
-          <span className="w-2 h-2 rounded-full bg-[#986231] animate-pulse" />
+          <span className="w-2 h-2 rounded-full bg-[#B57F4A] animate-pulse" />
           <span>Chùa Khmer Cổ</span>
         </button>
       </motion.div>
@@ -665,8 +665,8 @@ export function TraVinhScrollScene({
           onClick={() => onSelectLandmark?.(TRA_VINH_PLACES[1])}
           aria-label="Khám phá Ao Bà Om & Hồ Sen Trà Vinh"
           className={`absolute left-[18%] bottom-[16%] flex items-center gap-1 rounded-full border px-2.5 py-1 text-xs uppercase tracking-[0.12em] backdrop-blur-sm transition-all cursor-pointer ${activePin === "lotus"
-              ? "bg-[#1C100A] text-[#FAF7F2] border-[#1C100A]"
-              : "bg-[#F3EBDD]/92 text-[#594234] border-[rgba(28,16,10,0.14)] hover:text-[#1C100A] hover:border-[#4B664C]"
+              ? "bg-[#24160F] text-[#FAF7F2] border-[#24160F]"
+              : "bg-[#FAF7F2]/92 text-[#6E5647] border-[rgba(36,22,15,0.12)] hover:text-[#24160F] hover:border-[#4B664C]"
             }`}
         >
           <MapPin className="w-2.5 h-2.5 text-[#4B664C]" strokeWidth={1.5} />

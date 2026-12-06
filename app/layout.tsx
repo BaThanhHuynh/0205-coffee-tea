@@ -57,7 +57,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="vi"
       className={`${cormorantGaramond.variable} ${plusJakartaSans.variable} antialiased`}
     >
-      <body className="min-h-screen bg-[#EADFCB] text-[#1C100A] font-sans selection:bg-[#986231]/22 selection:text-[#1C100A] overflow-x-clip">
+      <body className="min-h-screen bg-[#F4EFE6] text-[#24160F] font-sans selection:bg-[#B57F4A]/20 selection:text-[#24160F] overflow-x-clip">
         {children}
       </body>
     </html>

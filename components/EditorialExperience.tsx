@@ -34,10 +34,10 @@ const HERO_OTHER_ITEM: PhinMenuItem = {
 };
 
 const HOME_SLOGAN_SEGMENTS: MarqueeSegment[] = [
-  { text: "Hai miền đất", className: "text-[#160D08]" },
+  { text: "Hai miền đất", className: "text-[#1D120C]" },
   { text: "góp trọn", className: "text-[#D4500A] inline-block translate-y-1" },
-  { text: "chân tình", className: "text-[#986231] inline-block -translate-y-1" },
-  { text: "trong từng", className: "text-[#160D08]" },
+  { text: "chân tình", className: "text-[#B57F4A] inline-block -translate-y-1" },
+  { text: "trong từng", className: "text-[#1D120C]" },
   { text: "sản phẩm của", className: "text-[#D4500A] inline-block translate-y-1" },
   { text: "0205", className: "font-editorial italic text-[#9E3228] inline-block -translate-y-0.5" },
 ];
@@ -70,7 +70,7 @@ export default function EditorialExperience() {
   }, [lenisRef]);
 
   return (
-    <div className="relative min-h-screen bg-[#EADFCB] text-[#1C100A]">
+    <div className="relative min-h-screen bg-[#F4EFE6] text-[#24160F]">
       {/* Dark Contrasting Espresso Header */}
       <SiteHeader
         onOpenBooking={() => setBookingOpen(true)}
@@ -99,8 +99,8 @@ export default function EditorialExperience() {
               transition={{ duration: 1.1, ease: [0.22, 1, 0.36, 1] }}
               className="w-full h-full object-cover object-center"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-[#100805]/62 via-[#140B06]/52 to-[#100805]/68" />
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(16,8,5,0.26)_0%,rgba(16,8,5,0.62)_100%)]" />
+            <div className="absolute inset-0 bg-gradient-to-b from-[#140B07]/56 via-[#180E08]/46 to-[#140B07]/64" />
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(20,11,7,0.22)_0%,rgba(20,11,7,0.56)_100%)]" />
           </div>
 
           <div className="relative z-10 max-w-[1040px] w-full mx-auto flex flex-col items-center text-center">
@@ -118,7 +118,7 @@ export default function EditorialExperience() {
         {/* 2. FULL-BLEED CÀ PHÊ BANNER — FADE TỪ TRÁI SANG PHẢI */}
         <section
           id="home-coffee-showcase"
-          className="relative z-[22] w-full overflow-hidden lg:overflow-visible bg-[#0B0503] text-[#FAF7F2] py-12 sm:py-14 lg:py-0 lg:h-[360px] flex items-center border-t border-[#FAF7F2]/10"
+          className="relative z-[22] w-full overflow-hidden lg:overflow-visible bg-[#0E0704] text-[#FAF7F2] py-12 sm:py-14 lg:py-0 lg:h-[360px] flex items-center border-t border-[#FAF7F2]/10"
         >
           {/* Dramatic dark espresso-left to warm roasted-caramel glow clipped inside banner */}
           <div
@@ -129,10 +129,10 @@ export default function EditorialExperience() {
               className="absolute inset-0"
               style={{
                 background:
-                  "radial-gradient(circle at 74% 52%, rgba(152,98,49,0.44) 0%, rgba(92,51,23,0.28) 34%, rgba(11,5,3,0.98) 72%)",
+                  "radial-gradient(circle at 74% 52%, rgba(181,127,74,0.44) 0%, rgba(112,64,31,0.26) 34%, rgba(14,7,4,0.98) 72%)",
               }}
             />
-            <div className="absolute left-1/2 -translate-x-1/2 top-[28%] lg:left-auto lg:translate-x-0 lg:right-[12%] lg:top-1/2 -translate-y-1/2 w-[320px] h-[320px] sm:w-[440px] sm:h-[440px] rounded-full bg-[#B07740]/18 blur-3xl" />
+            <div className="absolute left-1/2 -translate-x-1/2 top-[28%] lg:left-auto lg:translate-x-0 lg:right-[12%] lg:top-1/2 -translate-y-1/2 w-[320px] h-[320px] sm:w-[440px] sm:h-[440px] rounded-full bg-[#C8935A]/18 blur-3xl" />
           </div>
 
           <div className="relative z-10 w-full max-w-[1260px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -144,7 +144,7 @@ export default function EditorialExperience() {
               transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
               className="lg:col-span-6 order-2 lg:order-1 space-y-4 text-left flex flex-col items-start"
             >
-              <h2 className="font-editorial font-bold italic uppercase tracking-[0.02em] text-5xl sm:text-6xl lg:text-[60px] leading-none text-[#EBD2AE]">
+              <h2 className="font-editorial font-bold italic uppercase tracking-[0.02em] text-5xl sm:text-6xl lg:text-[60px] leading-none text-[#F3DFC1]">
                 CÀ PHÊ
               </h2>
 
@@ -158,7 +158,7 @@ export default function EditorialExperience() {
               <div className="pt-1.5">
                 <Link
                   href="/menu"
-                  className="inline-flex items-center justify-center rounded-sm border border-[#FAF7F2]/65 px-10 py-2.5 text-xs sm:text-sm uppercase tracking-[0.22em] font-medium text-[#FAF7F2] hover:bg-[#FAF7F2] hover:text-[#100805] transition-colors"
+                  className="inline-flex items-center justify-center rounded-sm border border-[#FAF7F2]/65 px-10 py-2.5 text-xs sm:text-sm uppercase tracking-[0.22em] font-medium text-[#FAF7F2] hover:bg-[#FAF7F2] hover:text-[#140B07] transition-colors"
                 >
                   MENU
                 </Link>
@@ -267,7 +267,7 @@ export default function EditorialExperience() {
         {/* 4. FULL-BLEED KHÁC BANNER — MÀU BE ẤM, FADE TỪ TRÁI SANG PHẢI */}
         <section
           id="home-other-showcase"
-          className="relative z-[26] w-full overflow-hidden lg:overflow-visible bg-[#D9C5A8] text-[#1C100A] py-12 sm:py-14 lg:py-0 lg:h-[360px] flex items-center border-t border-[#1C100A]/12"
+          className="relative z-[26] w-full overflow-hidden lg:overflow-visible bg-[#E7DAC5] text-[#24160F] py-12 sm:py-14 lg:py-0 lg:h-[360px] flex items-center border-t border-[#24160F]/10"
         >
           {/* Warm beige backdrop with soft cream glow behind cup */}
           <div
@@ -278,10 +278,10 @@ export default function EditorialExperience() {
               className="absolute inset-0"
               style={{
                 background:
-                  "radial-gradient(circle at 74% 52%, rgba(243,235,221,0.78) 0%, rgba(217,197,168,0.95) 48%, rgba(196,170,136,0.98) 100%)",
+                  "radial-gradient(circle at 74% 52%, rgba(250,247,242,0.82) 0%, rgba(231,218,197,0.94) 48%, rgba(214,196,168,0.98) 100%)",
               }}
             />
-            <div className="absolute left-1/2 -translate-x-1/2 top-[28%] lg:left-auto lg:translate-x-0 lg:right-[12%] lg:top-1/2 -translate-y-1/2 w-[320px] h-[320px] sm:w-[440px] sm:h-[440px] rounded-full bg-[#F3EBDD]/50 blur-3xl" />
+            <div className="absolute left-1/2 -translate-x-1/2 top-[28%] lg:left-auto lg:translate-x-0 lg:right-[12%] lg:top-1/2 -translate-y-1/2 w-[320px] h-[320px] sm:w-[440px] sm:h-[440px] rounded-full bg-[#FAF7F2]/55 blur-3xl" />
           </div>
 
           <div className="relative z-10 w-full max-w-[1260px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -293,11 +293,11 @@ export default function EditorialExperience() {
               transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
               className="lg:col-span-6 order-2 lg:order-1 space-y-4 text-left flex flex-col items-start"
             >
-              <h2 className="font-editorial font-bold italic uppercase tracking-[0.02em] text-5xl sm:text-6xl lg:text-[60px] leading-none text-[#1C100A]">
+              <h2 className="font-editorial font-bold italic uppercase tracking-[0.02em] text-5xl sm:text-6xl lg:text-[60px] leading-none text-[#24160F]">
                 KHÁC
               </h2>
 
-              <p className="text-sm sm:text-base leading-[1.75] text-[#2F1D13]/92 font-normal max-w-[48ch]">
+              <p className="text-sm sm:text-base leading-[1.75] text-[#3E281C]/90 font-normal max-w-[48ch]">
                 Không dừng lại ở cà phê phin và trà thanh nhiệt, 0205 còn ấp ủ
                 những thức uống đặc trưng mang đậm dấu ấn Tây Ninh và Trà Vinh
                 từ hương dừa sáp béo thơm, thốt nốt ngọt dịu đến mãng cầu núi
@@ -307,7 +307,7 @@ export default function EditorialExperience() {
               <div className="pt-1.5">
                 <Link
                   href="/menu"
-                  className="inline-flex items-center justify-center rounded-sm border border-[#1C100A]/75 px-10 py-2.5 text-xs sm:text-sm uppercase tracking-[0.22em] font-medium text-[#1C100A] hover:bg-[#1C100A] hover:text-[#FAF7F2] transition-colors"
+                  className="inline-flex items-center justify-center rounded-sm border border-[#24160F]/70 px-10 py-2.5 text-xs sm:text-sm uppercase tracking-[0.22em] font-medium text-[#24160F] hover:bg-[#24160F] hover:text-[#FAF7F2] transition-colors"
                 >
                   MENU
                 </Link>

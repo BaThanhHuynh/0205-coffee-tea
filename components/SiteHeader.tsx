@@ -44,8 +44,8 @@ export default function SiteHeader({
     <header
       className={`fixed top-0 inset-x-0 z-40 text-[#FAF7F2] backdrop-blur-md border-b transition-all duration-300 ease-out ${
         isScrolled
-          ? "bg-[#140B06]/96 border-[#D8A36E]/22 shadow-[0_10px_32px_rgba(10,5,3,0.4)]"
-          : "bg-[#140B06]/92 border-[#FAF7F2]/10 shadow-[0_6px_28px_rgba(10,5,3,0.24)]"
+          ? "bg-[#1D110A]/94 border-[#E5B887]/20 shadow-[0_10px_32px_rgba(14,7,4,0.34)]"
+          : "bg-[#24160F]/95 border-[#FAF7F2]/10 shadow-[0_6px_28px_rgba(20,11,7,0.18)]"
       }`}
     >
       <div
@@ -67,13 +67,13 @@ export default function SiteHeader({
           <motion.span
             whileHover={{ scale: 1.04 }}
             transition={{ type: "spring", stiffness: 420, damping: 26 }}
-            className={`font-editorial font-bold italic leading-none tracking-tight text-[#FAF7F2] group-hover:text-[#D8A36E] transition-all duration-300 ${
+            className={`font-editorial font-bold italic leading-none tracking-tight text-[#FAF7F2] group-hover:text-[#E5B887] transition-all duration-300 ${
               isScrolled ? "text-2xl sm:text-[34px]" : "text-3xl sm:text-[38px]"
             }`}
           >
             0205
           </motion.span>
-          <span className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-[#CBB197]/90">
+          <span className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-[#D7C3AE]/90">
             Coffee &amp; Tea
           </span>
         </Link>
@@ -94,7 +94,7 @@ export default function SiteHeader({
                 onMouseEnter={() => setHoveredHref(item.href)}
                 className={`relative px-3 py-1.5 text-xs tracking-[0.16em] uppercase transition-colors ${
                   isActive
-                    ? "text-[#D8A36E]"
+                    ? "text-[#E5B887]"
                     : "text-[#FAF7F2]/80 hover:text-[#FAF7F2]"
                 }`}
               >
@@ -102,7 +102,7 @@ export default function SiteHeader({
                   <motion.span
                     layoutId="header-nav-hover"
                     transition={{ type: "spring", stiffness: 420, damping: 32 }}
-                    className="absolute inset-0 rounded-full bg-[#FAF7F2]/8 border border-[#D8A36E]/22"
+                    className="absolute inset-0 rounded-full bg-[#FAF7F2]/8 border border-[#E5B887]/20"
                     aria-hidden="true"
                   />
                 )}
@@ -111,7 +111,7 @@ export default function SiteHeader({
                   <motion.span
                     layoutId="header-nav-active"
                     transition={{ type: "spring", stiffness: 420, damping: 32 }}
-                    className="absolute left-3 right-3 -bottom-0.5 h-[1.5px] rounded-full bg-[#D8A36E]"
+                    className="absolute left-3 right-3 -bottom-0.5 h-[1.5px] rounded-full bg-[#E5B887]"
                     aria-hidden="true"
                   />
                 )}
@@ -126,7 +126,7 @@ export default function SiteHeader({
               whileHover={{ scale: 1.04 }}
               whileTap={{ scale: 0.96 }}
               transition={{ type: "spring", stiffness: 420, damping: 24 }}
-              className="ml-2 rounded-full bg-[#986231] text-[#FAF7F2] px-5 py-2 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#AD733E] transition-colors cursor-pointer shadow-[0_4px_14px_rgba(152,98,49,0.32)]"
+              className="ml-2 rounded-full bg-[#B57F4A] text-[#FAF7F2] px-5 py-2 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#C9915A] transition-colors cursor-pointer shadow-[0_4px_14px_rgba(181,127,74,0.28)]"
             >
               Đặt Bàn
             </motion.button>
@@ -139,7 +139,7 @@ export default function SiteHeader({
             >
               <Link
                 href="/menu#dat-ban"
-                className="inline-block rounded-full bg-[#986231] text-[#FAF7F2] px-5 py-2 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#AD733E] transition-colors shadow-[0_4px_14px_rgba(152,98,49,0.32)]"
+                className="inline-block rounded-full bg-[#B57F4A] text-[#FAF7F2] px-5 py-2 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#C9915A] transition-colors shadow-[0_4px_14px_rgba(181,127,74,0.28)]"
               >
                 Đặt Bàn
               </Link>
@@ -155,7 +155,7 @@ export default function SiteHeader({
             whileTap={{ scale: 0.92 }}
             aria-expanded={mobileMenuOpen}
             aria-label={mobileMenuOpen ? "Đóng menu" : "Mở menu"}
-            className="w-10 h-10 rounded-full border border-[#FAF7F2]/20 bg-[#FAF7F2]/5 flex items-center justify-center text-[#FAF7F2] hover:border-[#D8A36E]/55 transition-colors cursor-pointer"
+            className="w-10 h-10 rounded-full border border-[#FAF7F2]/20 bg-[#FAF7F2]/5 flex items-center justify-center text-[#FAF7F2] hover:border-[#E5B887]/50 transition-colors cursor-pointer"
           >
             <svg
               viewBox="0 0 24 24"
@@ -225,7 +225,7 @@ export default function SiteHeader({
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-            className="md:hidden overflow-hidden bg-[#140B06]/98 border-t border-[#FAF7F2]/10"
+            className="md:hidden overflow-hidden bg-[#1C110B]/98 border-t border-[#FAF7F2]/10"
           >
             <div className="px-6 py-5 flex flex-col gap-3.5">
               {NAV_ITEMS.map((item, idx) => {
@@ -247,13 +247,13 @@ export default function SiteHeader({
                       onClick={() => setMobileMenuOpen(false)}
                       className={`flex items-center justify-between py-1 text-xs uppercase tracking-[0.18em] transition-colors ${
                         isActive
-                          ? "text-[#D8A36E] font-medium"
+                          ? "text-[#E5B887] font-medium"
                           : "text-[#FAF7F2]/85 hover:text-[#FAF7F2]"
                       }`}
                     >
                       <span>{item.label}</span>
                       {isActive && (
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#D8A36E]" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#E5B887]" />
                       )}
                     </Link>
                   </motion.div>
@@ -274,7 +274,7 @@ export default function SiteHeader({
                       setMobileMenuOpen(false);
                       onOpenBooking();
                     }}
-                    className="w-full rounded-full bg-[#986231] text-[#FAF7F2] py-2.5 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#AD733E] transition-colors cursor-pointer"
+                    className="w-full rounded-full bg-[#B57F4A] text-[#FAF7F2] py-2.5 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#C9915A] transition-colors cursor-pointer"
                   >
                     Đặt Bàn
                   </button>
@@ -282,7 +282,7 @@ export default function SiteHeader({
                   <Link
                     href="/menu#dat-ban"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="block w-full text-center rounded-full bg-[#986231] text-[#FAF7F2] py-2.5 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#AD733E] transition-colors"
+                    className="block w-full text-center rounded-full bg-[#B57F4A] text-[#FAF7F2] py-2.5 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#C9915A] transition-colors"
                   >
                     Đặt Bàn
                   </Link>

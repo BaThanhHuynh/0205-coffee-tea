@@ -53,7 +53,7 @@ function FullBleedIngredientBanner({
       initial={{ opacity: 0.3, clipPath: "inset(4% 2% 4% 2% round 24px)" }}
       whileInView={{ opacity: 1, clipPath: "inset(0% 0% 0% 0% round 0px)" }}
       transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
-      className="relative w-full min-h-[560px] sm:min-h-[620px] lg:min-h-[680px] overflow-hidden flex items-center border-y border-[#FAF7F2]/10 bg-[#100805]"
+      className="relative w-full min-h-[560px] sm:min-h-[620px] lg:min-h-[680px] overflow-hidden flex items-center border-y border-[#FAF7F2]/10 bg-[#140B06]"
     >
       {/* Parallax Full-Bleed Landscape Photography */}
       <motion.div
@@ -78,11 +78,11 @@ function FullBleedIngredientBanner({
 
       {/* Subtle Ambient Vignette Top/Bottom */}
       <div
-        className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-[#0D0704]/70 to-transparent pointer-events-none"
+        className="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-[#120A06]/65 to-transparent pointer-events-none"
         aria-hidden="true"
       />
       <div
-        className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#0D0704]/80 to-transparent pointer-events-none"
+        className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#120A06]/75 to-transparent pointer-events-none"
         aria-hidden="true"
       />
 
@@ -104,7 +104,7 @@ function FullBleedIngredientBanner({
             <h2 className="font-editorial font-bold italic text-3xl sm:text-4xl lg:text-5xl leading-[1.1] text-[#FAF7F2] drop-shadow-[0_2px_18px_rgba(0,0,0,0.45)]">
               {item.title}
             </h2>
-            <p className="text-base sm:text-lg font-medium text-[#D8A36E]/95 leading-relaxed">
+            <p className="text-base sm:text-lg font-medium text-[#E5B887]/95 leading-relaxed">
               {item.lead}
             </p>
           </motion.div>
@@ -121,7 +121,7 @@ function FullBleedIngredientBanner({
                 className="flex items-start gap-3 text-base leading-[1.75] text-[#FAF7F2]/92 font-light"
               >
                 <CheckCircle2
-                  className="w-4 h-4 mt-1.5 shrink-0 text-[#D8A36E]"
+                  className="w-4 h-4 mt-1.5 shrink-0 text-[#E5B887]"
                   strokeWidth={1.6}
                 />
                 <span>{line}</span>
@@ -140,9 +140,9 @@ function FullBleedIngredientBanner({
             {item.specs.map((sp) => (
               <div
                 key={sp.label}
-                className="rounded-xl bg-[#100805]/60 backdrop-blur-sm border border-[#FAF7F2]/12 px-4 py-3 space-y-0.5"
+                className="rounded-xl bg-[#140B06]/55 backdrop-blur-sm border border-[#FAF7F2]/12 px-4 py-3 space-y-0.5"
               >
-                <span className="block text-xs uppercase tracking-[0.16em] text-[#CBB197]/85">
+                <span className="block text-xs uppercase tracking-[0.16em] text-[#D7C3AE]/80">
                   {sp.label}
                 </span>
                 <span className="block text-sm font-semibold text-[#FAF7F2]">
@@ -166,7 +166,7 @@ export default function IngredientShowcaseClient({
   const [bookingOpen, setBookingOpen] = useState(false);
 
   return (
-    <div className="relative min-h-screen bg-[#EADFCB] text-[#1C100A] flex flex-col">
+    <div className="relative min-h-screen bg-[#F4EFE6] text-[#24160F] flex flex-col">
       <SiteHeader onOpenBooking={() => setBookingOpen(true)} />
       <IllustratedParchmentBackdrop />
 
@@ -180,7 +180,7 @@ export default function IngredientShowcaseClient({
           >
             <Link
               href="/"
-              className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#594234] hover:text-[#1C100A] transition-colors"
+              className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#6E5647] hover:text-[#24160F] transition-colors"
             >
               <ArrowLeft className="w-3.5 h-3.5" strokeWidth={1.3} />
               <span>Quay lại trang chủ 0205</span>
@@ -191,13 +191,13 @@ export default function IngredientShowcaseClient({
             initial={{ opacity: 0, y: 22 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-            className="space-y-5 border-b border-[rgba(28,16,10,0.12)] pb-10"
+            className="space-y-5 border-b border-[rgba(36,22,15,0.1)] pb-10"
           >
-            <h1 className="font-editorial font-bold italic text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-[#1C100A]">
+            <h1 className="font-editorial font-bold italic text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-[#24160F]">
               Từ Hạt Cà Phê Tươi, Lá Trà Thơm Đến Sự Nhất Quán Mỗi Ngày
             </h1>
 
-            <p className="text-base sm:text-lg leading-[1.85] text-[#594234] font-light max-w-[66ch]">
+            <p className="text-base sm:text-lg leading-[1.85] text-[#6E5647] font-light max-w-[66ch]">
               Một ly cà phê ngon không bắt đầu từ công thức cầu kỳ, mà bắt đầu
               từ việc chọn đúng nguyên liệu sạch và giữ kỷ luật nghiêm túc trong
               từng thao tác nhỏ nhất.

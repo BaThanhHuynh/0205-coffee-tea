@@ -73,7 +73,7 @@ export default function StoryDrawer({
             exit={{ opacity: 0 }}
             transition={{ duration: 0.28 }}
             onClick={onClose}
-            className="fixed inset-0 z-40 bg-[#1C100A]/24 backdrop-blur-[2px]"
+            className="fixed inset-0 z-40 bg-[#24160F]/18 backdrop-blur-[2px]"
             aria-hidden="true"
           />
 
@@ -92,13 +92,13 @@ export default function StoryDrawer({
               damping: 32,
               mass: 0.9,
             }}
-            className="fixed right-0 top-0 bottom-0 z-50 w-full max-w-[460px] bg-[#F3EBDD]/95 backdrop-blur-md border-l border-[rgba(28,16,10,0.1)] shadow-[-16px_0_48px_rgba(28,16,10,0.1)] flex flex-col overflow-y-auto"
+            className="fixed right-0 top-0 bottom-0 z-50 w-full max-w-[460px] bg-[#FAF7F2]/95 backdrop-blur-md border-l border-[rgba(36,22,15,0.08)] shadow-[-16px_0_48px_rgba(36,22,15,0.08)] flex flex-col overflow-y-auto"
           >
             {/* Top Header Bar */}
-            <div className="flex items-center justify-between px-7 pt-6 pb-4 border-b border-[rgba(28,16,10,0.08)]">
+            <div className="flex items-center justify-between px-7 pt-6 pb-4 border-b border-[rgba(36,22,15,0.07)]">
               <div className="flex items-center gap-2">
                 <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#9E3228]" />
-                <span className="text-xs uppercase tracking-[0.2em] text-[#594234] font-medium">
+                <span className="text-xs uppercase tracking-[0.2em] text-[#6E5647] font-medium">
                   {item.chapterBadge}
                 </span>
               </div>
@@ -107,7 +107,7 @@ export default function StoryDrawer({
                 type="button"
                 onClick={onClose}
                 aria-label="Đóng bảng thông tin"
-                className="w-9 h-9 rounded-full border border-[rgba(28,16,10,0.12)] flex items-center justify-center text-[#1C100A] hover:bg-[#1C100A] hover:text-[#FAF7F2] transition-colors duration-200 cursor-pointer"
+                className="w-9 h-9 rounded-full border border-[rgba(36,22,15,0.1)] flex items-center justify-center text-[#24160F] hover:bg-[#24160F] hover:text-[#FAF7F2] transition-colors duration-200 cursor-pointer"
               >
                 <X className="w-4 h-4" strokeWidth={1.25} />
               </button>
@@ -118,7 +118,7 @@ export default function StoryDrawer({
               {/* Landmark Photograph + Inline Gallery Switcher when viewing Tây Ninh / Trà Vinh places */}
               {item && isLandmark && (
                 <div className="space-y-2.5">
-                  <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[rgba(28,16,10,0.1)] bg-[#DDD0BC]">
+                  <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl border border-[rgba(36,22,15,0.08)] bg-[#EAE2D3]">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={item.imageUrl}
@@ -131,18 +131,18 @@ export default function StoryDrawer({
                       <button
                         type="button"
                         onClick={() => handleStepLandmark(-1)}
-                        className="inline-flex items-center gap-1.5 rounded-full border border-[rgba(28,16,10,0.14)] px-3 py-1.5 text-xs text-[#1C100A] hover:bg-[#1C100A] hover:text-[#FAF7F2] transition-colors cursor-pointer"
+                        className="inline-flex items-center gap-1.5 rounded-full border border-[rgba(36,22,15,0.12)] px-3 py-1.5 text-xs text-[#24160F] hover:bg-[#24160F] hover:text-[#FAF7F2] transition-colors cursor-pointer"
                       >
                         <ChevronLeft className="w-3.5 h-3.5" strokeWidth={1.3} />
                         <span>Địa điểm trước</span>
                       </button>
-                      <span className="text-xs tracking-[0.18em] text-[#594234] tabular-nums">
+                      <span className="text-xs tracking-[0.18em] text-[#6E5647] tabular-nums">
                         0{currentIdx + 1} / 0{siblingList.length}
                       </span>
                       <button
                         type="button"
                         onClick={() => handleStepLandmark(1)}
-                        className="inline-flex items-center gap-1.5 rounded-full border border-[rgba(28,16,10,0.14)] px-3 py-1.5 text-xs text-[#1C100A] hover:bg-[#1C100A] hover:text-[#FAF7F2] transition-colors cursor-pointer"
+                        className="inline-flex items-center gap-1.5 rounded-full border border-[rgba(36,22,15,0.12)] px-3 py-1.5 text-xs text-[#24160F] hover:bg-[#24160F] hover:text-[#FAF7F2] transition-colors cursor-pointer"
                       >
                         <span>Địa điểm tiếp</span>
                         <ChevronRight className="w-3.5 h-3.5" strokeWidth={1.3} />
@@ -153,19 +153,19 @@ export default function StoryDrawer({
               )}
 
               <div className="space-y-3">
-                <div className="flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#855326]">
+                <div className="flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#B57F4A]">
                   <Compass className="w-3.5 h-3.5" strokeWidth={1.25} />
                   <span>{item.coordinates}</span>
                 </div>
 
                 <h2
                   id="drawer-title"
-                  className="font-editorial font-bold text-3xl sm:text-4xl leading-[1.15] text-[#1C100A] italic"
+                  className="font-editorial font-bold text-3xl sm:text-4xl leading-[1.15] text-[#24160F] italic"
                 >
                   {item.title}
                 </h2>
 
-                <div className="flex items-start gap-2 pt-1 text-xs text-[#594234]">
+                <div className="flex items-start gap-2 pt-1 text-xs text-[#6E5647]">
                   <MapPin
                     className="w-3.5 h-3.5 mt-0.5 shrink-0 text-[#4B664C]"
                     strokeWidth={1.25}
@@ -174,22 +174,22 @@ export default function StoryDrawer({
                 </div>
               </div>
 
-              <p className="text-base leading-[1.75] text-[#1C100A]/85 font-light">
+              <p className="text-base leading-[1.75] text-[#24160F]/85 font-light">
                 {item.story}
               </p>
 
               {/* Hairline Spec Grid */}
-              <div className="border-t border-b border-[rgba(28,16,10,0.1)] py-5">
-                <p className="text-xs uppercase tracking-[0.2em] text-[#594234] mb-4">
+              <div className="border-t border-b border-[rgba(36,22,15,0.08)] py-5">
+                <p className="text-xs uppercase tracking-[0.2em] text-[#6E5647] mb-4">
                   Thông Tin Địa Danh &amp; Cảm Hứng
                 </p>
                 <div className="grid grid-cols-2 gap-x-5 gap-y-4">
                   {item.specs.map((spec) => (
                     <div key={spec.label} className="space-y-1">
-                      <dt className="text-xs text-[#594234]">
+                      <dt className="text-xs text-[#6E5647]">
                         {spec.label}
                       </dt>
-                      <dd className="text-sm font-medium text-[#1C100A]">
+                      <dd className="text-sm font-medium text-[#24160F]">
                         {spec.value}
                       </dd>
                     </div>
@@ -199,19 +199,19 @@ export default function StoryDrawer({
 
               {/* Tasting Notes Bars */}
               <div className="space-y-4">
-                <p className="text-xs uppercase tracking-[0.2em] text-[#594234]">
+                <p className="text-xs uppercase tracking-[0.2em] text-[#6E5647]">
                   Sắc Độ Cảm Xúc &amp; Hương Vị
                 </p>
                 <div className="space-y-3.5">
                   {item.tastingNotes.map((note, idx) => (
                     <div key={note.label} className="space-y-1.5">
-                      <div className="flex items-center justify-between text-xs text-[#1C100A]">
+                      <div className="flex items-center justify-between text-xs text-[#24160F]">
                         <span>{note.label}</span>
-                        <span className="text-[#594234] tabular-nums">
+                        <span className="text-[#6E5647] tabular-nums">
                           {note.value}%
                         </span>
                       </div>
-                      <div className="h-[3px] w-full rounded-full bg-[#1C100A]/10 overflow-hidden">
+                      <div className="h-[3px] w-full rounded-full bg-[#24160F]/8 overflow-hidden">
                         <motion.div
                           initial={{ width: 0 }}
                           animate={{ width: `${note.value}%` }}
@@ -222,10 +222,10 @@ export default function StoryDrawer({
                           }}
                           className={`h-full rounded-full ${
                             idx === 0
-                              ? "bg-[#986231]"
+                              ? "bg-[#B57F4A]"
                               : idx === 1
                               ? "bg-[#4B664C]"
-                              : "bg-[#1C100A]/75"
+                              : "bg-[#24160F]/75"
                           }`}
                         />
                       </div>
@@ -236,14 +236,14 @@ export default function StoryDrawer({
             </div>
 
             {/* Bottom CTA */}
-            <div className="px-7 py-6 border-t border-[rgba(28,16,10,0.08)] bg-[#EADFCB]/65">
+            <div className="px-7 py-6 border-t border-[rgba(36,22,15,0.07)] bg-[#F4EFE6]/60">
               <button
                 type="button"
                 onClick={() => {
                   onClose();
                   onNavigateTarget(item.ctaHref);
                 }}
-                className="w-full flex items-center justify-between rounded-full bg-[#1C100A] text-[#FAF7F2] px-6 py-3.5 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#2C1B12] transition-colors duration-200 cursor-pointer"
+                className="w-full flex items-center justify-between rounded-full bg-[#24160F] text-[#FAF7F2] px-6 py-3.5 text-xs uppercase tracking-[0.18em] font-medium hover:bg-[#3A251A] transition-colors duration-200 cursor-pointer"
               >
                 <span>{item.ctaLabel}</span>
                 <ArrowUpRight className="w-4 h-4" strokeWidth={1.25} />
