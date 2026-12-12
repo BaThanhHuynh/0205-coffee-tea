@@ -1,15 +1,15 @@
 "use client";
 
 import React, { useRef, useState } from "react";
-import Link from "next/link";
 import { motion, useScroll, useTransform } from "framer-motion";
-import { ArrowLeft, CheckCircle2 } from "lucide-react";
+import { CheckCircle2 } from "lucide-react";
 import { useSmoothScroll } from "@/lib/useSmoothScroll";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
 import MasterpieceMarquee from "@/components/MasterpieceMarquee";
 import { IllustratedParchmentBackdrop } from "@/components/ScrollStoryScenes";
 import ReservationModal from "@/components/ReservationModal";
+import WordRevealHeading from "@/components/WordRevealHeading";
 
 export interface IngredientBannerStep {
   step: string;
@@ -53,7 +53,7 @@ function FullBleedIngredientBanner({
       initial={{ opacity: 0.3, clipPath: "inset(4% 2% 4% 2% round 24px)" }}
       whileInView={{ opacity: 1, clipPath: "inset(0% 0% 0% 0% round 0px)" }}
       transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
-      className="relative w-full min-h-[560px] sm:min-h-[620px] lg:min-h-[680px] overflow-hidden flex items-center border-y border-[#FAF7F2]/10 bg-[#140B06]"
+      className="relative w-full min-h-[560px] sm:min-h-[620px] lg:min-h-[680px] overflow-hidden flex items-center bg-[#140B06]"
     >
       {/* Parallax Full-Bleed Landscape Photography */}
       <motion.div
@@ -87,7 +87,7 @@ function FullBleedIngredientBanner({
       />
 
       {/* Text Content Directly Inside the Full-Bleed Visual */}
-      <div className="relative z-10 w-full max-w-[1320px] mx-auto px-6 sm:px-10 md:px-16 lg:px-24 py-16 sm:py-20">
+      <div className="relative z-10 w-full max-w-[1520px] mx-auto px-5 sm:px-8 md:px-10 lg:px-12 py-16 sm:py-20">
         <div
           className={`max-w-[680px] space-y-6 ${
             isRight ? "lg:ml-auto" : "lg:mr-auto"
@@ -135,7 +135,7 @@ function FullBleedIngredientBanner({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.2 }}
             transition={{ duration: 0.6, delay: 0.34 }}
-            className="pt-5 mt-2 border-t border-[#FAF7F2]/20 grid grid-cols-1 sm:grid-cols-2 gap-4"
+            className="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-4"
           >
             {item.specs.map((sp) => (
               <div
@@ -170,39 +170,30 @@ export default function IngredientShowcaseClient({
       <SiteHeader onOpenBooking={() => setBookingOpen(true)} />
       <IllustratedParchmentBackdrop />
 
-      <main className="relative z-10 flex-1 pt-28">
+      <main className="relative z-10 flex-1 pt-24 sm:pt-28">
         {/* Editorial Page Intro Header */}
-        <div className="max-w-[1260px] mx-auto px-6 sm:px-10 md:px-16 pb-12 space-y-8">
-          <motion.div
-            initial={{ opacity: 0, x: -16 }}
-            animate={{ opacity: 1, x: 0 }}
-            transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-          >
-            <Link
-              href="/"
-              className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#6E5647] hover:text-[#24160F] transition-colors"
+        <div className="max-w-[1520px] mx-auto px-5 sm:px-8 md:px-10 lg:px-12 pb-8 sm:pb-10">
+          <section className="space-y-4">
+            <WordRevealHeading
+              text="Từ Hạt Cà Phê Tươi, Lá Trà Thơm Đến Sự Nhất Quán Mỗi Ngày"
+              className="font-editorial font-bold italic text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-[#24160F]"
+            />
+
+            <motion.p
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: 0.65,
+                delay: 0.45,
+                ease: [0.22, 1, 0.36, 1],
+              }}
+              className="text-base sm:text-lg leading-[1.85] text-[#6E5647] font-light max-w-[66ch]"
             >
-              <ArrowLeft className="w-3.5 h-3.5" strokeWidth={1.3} />
-              <span>Quay lại trang chủ 0205</span>
-            </Link>
-          </motion.div>
-
-          <motion.section
-            initial={{ opacity: 0, y: 22 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.75, ease: [0.22, 1, 0.36, 1] }}
-            className="space-y-5 border-b border-[rgba(36,22,15,0.1)] pb-10"
-          >
-            <h1 className="font-editorial font-bold italic text-4xl sm:text-5xl lg:text-6xl leading-[1.08] text-[#24160F]">
-              Từ Hạt Cà Phê Tươi, Lá Trà Thơm Đến Sự Nhất Quán Mỗi Ngày
-            </h1>
-
-            <p className="text-base sm:text-lg leading-[1.85] text-[#6E5647] font-light max-w-[66ch]">
               Một ly cà phê ngon không bắt đầu từ công thức cầu kỳ, mà bắt đầu
               từ việc chọn đúng nguyên liệu sạch và giữ kỷ luật nghiêm túc trong
               từng thao tác nhỏ nhất.
-            </p>
-          </motion.section>
+            </motion.p>
+          </section>
         </div>
 
         {/* Sequential Full-Bleed Horizontal Banners */}
@@ -215,7 +206,7 @@ export default function IngredientShowcaseClient({
       </main>
 
       {/* Bold Continuous Right-to-Left Marquee (exclusive to /nguyen-lieu) */}
-      <MasterpieceMarquee size="large" />
+      <MasterpieceMarquee size="large" durationSeconds={76} />
 
       <SiteFooter />
 

@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Mail, MapPin, Phone } from "lucide-react";
+import BrandLogo from "@/components/BrandLogo";
 
 export interface SiteFooterProps {
   footerRef?: React.RefObject<HTMLElement | null>;
@@ -64,21 +65,16 @@ export default function SiteFooter({ footerRef }: SiteFooterProps) {
   return (
     <footer
       ref={footerRef}
-      className="relative z-10 bg-[#1B100A] text-[#FAF7F2] border-t border-[#FAF7F2]/10 py-7 md:py-9"
+      className="relative z-10 bg-[#1B100A] text-[#FAF7F2] py-7 md:py-9"
     >
-      <div className="max-w-[1400px] mx-auto px-5 sm:px-8 md:px-12 grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 lg:gap-10 items-start text-left">
+      <div className="max-w-[1520px] mx-auto px-5 sm:px-8 md:px-10 lg:px-12 grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8 lg:gap-10 items-start text-left">
         {/* Left: Large Logo & Brand + Copyright */}
         <div className="md:col-span-4 space-y-2">
           <Link
             href="/"
-            className="inline-flex items-baseline gap-3 group"
+            className="inline-flex items-center group"
           >
-            <span className="font-editorial font-bold italic text-4xl sm:text-[46px] tracking-tight leading-none text-[#FAF7F2] group-hover:text-[#E5B887] transition-colors">
-              0205
-            </span>
-            <span className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-[#D7C3AE]/90">
-              Coffee &amp; Tea
-            </span>
+            <BrandLogo className="h-[54px] sm:h-[64px] w-auto text-[#FAF7F2] group-hover:text-[#E5B887] transition-colors" />
           </Link>
           <p className="text-xs sm:text-sm text-[#FAF7F2]/70 font-light">
             © 2026 0205 Coffee &amp; Tea. All rights reserved.
@@ -134,7 +130,7 @@ export default function SiteFooter({ footerRef }: SiteFooterProps) {
         {/* Right: Social Follow (Left-aligned uniformly) */}
         <div className="md:col-span-3 space-y-2.5 text-left">
           <p className="font-editorial font-bold italic text-xl text-[#FAF7F2]">
-            Theo dõi tụi mình
+            Theo dõi 0205
           </p>
           <div className="flex items-center justify-start gap-2.5">
             {SOCIAL_LINKS.map((social) => (

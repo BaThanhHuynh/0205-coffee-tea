@@ -3,7 +3,7 @@
 import React, { useCallback, useRef, useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { PHIN_MENU, PhinMenuItem, TEA_MENU } from "@/data/storyChapters";
+import { OTHER_MENU, PHIN_MENU, TEA_MENU } from "@/data/storyChapters";
 import { useSmoothScroll } from "@/lib/useSmoothScroll";
 import SiteHeader from "@/components/SiteHeader";
 import SiteFooter from "@/components/SiteFooter";
@@ -18,28 +18,16 @@ import MasterpieceMarquee, {
 import GoogleMapSection from "@/components/GoogleMapSection";
 import ReservationModal from "@/components/ReservationModal";
 
-const HERO_COFFEE_ITEM = PHIN_MENU[0]; // Phin Sữa Đá 0205
-const HERO_TEA_ITEM = TEA_MENU[2]; // Trà Atiso Đỏ Hoa Hồng
-const HERO_OTHER_ITEM: PhinMenuItem = {
-  ...TEA_MENU[1],
-  palette: {
-    topColor: "#9C511E",
-    midColor: "#C97A36",
-    bottomColor: "#EDC791",
-    foamColor: "#FFF8EE",
-    hasIce: true,
-    accentColor: "#9C511E",
-    useDarkInk: false,
-  },
-};
+const HERO_COFFEE_ITEM = PHIN_MENU[0]; // Phin Sữa Đá
+const HERO_TEA_ITEM = TEA_MENU[0]; // Trà Vải Hạt Chia
+const HERO_OTHER_ITEM = OTHER_MENU[6]; // Matcha Latte
 
 const HOME_SLOGAN_SEGMENTS: MarqueeSegment[] = [
-  { text: "Hai miền đất", className: "text-[#1D120C]" },
-  { text: "góp trọn", className: "text-[#D4500A] inline-block translate-y-1" },
-  { text: "chân tình", className: "text-[#B57F4A] inline-block -translate-y-1" },
-  { text: "trong từng", className: "text-[#1D120C]" },
-  { text: "sản phẩm của", className: "text-[#D4500A] inline-block translate-y-1" },
-  { text: "0205", className: "font-editorial italic text-[#9E3228] inline-block -translate-y-0.5" },
+  { text: "Chọn Điều Tử Tế", className: "text-[#000000]" },
+  { text: "Làm Gốc", className: "text-[#000000] inline-block translate-y-1" },
+  { text: ", Lấy Chất", className: "text-[#000000] inline-block -translate-y-1" },
+  { text: "Lượng Làm", className: "text-[#000000]" },
+  { text: "Lời Gửi Trao", className: "text-[#000000] inline-block translate-y-1" },
 ];
 
 export default function EditorialExperience() {
@@ -91,7 +79,7 @@ export default function EditorialExperience() {
           {/* Full-bleed edge-to-edge phin coffee background with soft dark scrim */}
           <div className="absolute inset-0 z-0 pointer-events-none select-none overflow-hidden">
             <motion.img
-              src="/images/hero-phin-bg.webp"
+              src="/assets/images/brand/hero-phin-bg.webp"
               alt=""
               aria-hidden="true"
               initial={{ opacity: 0, scale: 1.08 }}
@@ -111,14 +99,14 @@ export default function EditorialExperience() {
         {/* SLOGAN MARQUEE BAND — CHẠY TỪ PHẢI SANG LIÊN TỤC TỪ TỪ */}
         <MasterpieceMarquee
           segments={HOME_SLOGAN_SEGMENTS}
-          durationSeconds={38}
+          durationSeconds={76}
           ariaLabel="Slogan 0205 Coffee & Tea"
         />
 
         {/* 2. FULL-BLEED CÀ PHÊ BANNER — FADE TỪ TRÁI SANG PHẢI */}
         <section
           id="home-coffee-showcase"
-          className="relative z-[22] w-full overflow-hidden lg:overflow-visible bg-[#0E0704] text-[#FAF7F2] py-12 sm:py-14 lg:py-0 lg:h-[360px] flex items-center border-t border-[#FAF7F2]/10"
+          className="relative z-[22] w-full overflow-hidden lg:overflow-visible bg-[#0E0704] text-[#FAF7F2] py-12 sm:py-14 lg:py-0 lg:h-[360px] flex items-center"
         >
           {/* Dramatic dark espresso-left to warm roasted-caramel glow clipped inside banner */}
           <div
@@ -135,7 +123,7 @@ export default function EditorialExperience() {
             <div className="absolute left-1/2 -translate-x-1/2 top-[28%] lg:left-auto lg:translate-x-0 lg:right-[12%] lg:top-1/2 -translate-y-1/2 w-[320px] h-[320px] sm:w-[440px] sm:h-[440px] rounded-full bg-[#C8935A]/18 blur-3xl" />
           </div>
 
-          <div className="relative z-10 w-full max-w-[1260px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div className="relative z-10 w-full max-w-[1520px] mx-auto px-5 sm:px-8 md:px-10 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Copy Block (desktop) / Second on mobile — Fade Left to Right */}
             <motion.div
               initial={{ opacity: 0, x: -56 }}
@@ -193,7 +181,7 @@ export default function EditorialExperience() {
         {/* 3. FULL-BLEED TRÀ BANNER — FADE TỪ PHẢI SANG TRÁI */}
         <section
           id="home-tea-showcase"
-          className="relative z-[24] w-full overflow-hidden lg:overflow-visible bg-[#1E3B27] text-[#FAF7F2] py-12 sm:py-14 lg:py-0 lg:h-[360px] flex items-center border-t border-[#FAF7F2]/12"
+          className="relative z-[24] w-full overflow-hidden lg:overflow-visible bg-[#1E3B27] text-[#FAF7F2] py-12 sm:py-14 lg:py-0 lg:h-[360px] flex items-center"
         >
           {/* Brighter botanical forest-sage backdrop clipped inside banner */}
           <div
@@ -210,7 +198,7 @@ export default function EditorialExperience() {
             <div className="absolute left-1/2 -translate-x-1/2 top-[28%] lg:left-[12%] lg:translate-x-0 lg:top-1/2 -translate-y-1/2 w-[320px] h-[320px] sm:w-[440px] sm:h-[440px] rounded-full bg-[#8FC08A]/24 blur-3xl" />
           </div>
 
-          <div className="relative z-10 w-full max-w-[1260px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div className="relative z-10 w-full max-w-[1520px] mx-auto px-5 sm:px-8 md:px-10 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Cutout Tea Cup (first on mobile & desktop) — Oversized & overflowing banner top/bottom */}
             <motion.div
               initial={{ opacity: 0, x: 32 }}
@@ -267,7 +255,7 @@ export default function EditorialExperience() {
         {/* 4. FULL-BLEED KHÁC BANNER — MÀU BE ẤM, FADE TỪ TRÁI SANG PHẢI */}
         <section
           id="home-other-showcase"
-          className="relative z-[26] w-full overflow-hidden lg:overflow-visible bg-[#E7DAC5] text-[#24160F] py-12 sm:py-14 lg:py-0 lg:h-[360px] flex items-center border-t border-[#24160F]/10"
+          className="relative z-[26] w-full overflow-hidden lg:overflow-visible bg-[#E7DAC5] text-[#24160F] py-12 sm:py-14 lg:py-0 lg:h-[360px] flex items-center"
         >
           {/* Warm beige backdrop with soft cream glow behind cup */}
           <div
@@ -284,7 +272,7 @@ export default function EditorialExperience() {
             <div className="absolute left-1/2 -translate-x-1/2 top-[28%] lg:left-auto lg:translate-x-0 lg:right-[12%] lg:top-1/2 -translate-y-1/2 w-[320px] h-[320px] sm:w-[440px] sm:h-[440px] rounded-full bg-[#FAF7F2]/55 blur-3xl" />
           </div>
 
-          <div className="relative z-10 w-full max-w-[1260px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div className="relative z-10 w-full max-w-[1520px] mx-auto px-5 sm:px-8 md:px-10 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             {/* Left Copy Block (desktop) / Second on mobile — Fade Left to Right */}
             <motion.div
               initial={{ opacity: 0, x: -56 }}

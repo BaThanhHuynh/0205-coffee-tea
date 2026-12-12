@@ -1,0 +1,128 @@
+- generic [active] [ref=f5e1]:
+  - generic [ref=f5e2]:
+    - banner [ref=f5e3]:
+      - generic [ref=f5e4]:
+        - link [ref=f5e5] [cursor=pointer]:
+          - /url: /
+          - img "0205 Coffee & Tea" [ref=f5e7]:
+            - generic [ref=f5e13]: COFFEE & TEA
+        - navigation "Điều hướng chính" [ref=f5e14]:
+          - link "Chọn Lọc Nguyên Liệu" [ref=f5e15] [cursor=pointer]:
+            - /url: /nguyen-lieu
+          - link "Về Chúng Mình" [ref=f5e16] [cursor=pointer]:
+            - /url: /ve-chung-minh
+          - link "Hành Trình" [ref=f5e18] [cursor=pointer]:
+            - /url: /hanh-trinh
+          - link "Menu" [ref=f5e19] [cursor=pointer]:
+            - /url: /menu
+          - button "Đặt Bàn" [ref=f5e20] [cursor=pointer]
+    - main [ref=f5e21]:
+      - generic [ref=f5e24]:
+        - heading "0205 – Từ Một Ước Mơ Nhỏ Đến Một Góc Cà Phê Phin 0205" [level=1] [ref=f5e25]:
+          - generic [aria-hidden] [ref=f5e26]:
+            - generic [ref=f5e27]: "0205"
+            - generic [ref=f5e29]: –
+            - generic [ref=f5e31]: Từ
+            - generic [ref=f5e33]: Một
+            - generic [ref=f5e35]: Ước
+            - generic [ref=f5e37]: Mơ
+            - generic [ref=f5e39]: Nhỏ
+            - generic [ref=f5e41]: Đến
+            - generic [ref=f5e43]: Một
+            - generic [ref=f5e45]: Góc
+            - generic [ref=f5e47]: Cà
+            - generic [ref=f5e49]: Phê
+            - generic [ref=f5e51]: Phin
+            - generic [ref=f5e53]: "0205"
+        - generic [ref=f5e55]: Cuộn xuống
+      - region "Hành trình 0205 — Về Chúng Mình" [ref=f5e60]:
+        - generic [ref=f5e62]:
+          - article [ref=f5e63]:
+            - generic [ref=f5e64]:
+              - generic [ref=f5e65]:
+                - heading "Tình yêu cà phê từ cô gái Tây Ninh" [level=2] [ref=f5e69]
+                - paragraph [ref=f5e73]: Mỗi câu chuyện đều có một khởi đầu. Với 0205, khởi đầu ấy đến từ tình yêu cà phê của một cô gái đến từ Tây Ninh và ước mơ về một góc nhỏ cà phê mang dấu ấn riêng của mình.
+              - generic [ref=f5e74]:
+                - img "Ly cà phê sữa đá trên khay gỗ bên cạnh cuốn sách và hai ly trà ấm trên mặt bàn gỗ" [ref=f5e76]
+                - paragraph [ref=f5e77]: 01 • Giấc mơ đầu tiên bên ly cà phê phin ấm áp
+          - article [ref=f5e78]:
+            - generic [ref=f5e79]:
+              - generic [ref=f5e80]:
+                - heading "Những lần ngồi sau xe anh kể chuyện về 0205" [level=2] [ref=f5e84]
+                - paragraph [ref=f5e88]: Ngày ấy, ước mơ vẫn chỉ nằm trong những câu chuyện thường ngày. Là những lần ngồi sau xe anh, mình kể về một góc quán nhỏ, về những điều mình muốn làm, về cách mình hình dung nơi ấy sẽ ra sao. Có những dự định được nhắc đi nhắc lại, có những ý tưởng còn dang dở và cũng chẳng biết đến bao giờ mới có thể thực hiện.
+              - generic [ref=f5e89]:
+                - img "Hai người đội mũ bảo hiểm ngồi trên xe máy buổi tối dưới ánh đèn đường, cô gái ngồi sau nhìn vào ống kính cùng anh" [ref=f5e91]
+                - paragraph [ref=f5e92]: 02 • Hành trình ngồi sau xe anh kể chuyện về góc quán nhỏ
+          - article [ref=f5e93]:
+            - generic [ref=f5e94]:
+              - generic [ref=f5e95]:
+                - heading "Anh lắng nghe và cùng tin vào ước mơ ấy" [level=2] [ref=f5e99]
+                - paragraph [ref=f5e103]: Nhưng thật may, trên hành trình ấy, mình luôn có anh đồng hành. Anh lắng nghe những câu chuyện đôi khi chỉ bắt đầu từ một ý tưởng vu vơ, ủng hộ niềm đam mê của mình và cùng mình tin rằng một ngày nào đó, chúng mình sẽ biến những điều ấy thành hiện thực.
+              - generic [ref=f5e104]:
+                - generic "Video ghi lại khoảnh khắc hai người ngồi cạnh nhau bên bàn gỗ, cùng trò chuyện và lắng nghe ước mơ về góc quán 0205" [ref=f5e106]
+                - paragraph [ref=f5e107]: 03 • Những buổi tối cùng nhau phác thảo từng ý tưởng nhỏ
+          - article [ref=f5e108]:
+            - generic [ref=f5e109]:
+              - generic [ref=f5e110]:
+                - heading "Dấu ấn riêng từ năm sinh của hai vợ chồng" [level=2] [ref=f5e114]
+                - generic [ref=f5e117]:
+                  - paragraph [ref=f5e118]: Từ những câu chuyện trên những chuyến xe, từ những dự định nhỏ và những lần cùng nhau nghĩ về tương lai, 0205 dần được hình thành.
+                  - paragraph [ref=f5e119]: Cái tên 0205 được lấy từ hai số cuối trong năm sinh của hai vợ chồng. Một cái tên giản dị, mang dấu ấn riêng của hai người và cũng là tên gọi mà chúng mình dành cho đứa con tinh thần đã cùng nhau ấp ủ.
+              - generic [ref=f5e120]:
+                - img "Trang sổ tay ghi hai con số 02 và 05 nối với nhau bằng trái tim nhỏ bên cặp nhẫn cưới, hạt cà phê và chiếc phin nhôm" [ref=f5e122]
+                - paragraph [ref=f5e123]: 04 • 02 & 05 — Hai con số gắn kết thành tên gọi đứa con tinh thần
+          - article [ref=f5e124]:
+            - generic [ref=f5e125]:
+              - generic [ref=f5e126]:
+                - heading "Góc nhỏ thành hiện thực" [level=2] [ref=f5e130]
+                - generic [ref=f5e133]:
+                  - paragraph [ref=f5e134]: Và rồi, điều từng chỉ xuất hiện trong những câu chuyện ngày ấy đã trở thành hiện thực.
+                  - paragraph [ref=f5e135]: 0205 ra đời – không chỉ là một góc nhỏ dành cho cà phê, mà còn là nơi lưu giữ niềm đam mê của một người, sự đồng hành của một người và ước mơ chung của cả hai.
+                  - paragraph [ref=f5e136]: Chào mừng bạn đến với 0205!
+              - generic [ref=f5e137]:
+                - img "Góc quán cà phê phin 0205 ấm áp ánh đèn vàng với hai vợ chồng đứng quầy mỉm cười chào đón khách ghé thăm" [ref=f5e139]
+                - paragraph [ref=f5e140]: 05 • Góc cà phê mang tên chúng mình chính thức đón bạn
+      - generic [ref=f5e146]:
+        - generic [ref=f5e147]:
+          - generic [ref=f5e148]: Gửi bạn từ 0205
+          - heading "MỘT GÓC NHỎ, GỬI TRỌN CHÂN TÌNH" [level=3] [ref=f5e151]
+          - blockquote [ref=f5e152]: “0205 có thể chưa phải là một nơi thật lớn, cũng chẳng có điều gì quá xa hoa. Nhưng trong từng ly nước được trao đi, chúng mình luôn gửi gắm sự chỉn chu, tâm huyết và niềm vui của những người đang từng ngày vun đắp cho ước mơ của mình.”
+        - generic [ref=f5e153]:
+          - paragraph [ref=f5e154]: Với chúng mình, mỗi vị khách ghé 0205 đều là một niềm vui. Dù là một ly cà phê mang đi, một buổi chiều ngồi lại hay đôi ba câu chuyện vu vơ, tất cả đều trở thành những kỷ niệm đáng quý trên hành trình trưởng thành của 0205.
+          - paragraph [ref=f5e155]: Cảm ơn bạn đã dành một chút thời gian ghé thăm và cho chúng mình cơ hội được phục vụ.
+          - paragraph [ref=f5e156]: Hy vọng 0205 sẽ luôn là một góc nhỏ thân quen, nơi bạn có thể tìm thấy một thức uống yêu thích và một chút bình yên giữa những bộn bề thường nhật.
+    - contentinfo [ref=f5e157]:
+      - generic [ref=f5e158]:
+        - generic [ref=f5e159]:
+          - link [ref=f5e160] [cursor=pointer]:
+            - /url: /
+            - img "0205 Coffee & Tea" [ref=f5e161]:
+              - generic [ref=f5e167]: COFFEE & TEA
+          - paragraph [ref=f5e168]: © 2026 0205 Coffee & Tea. All rights reserved.
+        - generic [ref=f5e169]:
+          - paragraph [ref=f5e170]:
+            - generic [ref=f5e174]:
+              - strong [ref=f5e175]: "Địa chỉ:"
+              - text: 15/05, Đường TA05, Phường Thới An, Thành phố Hồ Chí Minh, Việt Nam
+          - paragraph [ref=f5e176]:
+            - generic [ref=f5e180]:
+              - strong [ref=f5e181]: "Email liên hệ:"
+              - link "0205coffetea@gmail.com" [ref=f5e182] [cursor=pointer]:
+                - /url: mailto:0205coffetea@gmail.com
+          - paragraph [ref=f5e183]:
+            - generic [ref=f5e186]:
+              - strong [ref=f5e187]: "Hotline:"
+              - link "0394950934" [ref=f5e188] [cursor=pointer]:
+                - /url: tel:0394950934
+        - generic [ref=f5e189]:
+          - paragraph [ref=f5e190]: Theo dõi 0205
+          - generic [ref=f5e191]:
+            - link "Facebook" [ref=f5e192] [cursor=pointer]:
+              - /url: https://facebook.com
+            - link "TikTok" [ref=f5e195] [cursor=pointer]:
+              - /url: https://tiktok.com
+            - link "Instagram" [ref=f5e198] [cursor=pointer]:
+              - /url: https://instagram.com
+            - link "YouTube" [ref=f5e203] [cursor=pointer]:
+              - /url: https://youtube.com
+  - alert [ref=f5e206]

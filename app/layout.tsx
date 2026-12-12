@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
+import {
+  Cormorant_Garamond,
+  Montserrat,
+  Plus_Jakarta_Sans,
+} from "next/font/google";
 import "./globals.css";
 
 const cormorantGaramond = Cormorant_Garamond({
@@ -7,6 +11,13 @@ const cormorantGaramond = Cormorant_Garamond({
   subsets: ["latin", "vietnamese"],
   weight: ["400", "500", "600", "700"],
   style: ["normal", "italic"],
+  display: "swap",
+});
+
+const montserratLogoSub = Montserrat({
+  variable: "--font-logo-sub",
+  subsets: ["latin"],
+  weight: ["600"],
   display: "swap",
 });
 
@@ -37,7 +48,7 @@ export const metadata: Metadata = {
       "Hành trình của hai đứa sinh viên từ Tây Ninh và Trà Vinh mở nên góc cà phê phin và trà thanh nhiệt 0205.",
     images: [
       {
-        url: "/images/hero-phin-bg.webp",
+        url: "/assets/images/brand/hero-phin-bg.webp",
         alt: "0205 Coffee & Tea — Cà Phê Phin & Trà Thanh Nhiệt",
       },
     ],
@@ -47,7 +58,7 @@ export const metadata: Metadata = {
     title: "0205 Coffee & Tea",
     description:
       "Hành trình của hai đứa sinh viên từ Tây Ninh và Trà Vinh mở nên góc cà phê phin và trà thanh nhiệt 0205.",
-    images: ["/images/hero-phin-bg.webp"],
+    images: ["/assets/images/brand/hero-phin-bg.webp"],
   },
 };
 
@@ -55,7 +66,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="vi"
-      className={`${cormorantGaramond.variable} ${plusJakartaSans.variable} antialiased`}
+      className={`${cormorantGaramond.variable} ${montserratLogoSub.variable} ${plusJakartaSans.variable} antialiased`}
     >
       <body className="min-h-screen bg-[#F4EFE6] text-[#24160F] font-sans selection:bg-[#B57F4A]/20 selection:text-[#24160F] overflow-x-clip">
         {children}

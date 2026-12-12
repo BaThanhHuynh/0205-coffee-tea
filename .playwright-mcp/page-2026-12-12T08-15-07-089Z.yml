@@ -1,0 +1,285 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - banner [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - link [ref=f1e5] [cursor=pointer]:
+          - /url: /
+          - img "0205 Coffee & Tea" [ref=f1e7]:
+            - generic [ref=f1e13]: COFFEE & TEA
+        - button "Mở menu" [ref=f1e15] [cursor=pointer]
+    - main [ref=f1e17]:
+      - heading "Phin Đậm Đà, Trà Thơm & Đặc Sản Bản Địa" [level=1] [ref=f1e20]:
+        - generic [aria-hidden] [ref=f1e21]:
+          - generic [ref=f1e22]: Phin
+          - generic [ref=f1e24]: Đậm
+          - generic [ref=f1e26]: Đà,
+          - generic [ref=f1e28]: Trà
+          - generic [ref=f1e30]: Thơm
+          - generic [ref=f1e32]: "&"
+          - generic [ref=f1e34]: Đặc
+          - generic [ref=f1e36]: Sản
+          - generic [ref=f1e38]: Bản
+          - generic [ref=f1e40]: Địa
+      - region "Bộ sưu tập món nước 0205" [ref=f1e42]:
+        - generic [ref=f1e43]:
+          - generic [ref=f1e44]:
+            - generic [ref=f1e45]: Phin Sữa Đá
+            - generic [ref=f1e53]: Trà Vải Hạt Chia
+            - generic [ref=f1e61]: Trà Sen Vàng Kem Muối
+            - generic [ref=f1e69]: Phin Kem Muối | Dẻo
+            - generic [ref=f1e77]: Lục Trà Mãng Cầu
+            - generic [ref=f1e85]: Phin Bạc Xỉu
+            - generic [ref=f1e93]: Matcha Latte
+            - generic [ref=f1e101]: Soda Đại Dương / Việt Quất / Phúc Bồn Tử
+          - generic [aria-hidden] [ref=f1e109]:
+            - generic [ref=f1e110]: Phin Sữa Đá
+            - generic [ref=f1e118]: Trà Vải Hạt Chia
+            - generic [ref=f1e126]: Trà Sen Vàng Kem Muối
+            - generic [ref=f1e134]: Phin Kem Muối | Dẻo
+            - generic [ref=f1e142]: Lục Trà Mãng Cầu
+            - generic [ref=f1e150]: Phin Bạc Xỉu
+            - generic [ref=f1e158]: Matcha Latte
+            - generic [ref=f1e166]: Soda Đại Dương / Việt Quất / Phúc Bồn Tử
+        - button "( Cuộn để xem thêm )" [ref=f1e174] [cursor=pointer]
+      - region "Studio ảnh món nước nổi bật 0205" [ref=f1e178]:
+        - generic [ref=f1e179]:
+          - heading "MÓN NƯỚC NỔI BẬT" [level=2] [ref=f1e182]:
+            - generic [ref=f1e183]: MÓN NƯỚC
+            - generic [ref=f1e184]: NỔI BẬT
+          - generic [ref=f1e186]:
+            - img "Phin Sữa — Cà Phê Phin Đen Sữa 0205 đậm đà, béo ngậy, thơm lừng"
+          - generic [ref=f1e188]:
+            - generic [ref=f1e189]:
+              - generic [ref=f1e190]: / Đặc Trưng 0205
+              - generic [ref=f1e191]: Phin Đen Sữa
+            - group "Chọn món nước nổi bật trong studio" [ref=f1e192]:
+              - button "Phindi Hạnh Nhân" [ref=f1e193] [cursor=pointer]
+              - button "Phin Đen" [ref=f1e195] [cursor=pointer]
+              - button "Phin Đen Sữa" [pressed] [ref=f1e197] [cursor=pointer]
+              - button "Trà Sen Vàng Kem Muối" [ref=f1e200] [cursor=pointer]
+              - button "Lục Trà Mãng Cầu" [ref=f1e202] [cursor=pointer]
+              - button "Trà Bạc Hà Mật Ong" [ref=f1e204] [cursor=pointer]
+      - generic [ref=f1e207]:
+        - button "CÀ PHÊ PHIN" [ref=f1e210] [cursor=pointer]
+        - generic [ref=f1e214]:
+          - generic [ref=f1e215]:
+            - generic [ref=f1e216]:
+              - generic [ref=f1e217]:
+                - heading "CÀ PHÊ PHIN" [level=2] [ref=f1e218]
+                - generic [ref=f1e219]: 06 Món
+              - generic [ref=f1e221]:
+                - button "/ Bán chạy nhất 35.000₫ Phin Sữa Đá" [ref=f1e222] [cursor=pointer]:
+                  - generic [ref=f1e223]:
+                    - generic [ref=f1e224]:
+                      - generic [ref=f1e225]: / Bán chạy nhất
+                      - generic [ref=f1e226]: 35.000₫
+                    - heading "Phin Sữa Đá" [level=3] [ref=f1e227]
+                - button "/ Nhẹ nhàng 39.000₫ Phin Bạc Xỉu" [ref=f1e228] [cursor=pointer]:
+                  - generic [ref=f1e229]:
+                    - generic [ref=f1e230]:
+                      - generic [ref=f1e231]: / Nhẹ nhàng
+                      - generic [ref=f1e232]: 39.000₫
+                    - heading "Phin Bạc Xỉu" [level=3] [ref=f1e233]
+                - button "/ Ít ngọt 39.000₫ Phin Sữa Tươi" [ref=f1e234] [cursor=pointer]:
+                  - generic [ref=f1e235]:
+                    - generic [ref=f1e236]:
+                      - generic [ref=f1e237]: / Ít ngọt
+                      - generic [ref=f1e238]: 39.000₫
+                    - heading "Phin Sữa Tươi" [level=3] [ref=f1e239]
+                - button "/ Nguyên bản 29.000₫ Phin Đen" [ref=f1e240] [cursor=pointer]:
+                  - generic [ref=f1e241]:
+                    - generic [ref=f1e242]:
+                      - generic [ref=f1e243]: / Nguyên bản
+                      - generic [ref=f1e244]: 29.000₫
+                    - heading "Phin Đen" [level=3] [ref=f1e245]
+                - button "/ Thân quen 32.000₫ Phindi Hạnh Nhân" [ref=f1e246] [cursor=pointer]:
+                  - generic [ref=f1e247]:
+                    - generic [ref=f1e248]:
+                      - generic [ref=f1e249]: / Thân quen
+                      - generic [ref=f1e250]: 32.000₫
+                    - heading "Phindi Hạnh Nhân" [level=3] [ref=f1e251]
+                - button "/ Đặc biệt 42.000₫ Phin Kem Muối | Dẻo" [ref=f1e252] [cursor=pointer]:
+                  - generic [ref=f1e253]:
+                    - generic [ref=f1e254]:
+                      - generic [ref=f1e255]: / Đặc biệt
+                      - generic [ref=f1e256]: 42.000₫
+                    - heading "Phin Kem Muối | Dẻo" [level=3] [ref=f1e257]
+            - generic [ref=f1e258]:
+              - generic [ref=f1e259]:
+                - heading "TRÀ THANH NHIỆT" [level=2] [ref=f1e260]
+                - generic [ref=f1e261]: 08 Món
+              - generic [ref=f1e263]:
+                - generic [ref=f1e264]:
+                  - generic [ref=f1e265]:
+                    - heading "Trà Lạnh" [level=3] [ref=f1e266]
+                    - generic [ref=f1e267]: 04 Món
+                  - generic [ref=f1e268]:
+                    - button "/ Trà Lạnh 35.000₫ Trà Vải Hạt Chia" [ref=f1e269] [cursor=pointer]:
+                      - generic [ref=f1e270]:
+                        - generic [ref=f1e271]:
+                          - generic [ref=f1e272]: / Trà Lạnh
+                          - generic [ref=f1e273]: 35.000₫
+                        - heading "Trà Vải Hạt Chia" [level=3] [ref=f1e274]
+                    - button "/ Trà Lạnh 39.000₫ Trà Sen Vàng Kem Muối" [ref=f1e275] [cursor=pointer]:
+                      - generic [ref=f1e276]:
+                        - generic [ref=f1e277]:
+                          - generic [ref=f1e278]: / Trà Lạnh
+                          - generic [ref=f1e279]: 39.000₫
+                        - heading "Trà Sen Vàng Kem Muối" [level=3] [ref=f1e280]
+                    - button "/ Trà Lạnh 38.000₫ Trà Long Nhãn Quế Hoa" [ref=f1e281] [cursor=pointer]:
+                      - generic [ref=f1e282]:
+                        - generic [ref=f1e283]:
+                          - generic [ref=f1e284]: / Trà Lạnh
+                          - generic [ref=f1e285]: 38.000₫
+                        - heading "Trà Long Nhãn Quế Hoa" [level=3] [ref=f1e286]
+                    - button "/ Trà Lạnh 38.000₫ Lục Trà Mãng Cầu" [ref=f1e287] [cursor=pointer]:
+                      - generic [ref=f1e288]:
+                        - generic [ref=f1e289]:
+                          - generic [ref=f1e290]: / Trà Lạnh
+                          - generic [ref=f1e291]: 38.000₫
+                        - heading "Lục Trà Mãng Cầu" [level=3] [ref=f1e292]
+                - generic [ref=f1e293]:
+                  - generic [ref=f1e294]:
+                    - heading "Trà Nóng" [level=3] [ref=f1e295]
+                    - generic [ref=f1e296]: 04 Món
+                  - generic [ref=f1e297]:
+                    - button "/ Trà Nóng 35.000₫ Trà Gừng Mật Ong Chanh Vàng" [ref=f1e298] [cursor=pointer]:
+                      - generic [ref=f1e299]:
+                        - generic [ref=f1e300]:
+                          - generic [ref=f1e301]: / Trà Nóng
+                          - generic [ref=f1e302]: 35.000₫
+                        - heading "Trà Gừng Mật Ong Chanh Vàng" [level=3] [ref=f1e303]
+                    - button "/ Trà Nóng 35.000₫ Trà Bạc Hà Mật Ong" [ref=f1e304] [cursor=pointer]:
+                      - generic [ref=f1e305]:
+                        - generic [ref=f1e306]:
+                          - generic [ref=f1e307]: / Trà Nóng
+                          - generic [ref=f1e308]: 35.000₫
+                        - heading "Trà Bạc Hà Mật Ong" [level=3] [ref=f1e309]
+                    - button "/ Trà Nóng 38.000₫ Trà Bá Tước Cam Mật Ong" [ref=f1e310] [cursor=pointer]:
+                      - generic [ref=f1e311]:
+                        - generic [ref=f1e312]:
+                          - generic [ref=f1e313]: / Trà Nóng
+                          - generic [ref=f1e314]: 38.000₫
+                        - heading "Trà Bá Tước Cam Mật Ong" [level=3] [ref=f1e315]
+                    - button "/ Trà Nóng 39.000₫ Trà Lê Đường Phèn & Kỷ Tử" [ref=f1e316] [cursor=pointer]:
+                      - generic [ref=f1e317]:
+                        - generic [ref=f1e318]:
+                          - generic [ref=f1e319]: / Trà Nóng
+                          - generic [ref=f1e320]: 39.000₫
+                        - heading "Trà Lê Đường Phèn & Kỷ Tử" [level=3] [ref=f1e321]
+            - generic [ref=f1e322]:
+              - generic [ref=f1e323]:
+                - heading "ĐẶC TRƯNG & KHÁC" [level=2] [ref=f1e324]
+                - generic [ref=f1e325]: 09 Món
+              - generic [ref=f1e327]:
+                - generic [ref=f1e328]:
+                  - generic [ref=f1e329]:
+                    - heading "Đặc Sản Trà Vinh" [level=3] [ref=f1e330]
+                    - generic [ref=f1e331]: 02 Món
+                  - generic [ref=f1e332]:
+                    - button "/ Đặc sản Trà Vinh 42.000₫ Trà Bạc Hà Mật Ong" [ref=f1e333] [cursor=pointer]:
+                      - generic [ref=f1e334]:
+                        - generic [ref=f1e335]:
+                          - generic [ref=f1e336]: / Đặc sản Trà Vinh
+                          - generic [ref=f1e337]: 42.000₫
+                        - heading "Trà Bạc Hà Mật Ong" [level=3] [ref=f1e338]
+                    - button "/ Đặc sản Trà Vinh 39.000₫ Thốt Nốt Sữa Tươi Đường Nâu" [ref=f1e339] [cursor=pointer]:
+                      - generic [ref=f1e340]:
+                        - generic [ref=f1e341]:
+                          - generic [ref=f1e342]: / Đặc sản Trà Vinh
+                          - generic [ref=f1e343]: 39.000₫
+                        - heading "Thốt Nốt Sữa Tươi Đường Nâu" [level=3] [ref=f1e344]
+                - generic [ref=f1e345]:
+                  - generic [ref=f1e346]:
+                    - heading "Đặc Sản Tây Ninh" [level=3] [ref=f1e347]
+                    - generic [ref=f1e348]: 02 Món
+                  - generic [ref=f1e349]:
+                    - button "/ Đặc sản Tây Ninh 38.000₫ Lục Trà Mãng Cầu Tây Ninh" [ref=f1e350] [cursor=pointer]:
+                      - generic [ref=f1e351]:
+                        - generic [ref=f1e352]:
+                          - generic [ref=f1e353]: / Đặc sản Tây Ninh
+                          - generic [ref=f1e354]: 38.000₫
+                        - heading "Lục Trà Mãng Cầu Tây Ninh" [level=3] [ref=f1e355]
+                    - button "/ Đặc sản Tây Ninh 32.000₫ Tắc Xí Muội Đường Phèn Tây Ninh" [ref=f1e356] [cursor=pointer]:
+                      - generic [ref=f1e357]:
+                        - generic [ref=f1e358]:
+                          - generic [ref=f1e359]: / Đặc sản Tây Ninh
+                          - generic [ref=f1e360]: 32.000₫
+                        - heading "Tắc Xí Muội Đường Phèn Tây Ninh" [level=3] [ref=f1e361]
+                - generic [ref=f1e362]:
+                  - generic [ref=f1e363]:
+                    - heading "Thức Uống Khác" [level=3] [ref=f1e364]
+                    - generic [ref=f1e365]: 05 Món
+                  - generic [ref=f1e366]:
+                    - button "/ Thức Uống Khác 42.000₫ Matcha Latte" [ref=f1e367] [cursor=pointer]:
+                      - generic [ref=f1e368]:
+                        - generic [ref=f1e369]:
+                          - generic [ref=f1e370]: / Thức Uống Khác
+                          - generic [ref=f1e371]: 42.000₫
+                        - heading "Matcha Latte" [level=3] [ref=f1e372]
+                    - button "/ Thức Uống Khác 42.000₫ Cacao Kem Muối" [ref=f1e373] [cursor=pointer]:
+                      - generic [ref=f1e374]:
+                        - generic [ref=f1e375]:
+                          - generic [ref=f1e376]: / Thức Uống Khác
+                          - generic [ref=f1e377]: 42.000₫
+                        - heading "Cacao Kem Muối" [level=3] [ref=f1e378]
+                    - button "/ Thức Uống Khác 35.000₫ Cacao Sữa Đá" [ref=f1e379] [cursor=pointer]:
+                      - generic [ref=f1e380]:
+                        - generic [ref=f1e381]:
+                          - generic [ref=f1e382]: / Thức Uống Khác
+                          - generic [ref=f1e383]: 35.000₫
+                        - heading "Cacao Sữa Đá" [level=3] [ref=f1e384]
+                    - button "/ Soda Tươi 35.000₫ Soda Đại Dương / Việt Quất / Phúc Bồn Tử" [ref=f1e385] [cursor=pointer]:
+                      - generic [ref=f1e386]:
+                        - generic [ref=f1e387]:
+                          - generic [ref=f1e388]: / Soda Tươi
+                          - generic [ref=f1e389]: 35.000₫
+                        - heading "Soda Đại Dương / Việt Quất / Phúc Bồn Tử" [level=3] [ref=f1e390]
+                    - button "/ Giải Nhiệt 32.000₫ Hồng Trà Tắc Nha Đam" [ref=f1e391] [cursor=pointer]:
+                      - generic [ref=f1e392]:
+                        - generic [ref=f1e393]:
+                          - generic [ref=f1e394]: / Giải Nhiệt
+                          - generic [ref=f1e395]: 32.000₫
+                        - heading "Hồng Trà Tắc Nha Đam" [level=3] [ref=f1e396]
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - img "Phin Sữa Đá"
+    - contentinfo [ref=f1e397]:
+      - generic [ref=f1e398]:
+        - generic [ref=f1e399]:
+          - link [ref=f1e400] [cursor=pointer]:
+            - /url: /
+            - img "0205 Coffee & Tea" [ref=f1e401]:
+              - generic [ref=f1e407]: COFFEE & TEA
+          - paragraph [ref=f1e408]: © 2026 0205 Coffee & Tea. All rights reserved.
+        - generic [ref=f1e409]:
+          - paragraph [ref=f1e410]:
+            - generic [ref=f1e414]:
+              - strong [ref=f1e415]: "Địa chỉ:"
+              - text: 15/05, Đường TA05, Phường Thới An, Thành phố Hồ Chí Minh, Việt Nam
+          - paragraph [ref=f1e416]:
+            - generic [ref=f1e420]:
+              - strong [ref=f1e421]: "Email liên hệ:"
+              - link "0205coffetea@gmail.com" [ref=f1e422] [cursor=pointer]:
+                - /url: mailto:0205coffetea@gmail.com
+          - paragraph [ref=f1e423]:
+            - generic [ref=f1e426]:
+              - strong [ref=f1e427]: "Hotline:"
+              - link "0394950934" [ref=f1e428] [cursor=pointer]:
+                - /url: tel:0394950934
+        - generic [ref=f1e429]:
+          - paragraph [ref=f1e430]: Theo dõi 0205
+          - generic [ref=f1e431]:
+            - link "Facebook" [ref=f1e432] [cursor=pointer]:
+              - /url: https://facebook.com
+            - link "TikTok" [ref=f1e435] [cursor=pointer]:
+              - /url: https://tiktok.com
+            - link "Instagram" [ref=f1e438] [cursor=pointer]:
+              - /url: https://instagram.com
+            - link "YouTube" [ref=f1e443] [cursor=pointer]:
+              - /url: https://youtube.com
+  - alert [ref=f1e446]

@@ -4,7 +4,7 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
-import { ArrowLeft, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import {
   STORY_CHAPTERS,
   TAY_NINH_PLACES,
@@ -21,6 +21,7 @@ import {
 } from "@/components/ScrollStoryScenes";
 import StoryDrawer, { DrawerItem } from "@/components/StoryDrawer";
 import ReservationModal from "@/components/ReservationModal";
+import WordRevealHeading from "@/components/WordRevealHeading";
 
 export default function JourneyPageClient() {
   const router = useRouter();
@@ -90,65 +91,61 @@ export default function JourneyPageClient() {
 
       <IllustratedParchmentBackdrop />
 
-      <main className="relative z-10 flex-1 pt-24">
-        <div className="max-w-[1320px] mx-auto px-6 md:px-14 lg:px-24 pt-4 pb-6">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] text-[#6E5647] hover:text-[#24160F] transition-colors"
-          >
-            <ArrowLeft className="w-3.5 h-3.5" strokeWidth={1.3} />
-            <span>Quay lại trang chủ 0205</span>
-          </Link>
-        </div>
-
+      <main className="relative z-10 flex-1 pt-[68px] sm:pt-[76px]">
         {/* 1. HAI MIỀN ĐẤT, MỘT ĐIỂM HẸN + WHERE OUR STORY BEGINS */}
         <section
           id="chapter-oneplace"
-          className="scroll-mt-24 min-h-[64vh] flex items-center px-6 md:px-14 lg:px-24 py-20 border-t border-b border-[rgba(36,22,15,0.08)] bg-[#FAF7F2]/50"
+          className="scroll-mt-24 min-h-[52vh] flex items-center px-5 sm:px-8 md:px-10 lg:px-12 py-12 sm:py-14 bg-[#FAF7F2]/50"
         >
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.15 }}
-            transition={{ duration: 0.7 }}
-            className="max-w-[780px] w-full mx-auto text-center space-y-6"
-          >
-            <h1 className="font-editorial font-bold italic text-4xl sm:text-5xl lg:text-5xl xl:text-[58px] leading-[1.1] text-[#24160F]">
-              {STORY_CHAPTERS[1].title}
-            </h1>
-            <p className="font-editorial font-bold italic text-xl sm:text-2xl text-[#B57F4A]">
-              Where Our Story Begins
-            </p>
-            <p className="text-base sm:text-lg leading-[1.9] text-[#6E5647] font-light max-w-[60ch] mx-auto">
-              {STORY_CHAPTERS[1].copy}
-            </p>
+          <div className="max-w-[780px] w-full mx-auto text-center space-y-6">
+            <WordRevealHeading
+              text={STORY_CHAPTERS[1].title}
+              className="font-editorial font-bold italic text-4xl sm:text-5xl lg:text-5xl xl:text-[58px] leading-[1.1] text-[#24160F]"
+            />
+            <motion.div
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{
+                duration: 0.65,
+                delay: 0.35,
+                ease: [0.22, 1, 0.36, 1],
+              }}
+              className="space-y-6"
+            >
+              <p className="font-editorial font-bold italic text-xl sm:text-2xl text-[#B57F4A]">
+                Where Our Story Begins
+              </p>
+              <p className="text-base sm:text-lg leading-[1.9] text-[#6E5647] font-light max-w-[60ch] mx-auto">
+                {STORY_CHAPTERS[1].copy}
+              </p>
 
-            <div className="pt-3 flex flex-wrap items-center justify-center gap-3.5">
-              <Link
-                href="/ve-chung-minh"
-                className="inline-flex items-center gap-2 rounded-full border border-[#24160F]/25 bg-[#FAF7F2] px-7 py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#24160F] hover:bg-[#24160F] hover:text-[#FAF7F2] transition-colors"
-              >
-                <span>Đọc hành trình từ sinh viên mở quán 0205</span>
-                <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={1.3} />
-              </Link>
-              <Link
-                href="/nguyen-lieu"
-                className="inline-flex items-center gap-2 rounded-full border border-[#B57F4A]/45 bg-[#FAF7F2]/80 px-6 py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#24160F] hover:border-[#24160F] transition-colors"
-              >
-                <span>Cách chọn lọc nguyên liệu</span>
-                <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={1.3} />
-              </Link>
-            </div>
-          </motion.div>
+              <div className="pt-3 flex flex-wrap items-center justify-center gap-3.5">
+                <Link
+                  href="/ve-chung-minh"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#24160F]/25 bg-[#FAF7F2] px-7 py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#24160F] hover:bg-[#24160F] hover:text-[#FAF7F2] transition-colors"
+                >
+                  <span>Đọc hành trình từ sinh viên mở quán 0205</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={1.3} />
+                </Link>
+                <Link
+                  href="/nguyen-lieu"
+                  className="inline-flex items-center gap-2 rounded-full border border-[#B57F4A]/45 bg-[#FAF7F2]/80 px-6 py-3 text-xs uppercase tracking-[0.18em] font-medium text-[#24160F] hover:border-[#24160F] transition-colors"
+                >
+                  <span>Cách chọn lọc nguyên liệu</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" strokeWidth={1.3} />
+                </Link>
+              </div>
+            </motion.div>
+          </div>
         </section>
 
         {/* 2. TÂY NINH — NÚI BÀ ĐEN & TUYẾN CÁP TREO */}
         <section
           ref={tayNinhSectionRef}
           id="chapter-tayninh"
-          className="scroll-mt-24 min-h-screen flex items-center px-6 md:px-14 lg:px-24 py-20"
+          className="scroll-mt-24 min-h-[78vh] flex items-center py-12 sm:py-16"
         >
-          <div className="max-w-[1320px] w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div className="max-w-[1520px] w-full mx-auto px-5 sm:px-8 md:px-10 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <motion.div
               initial={{ opacity: 0, x: -40 }}
               whileInView={{ opacity: 1, x: 0 }}
@@ -192,9 +189,9 @@ export default function JourneyPageClient() {
         <section
           ref={traVinhSectionRef}
           id="chapter-travinh"
-          className="scroll-mt-24 min-h-screen flex items-center px-6 md:px-14 lg:px-24 py-20"
+          className="scroll-mt-24 min-h-[78vh] flex items-center py-12 sm:py-16"
         >
-          <div className="max-w-[1320px] w-full mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div className="max-w-[1520px] w-full mx-auto px-5 sm:px-8 md:px-10 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <motion.div
               initial={{ opacity: 0, x: -40 }}
               whileInView={{ opacity: 1, x: 0 }}

@@ -1,0 +1,5 @@
+.playwright-mcp
+tsconfig.tsbuildinfo
+logo.html
+public/assets/images/raw
+public/assets/videos/raw

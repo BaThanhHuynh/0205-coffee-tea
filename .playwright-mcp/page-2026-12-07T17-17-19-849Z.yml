@@ -1,0 +1,407 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "0205 Coffee & Tea" [ref=e5] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e6]: "0205"
+          - generic [ref=e7]: Coffee & Tea
+        - navigation "Điều hướng chính" [ref=e8]:
+          - link "Chọn Lọc Nguyên Liệu" [ref=e9] [cursor=pointer]:
+            - /url: /nguyen-lieu
+          - link "Về Chúng Mình" [ref=e10] [cursor=pointer]:
+            - /url: /ve-chung-minh
+          - link "Hành Trình" [ref=e11] [cursor=pointer]:
+            - /url: /hanh-trinh
+          - link "Menu" [ref=e12] [cursor=pointer]:
+            - /url: /menu
+          - button "Đặt Bàn" [ref=e14] [cursor=pointer]
+    - main [ref=e15]:
+      - heading "Phin Đậm Đà, Trà Thơm & Đặc Sản Bản Địa" [level=1] [ref=e18]:
+        - generic [aria-hidden] [ref=e19]:
+          - generic [ref=e20]: Phin
+          - generic [ref=e22]: Đậm
+          - generic [ref=e24]: Đà,
+          - generic [ref=e26]: Trà
+          - generic [ref=e28]: Thơm
+          - generic [ref=e30]: "&"
+          - generic [ref=e32]: Đặc
+          - generic [ref=e34]: Sản
+          - generic [ref=e36]: Bản
+          - generic [ref=e38]: Địa
+      - region "Bộ sưu tập món nước 0205" [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - generic [ref=e44]:
+              - generic [ref=e45]: Phin Sữa Đá
+              - generic [ref=e50]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e52]:
+              - generic [ref=e53]: Trà Atiso Đỏ Hoa Hồng
+              - generic [ref=e58]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e60]:
+              - generic [ref=e61]: Trà Hoa Cúc Mật Ong Táo Đỏ
+              - generic [ref=e66]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e68]:
+              - generic [ref=e69]: Phin Kem Muối | Dẻo
+              - generic [ref=e74]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e76]:
+              - generic [ref=e77]: Trà Sen Ngọc Diệp Trà Vinh
+              - generic [ref=e82]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e84]:
+              - generic [ref=e85]: Phin Bạc Xỉu
+              - generic [ref=e90]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e92]:
+              - generic [ref=e93]: Sâm Dứa Sữa Mát
+              - generic [ref=e98]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e100]:
+              - generic [ref=e101]: Thốt Nốt Sữa Tươi Đường Nâu
+              - generic [ref=e106]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+          - generic [aria-hidden] [ref=e107]:
+            - generic [ref=e109]:
+              - generic [ref=e110]: Phin Sữa Đá
+              - generic [ref=e115]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e117]:
+              - generic [ref=e118]: Trà Atiso Đỏ Hoa Hồng
+              - generic [ref=e123]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e125]:
+              - generic [ref=e126]: Trà Hoa Cúc Mật Ong Táo Đỏ
+              - generic [ref=e131]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e133]:
+              - generic [ref=e134]: Phin Kem Muối | Dẻo
+              - generic [ref=e139]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e141]:
+              - generic [ref=e142]: Trà Sen Ngọc Diệp Trà Vinh
+              - generic [ref=e147]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e149]:
+              - generic [ref=e150]: Phin Bạc Xỉu
+              - generic [ref=e155]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e157]:
+              - generic [ref=e158]: Sâm Dứa Sữa Mát
+              - generic [ref=e163]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+            - generic [ref=e165]:
+              - generic [ref=e166]: Thốt Nốt Sữa Tươi Đường Nâu
+              - generic [ref=e171]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+        - button "( Cuộn xuống để xem menu )" [ref=e172] [cursor=pointer]
+      - region "Studio ảnh món nước nổi bật 0205" [ref=e176]:
+        - generic [ref=e177]:
+          - generic [ref=e178]:
+            - heading "MÓN NƯỚC NỔI BẬT" [level=2] [ref=e180]: MÓN NƯỚCNỔI BẬT
+            - generic [ref=e186]:
+              - img:
+                - generic: "0205"
+                - generic: One piece
+          - generic [ref=e187]:
+            - generic [aria-hidden]:
+              - generic:
+                - generic [aria-hidden]:
+                  - generic:
+                    - img:
+                      - generic: "0205"
+                      - generic: One piece
+            - generic [ref=e192]:
+              - generic:
+                - generic [aria-hidden]:
+                  - generic:
+                    - img:
+                      - generic: "0205"
+                      - generic: One piece
+              - generic [ref=e195]:
+                - img:
+                  - generic: "0205"
+                  - generic: One piece
+          - navigation "Chọn món nước nổi bật trong studio" [ref=e197]:
+            - button "/ Cà Phê Phin Phindi Hạnh Nhân" [ref=e198] [cursor=pointer]:
+              - generic [ref=e199]: / Cà Phê Phin
+              - generic [ref=e200]: Phindi Hạnh Nhân
+            - button "/ Nguyên Bản Phin Đen" [ref=e201] [cursor=pointer]:
+              - generic [ref=e202]: / Nguyên Bản
+              - generic [ref=e203]: Phin Đen
+            - button "/ Đặc Trưng 0205 Phin Đen Sữa" [ref=e204] [cursor=pointer]:
+              - generic [ref=e205]: / Đặc Trưng 0205
+              - generic [ref=e206]: Phin Đen Sữa
+            - button "/ Trà Vinh Trà Sen Ngọc Diệp" [ref=e207] [cursor=pointer]:
+              - generic [ref=e208]: / Trà Vinh
+              - generic [ref=e209]: Trà Sen Ngọc Diệp
+            - button "/ Tây Ninh Lục Trà Mãng Cầu" [ref=e210] [cursor=pointer]:
+              - generic [ref=e211]: / Tây Ninh
+              - generic [ref=e212]: Lục Trà Mãng Cầu
+            - button "/ Cầu Kè • Trà Vinh Trà Bạc Hà Mật Ong" [ref=e213] [cursor=pointer]:
+              - generic [ref=e214]: / Cầu Kè • Trà Vinh
+              - generic [ref=e215]: Trà Bạc Hà Mật Ong
+      - generic [ref=e218]:
+        - generic [ref=e219]:
+          - generic [ref=e220]:
+            - generic [ref=e221]:
+              - heading "CÀ PHÊ PHIN" [level=2] [ref=e222]
+              - generic [ref=e223]: 06 Món
+            - generic [ref=e224]:
+              - button "/ Bán chạy nhất 35.000₫ Phin Sữa Đá Cốt phin rang mộc • Sữa đặc ủ lạnh • Đá tinh khiết. Đậm vị cacao nướng, ngọt dịu kéo dài, chuẩn gu sáng của hai đứa(360 ml)" [ref=e225] [cursor=pointer]:
+                - generic [ref=e226]:
+                  - generic [ref=e227]:
+                    - generic [ref=e228]: / Bán chạy nhất
+                    - generic [ref=e229]: 35.000₫
+                  - heading "Phin Sữa Đá" [level=3] [ref=e230]
+                  - paragraph [ref=e231]:
+                    - text: Cốt phin rang mộc • Sữa đặc ủ lạnh • Đá tinh khiết. Đậm vị cacao nướng, ngọt dịu kéo dài, chuẩn gu sáng của hai đứa
+                    - generic [ref=e232]: (360 ml)
+              - button "/ Nhẹ nhàng 39.000₫ Phin Bạc Xỉu 3 tầng sữa tươi & sữa đặc • Chấm nhẹ cốt phin thơm. Béo mịn êm ái, thơm mùi cà phê thoảng nhẹ rất dễ uống(360 ml)" [ref=e233] [cursor=pointer]:
+                - generic [ref=e234]:
+                  - generic [ref=e235]:
+                    - generic [ref=e236]: / Nhẹ nhàng
+                    - generic [ref=e237]: 39.000₫
+                  - heading "Phin Bạc Xỉu" [level=3] [ref=e238]
+                  - paragraph [ref=e239]:
+                    - text: 3 tầng sữa tươi & sữa đặc • Chấm nhẹ cốt phin thơm. Béo mịn êm ái, thơm mùi cà phê thoảng nhẹ rất dễ uống
+                    - generic [ref=e240]: (360 ml)
+              - button "/ Ít ngọt 39.000₫ Phin Sữa Tươi Cốt phin nhỏ giọt chậm • Sữa tươi thanh trùng không đường. Cân bằng giữa vị đắng thanh và độ ngậy tự nhiên của sữa tươi(360 ml)" [ref=e241] [cursor=pointer]:
+                - generic [ref=e242]:
+                  - generic [ref=e243]:
+                    - generic [ref=e244]: / Ít ngọt
+                    - generic [ref=e245]: 39.000₫
+                  - heading "Phin Sữa Tươi" [level=3] [ref=e246]
+                  - paragraph [ref=e247]:
+                    - text: Cốt phin nhỏ giọt chậm • Sữa tươi thanh trùng không đường. Cân bằng giữa vị đắng thanh và độ ngậy tự nhiên của sữa tươi
+                    - generic [ref=e248]: (360 ml)
+              - button "/ Nguyên bản 29.000₫ Phin Đen Cốt phin nguyên bản • Pha nóng hoặc đá đập. Hương sô-cô-la đen, hậu vị sạch và tỉnh táo trọn buổi(280 ml)" [ref=e249] [cursor=pointer]:
+                - generic [ref=e250]:
+                  - generic [ref=e251]:
+                    - generic [ref=e252]: / Nguyên bản
+                    - generic [ref=e253]: 29.000₫
+                  - heading "Phin Đen" [level=3] [ref=e254]
+                  - paragraph [ref=e255]:
+                    - text: Cốt phin nguyên bản • Pha nóng hoặc đá đập. Hương sô-cô-la đen, hậu vị sạch và tỉnh táo trọn buổi
+                    - generic [ref=e256]: (280 ml)
+              - button "/ Thân quen 32.000₫ Phindi Hạnh Nhân Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu cà phê phin êm dịu(320 ml)" [ref=e257] [cursor=pointer]:
+                - generic [ref=e258]:
+                  - generic [ref=e259]:
+                    - generic [ref=e260]: / Thân quen
+                    - generic [ref=e261]: 32.000₫
+                  - heading "Phindi Hạnh Nhân" [level=3] [ref=e262]
+                  - paragraph [ref=e263]:
+                    - text: Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu cà phê phin êm dịu
+                    - generic [ref=e264]: (320 ml)
+              - button "/ Đặc biệt 42.000₫ Phin Kem Muối | Dẻo Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của cà phê phin(360 ml)" [ref=e265] [cursor=pointer]:
+                - generic [ref=e266]:
+                  - generic [ref=e267]:
+                    - generic [ref=e268]: / Đặc biệt
+                    - generic [ref=e269]: 42.000₫
+                  - heading "Phin Kem Muối | Dẻo" [level=3] [ref=e270]
+                  - paragraph [ref=e271]:
+                    - text: Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của cà phê phin
+                    - generic [ref=e272]: (360 ml)
+          - generic [ref=e273]:
+            - generic [ref=e274]:
+              - heading "TRÀ THANH NHIỆT" [level=2] [ref=e275]
+              - generic [ref=e276]: 06 Món
+            - generic [ref=e277]:
+              - button "/ Thanh nhiệt 35.000₫ Trà Hoa Cúc Mật Ong Táo Đỏ Hoa cúc vàng ủ ấm • Mật ong hoa nhãn • Táo đỏ lát mỏng. Thanh nhiệt dịu mắt, hương hoa thoang thoảng và hậu ngọt nhẹ rất dễ uống(450 ml)" [ref=e278] [cursor=pointer]:
+                - generic [ref=e279]:
+                  - generic [ref=e280]:
+                    - generic [ref=e281]: / Thanh nhiệt
+                    - generic [ref=e282]: 35.000₫
+                  - heading "Trà Hoa Cúc Mật Ong Táo Đỏ" [level=3] [ref=e283]
+                  - paragraph [ref=e284]:
+                    - text: Hoa cúc vàng ủ ấm • Mật ong hoa nhãn • Táo đỏ lát mỏng. Thanh nhiệt dịu mắt, hương hoa thoang thoảng và hậu ngọt nhẹ rất dễ uống
+                    - generic [ref=e285]: (450 ml)
+              - button "/ Đặc trưng Trà Vinh 39.000₫ Trà Sen Ngọc Diệp Trà Vinh Trà xanh ủ lạnh • Nhụy sen đồng quê • Củ năng giòn mát. Thơm hương sen thanh tao, uống mát lành và êm bụng suốt cả ngày(450 ml)" [ref=e286] [cursor=pointer]:
+                - generic [ref=e287]:
+                  - generic [ref=e288]:
+                    - generic [ref=e289]: / Đặc trưng Trà Vinh
+                    - generic [ref=e290]: 39.000₫
+                  - heading "Trà Sen Ngọc Diệp Trà Vinh" [level=3] [ref=e291]
+                  - paragraph [ref=e292]:
+                    - text: Trà xanh ủ lạnh • Nhụy sen đồng quê • Củ năng giòn mát. Thơm hương sen thanh tao, uống mát lành và êm bụng suốt cả ngày
+                    - generic [ref=e293]: (450 ml)
+              - button "/ Dịu mát 35.000₫ Trà Atiso Đỏ Hoa Hồng Đài atiso đỏ ủ lạnh • Nụ hoa hồng khô • Đường phèn thanh. Vị chua thanh dịu nhẹ, giải nhiệt tức thì mà không gắt cổ họng(450 ml)" [ref=e294] [cursor=pointer]:
+                - generic [ref=e295]:
+                  - generic [ref=e296]:
+                    - generic [ref=e297]: / Dịu mát
+                    - generic [ref=e298]: 35.000₫
+                  - heading "Trà Atiso Đỏ Hoa Hồng" [level=3] [ref=e299]
+                  - paragraph [ref=e300]:
+                    - text: Đài atiso đỏ ủ lạnh • Nụ hoa hồng khô • Đường phèn thanh. Vị chua thanh dịu nhẹ, giải nhiệt tức thì mà không gắt cổ họng
+                    - generic [ref=e301]: (450 ml)
+              - button "/ Mộc mạc 32.000₫ Trà Bí Đao Lá Dứa Hạt Chia Bí đao nấu chậm cùng thục địa • Lá dứa tươi • Hạt chia. Thơm mùi lá dứa mộc mạc, thanh mát giải nhiệt cực kỳ dễ chịu(450 ml)" [ref=e302] [cursor=pointer]:
+                - generic [ref=e303]:
+                  - generic [ref=e304]:
+                    - generic [ref=e305]: / Mộc mạc
+                    - generic [ref=e306]: 32.000₫
+                  - heading "Trà Bí Đao Lá Dứa Hạt Chia" [level=3] [ref=e307]
+                  - paragraph [ref=e308]:
+                    - text: Bí đao nấu chậm cùng thục địa • Lá dứa tươi • Hạt chia. Thơm mùi lá dứa mộc mạc, thanh mát giải nhiệt cực kỳ dễ chịu
+                    - generic [ref=e309]: (450 ml)
+              - button "/ Giải nhiệt 32.000₫ Trà Sả Tắc Hạt É Mật Rừng Trà lài ủ lạnh • Sả tươi đập dập • Tắc xanh & hạt é. Mát cổ họng, thoảng hương sả dịu nhẹ giúp tỉnh táo nhẹ nhàng(450 ml)" [ref=e310] [cursor=pointer]:
+                - generic [ref=e311]:
+                  - generic [ref=e312]:
+                    - generic [ref=e313]: / Giải nhiệt
+                    - generic [ref=e314]: 32.000₫
+                  - heading "Trà Sả Tắc Hạt É Mật Rừng" [level=3] [ref=e315]
+                  - paragraph [ref=e316]:
+                    - text: Trà lài ủ lạnh • Sả tươi đập dập • Tắc xanh & hạt é. Mát cổ họng, thoảng hương sả dịu nhẹ giúp tỉnh táo nhẹ nhàng
+                    - generic [ref=e317]: (450 ml)
+              - button "/ Dưỡng lành 38.000₫ Trà Thảo Mộc La Hán Quả La hán quả • Hoa cúc trắng • Kỷ tử • Long nhãn. Nước thảo mộc nấu chậm thanh khiết, ngọt dịu tự nhiên từ quả chín(450 ml)" [ref=e318] [cursor=pointer]:
+                - generic [ref=e319]:
+                  - generic [ref=e320]:
+                    - generic [ref=e321]: / Dưỡng lành
+                    - generic [ref=e322]: 38.000₫
+                  - heading "Trà Thảo Mộc La Hán Quả" [level=3] [ref=e323]
+                  - paragraph [ref=e324]:
+                    - text: La hán quả • Hoa cúc trắng • Kỷ tử • Long nhãn. Nước thảo mộc nấu chậm thanh khiết, ngọt dịu tự nhiên từ quả chín
+                    - generic [ref=e325]: (450 ml)
+          - generic [ref=e326]:
+            - generic [ref=e327]:
+              - heading "ĐẶC TRƯNG & KHÁC" [level=2] [ref=e328]
+              - generic [ref=e329]: 06 Món
+            - generic [ref=e330]:
+              - button "/ Đặc sản Trà Vinh 42.000₫ Trà Bạc Hà Mật Ong Cơm dừa sáp Cầu Kè dẻo béo • Sữa đặc • Đậu phộng rang giòn. Đặc sản Trà Vinh dẻo mịn tự nhiên, thơm bùi và thanh mát rất cuốn(400 ml)" [ref=e331] [cursor=pointer]:
+                - generic [ref=e332]:
+                  - generic [ref=e333]:
+                    - generic [ref=e334]: / Đặc sản Trà Vinh
+                    - generic [ref=e335]: 42.000₫
+                  - heading "Trà Bạc Hà Mật Ong" [level=3] [ref=e336]
+                  - paragraph [ref=e337]:
+                    - text: Cơm dừa sáp Cầu Kè dẻo béo • Sữa đặc • Đậu phộng rang giòn. Đặc sản Trà Vinh dẻo mịn tự nhiên, thơm bùi và thanh mát rất cuốn
+                    - generic [ref=e338]: (400 ml)
+              - button "/ Đặc trưng Tây Ninh 38.000₫ Lục Trà Mãng Cầu Tây Ninh Mãng cầu xiêm núi Bà dầm tay • Sữa đặc • Đường phèn thanh. Chua ngọt dịu tự nhiên từ trái chín nắng gió Tây Ninh, uống cực đã khát(450 ml)" [ref=e339] [cursor=pointer]:
+                - generic [ref=e340]:
+                  - generic [ref=e341]:
+                    - generic [ref=e342]: / Đặc trưng Tây Ninh
+                    - generic [ref=e343]: 38.000₫
+                  - heading "Lục Trà Mãng Cầu Tây Ninh" [level=3] [ref=e344]
+                  - paragraph [ref=e345]:
+                    - text: Mãng cầu xiêm núi Bà dầm tay • Sữa đặc • Đường phèn thanh. Chua ngọt dịu tự nhiên từ trái chín nắng gió Tây Ninh, uống cực đã khát
+                    - generic [ref=e346]: (450 ml)
+              - button "/ Quen thuộc miền Tây 39.000₫ Thốt Nốt Sữa Tươi Đường Nâu Thốt nốt tươi thái lát • Nước đường thốt nốt • Sữa tươi thanh trùng. Ngọt thanh hương thốt nốt miền Tây, miếng thốt nốt dẻo giòn vui miệng(420 ml)" [ref=e347] [cursor=pointer]:
+                - generic [ref=e348]:
+                  - generic [ref=e349]:
+                    - generic [ref=e350]: / Quen thuộc miền Tây
+                    - generic [ref=e351]: 39.000₫
+                  - heading "Thốt Nốt Sữa Tươi Đường Nâu" [level=3] [ref=e352]
+                  - paragraph [ref=e353]:
+                    - text: Thốt nốt tươi thái lát • Nước đường thốt nốt • Sữa tươi thanh trùng. Ngọt thanh hương thốt nốt miền Tây, miếng thốt nốt dẻo giòn vui miệng
+                    - generic [ref=e354]: (420 ml)
+              - button "/ Giải nhiệt Tây Ninh 32.000₫ Tắc Xí Muội Đường Phèn Tây Ninh Xí muội ủ thủ công • Tắc xanh tươi vắt tay • Đường phèn nấu tan. Mặn ngọt hài hòa chuẩn vị giải nhiệt ngày nắng rát của Tây Ninh(450 ml)" [ref=e355] [cursor=pointer]:
+                - generic [ref=e356]:
+                  - generic [ref=e357]:
+                    - generic [ref=e358]: / Giải nhiệt Tây Ninh
+                    - generic [ref=e359]: 32.000₫
+                  - heading "Tắc Xí Muội Đường Phèn Tây Ninh" [level=3] [ref=e360]
+                  - paragraph [ref=e361]:
+                    - text: Xí muội ủ thủ công • Tắc xanh tươi vắt tay • Đường phèn nấu tan. Mặn ngọt hài hòa chuẩn vị giải nhiệt ngày nắng rát của Tây Ninh
+                    - generic [ref=e362]: (450 ml)
+              - button "/ Thân quen 22.000₫ Trà Đường Chanh Tươi Trà đen ủ đậm vị • Đường mía thô thắng nhẹ • Lát chanh tươi. Ly trà đường quen thuộc của bao buổi trưa hè, mát lạnh sảng khoái(480 ml)" [ref=e363] [cursor=pointer]:
+                - generic [ref=e364]:
+                  - generic [ref=e365]:
+                    - generic [ref=e366]: / Thân quen
+                    - generic [ref=e367]: 22.000₫
+                  - heading "Trà Đường Chanh Tươi" [level=3] [ref=e368]
+                  - paragraph [ref=e369]:
+                    - text: Trà đen ủ đậm vị • Đường mía thô thắng nhẹ • Lát chanh tươi. Ly trà đường quen thuộc của bao buổi trưa hè, mát lạnh sảng khoái
+                    - generic [ref=e370]: (480 ml)
+              - button "/ Tuổi thơ 29.000₫ Sâm Dứa Sữa Mát Trà sâm dứa lá nếp thơm dịu • Sữa đặc & sữa tươi • Đá tinh khiết. Hương lá dứa thoang thoảng béo nhẹ, gợi trọn vị ngọt lành tuổi thơ(450 ml)" [ref=e371] [cursor=pointer]:
+                - generic [ref=e372]:
+                  - generic [ref=e373]:
+                    - generic [ref=e374]: / Tuổi thơ
+                    - generic [ref=e375]: 29.000₫
+                  - heading "Sâm Dứa Sữa Mát" [level=3] [ref=e376]
+                  - paragraph [ref=e377]:
+                    - text: Trà sâm dứa lá nếp thơm dịu • Sữa đặc & sữa tươi • Đá tinh khiết. Hương lá dứa thoang thoảng béo nhẹ, gợi trọn vị ngọt lành tuổi thơ
+                    - generic [ref=e378]: (450 ml)
+        - complementary [ref=e379]:
+          - navigation "Điều hướng nhóm thức uống" [ref=e381]:
+            - button "CÀ PHÊ PHIN" [ref=e382] [cursor=pointer]
+            - button "TRÀ THANH NHIỆT" [ref=e386] [cursor=pointer]
+            - button "ĐẶC TRƯNG & KHÁC" [ref=e389] [cursor=pointer]
+          - generic [aria-hidden] [ref=e395]:
+            - generic [ref=e397]:
+              - img:
+                - generic: "0205"
+                - generic: WHERE OUR
+                - generic: STORY BEGINS
+            - generic [ref=e398]:
+              - img:
+                - generic: "0205"
+                - generic: One piece
+    - contentinfo [ref=e399]:
+      - generic [ref=e400]:
+        - generic [ref=e401]:
+          - link "0205 Coffee & Tea" [ref=e402] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e403]: "0205"
+            - generic [ref=e404]: Coffee & Tea
+          - paragraph [ref=e405]: © 2026 0205 Coffee & Tea. All rights reserved.
+        - generic [ref=e406]:
+          - paragraph [ref=e407]:
+            - generic [ref=e411]:
+              - strong [ref=e412]: "Địa chỉ:"
+              - text: 15/05, Đường TA05, Phường Thới An, Thành phố Hồ Chí Minh, Việt Nam
+          - paragraph [ref=e413]:
+            - generic [ref=e417]:
+              - strong [ref=e418]: "Email liên hệ:"
+              - link "0205coffetea@gmail.com" [ref=e419] [cursor=pointer]:
+                - /url: mailto:0205coffetea@gmail.com
+          - paragraph [ref=e420]:
+            - generic [ref=e423]:
+              - strong [ref=e424]: "Hotline:"
+              - link "0394950934" [ref=e425] [cursor=pointer]:
+                - /url: tel:0394950934
+        - generic [ref=e426]:
+          - paragraph [ref=e427]: Theo dõi 0205
+          - generic [ref=e428]:
+            - link "Facebook" [ref=e429] [cursor=pointer]:
+              - /url: https://facebook.com
+            - link "TikTok" [ref=e432] [cursor=pointer]:
+              - /url: https://tiktok.com
+            - link "Instagram" [ref=e435] [cursor=pointer]:
+              - /url: https://instagram.com
+            - link "YouTube" [ref=e440] [cursor=pointer]:
+              - /url: https://youtube.com
+  - alert [ref=e443]

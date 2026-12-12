@@ -21,6 +21,7 @@
   --color-bordeaux: var(--accent-bordeaux);
 
   --font-display: var(--font-display), Georgia, serif;
+  --font-logo-sub: var(--font-logo-sub), system-ui, sans-serif;
   --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
 }
 
@@ -49,22 +50,22 @@ body {
   font-family: var(--font-display), Georgia, serif;
 }
 
-/* Subtle custom scrollbar */
+.font-logo-sub {
+  font-family: var(--font-logo-sub), var(--font-sans), system-ui, sans-serif;
+}
+
+/* Hide scrollbars across all pages while preserving scrolling */
+html,
+body,
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
 ::-webkit-scrollbar {
-  width: 6px;
-}
-
-::-webkit-scrollbar-track {
-  background: #F4EFE6;
-}
-
-::-webkit-scrollbar-thumb {
-  background: rgba(110, 86, 71, 0.28);
-  border-radius: 9999px;
-}
-
-::-webkit-scrollbar-thumb:hover {
-  background: rgba(181, 127, 74, 0.55);
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 @keyframes hotspot-radar {
@@ -104,6 +105,22 @@ body {
   animation: marquee-rtl 26s linear infinite;
 }
 
+@keyframes cup-bob-wave {
+
+  0%,
+  100% {
+    transform: translate3d(0, 42px, 0);
+  }
+
+  50% {
+    transform: translate3d(0, -74px, 0);
+  }
+}
+
+.animate-cup-bob {
+  animation: cup-bob-wave 3.6s ease-in-out infinite;
+}
+
 .clip-diagonal-frame {
   clip-path: polygon(10% 0%, 100% 4%, 90% 100%, 0% 96%);
 }
@@ -111,7 +128,8 @@ body {
 @media (prefers-reduced-motion: reduce) {
 
   .animate-hotspot-radar,
-  .animate-marquee-rtl {
+  .animate-marquee-rtl,
+  .animate-cup-bob {
     animation: none;
   }
 }

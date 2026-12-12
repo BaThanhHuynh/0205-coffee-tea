@@ -1,0 +1,161 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link [ref=e5] [cursor=pointer]:
+          - /url: /
+          - img "0205 Coffee & Tea" [ref=e7]:
+            - generic [ref=e13]: COFFEE & TEA
+        - navigation "Điều hướng chính" [ref=e14]:
+          - link "Chọn Lọc Nguyên Liệu" [ref=e15] [cursor=pointer]:
+            - /url: /nguyen-lieu
+          - link "Về Chúng Mình" [ref=e16] [cursor=pointer]:
+            - /url: /ve-chung-minh
+          - link "Hành Trình" [ref=e17] [cursor=pointer]:
+            - /url: /hanh-trinh
+          - link "Menu" [ref=e18] [cursor=pointer]:
+            - /url: /menu
+          - button "Đặt Bàn" [ref=e19] [cursor=pointer]
+    - main [ref=e20]:
+      - generic [ref=e23]:
+        - heading "0205 Coffee & Tea" [level=1] [ref=e26]:
+          - img [aria-hidden] [ref=e28]:
+            - generic [ref=e34]: COFFEE & TEA
+        - img [aria-hidden] [ref=e52]:
+          - generic [ref=e58]: TÂY NINH
+          - generic [ref=e62]: TRÀ VINH
+      - region "Slogan 0205 Coffee & Tea":
+        - generic:
+          - generic:
+            - generic:
+              - paragraph:
+                - generic: Chọn Điều Tử Tế
+                - generic: Làm Gốc
+                - generic: ", Lấy Chất"
+                - generic: Lượng Làm
+                - generic: Lời Gửi Trao
+            - generic:
+              - paragraph:
+                - generic: Chọn Điều Tử Tế
+                - generic: Làm Gốc
+                - generic: ", Lấy Chất"
+                - generic: Lượng Làm
+                - generic: Lời Gửi Trao
+            - generic:
+              - paragraph:
+                - generic: Chọn Điều Tử Tế
+                - generic: Làm Gốc
+                - generic: ", Lấy Chất"
+                - generic: Lượng Làm
+                - generic: Lời Gửi Trao
+            - generic:
+              - paragraph:
+                - generic: Chọn Điều Tử Tế
+                - generic: Làm Gốc
+                - generic: ", Lấy Chất"
+                - generic: Lượng Làm
+                - generic: Lời Gửi Trao
+          - generic [aria-hidden]:
+            - generic:
+              - paragraph:
+                - generic: Chọn Điều Tử Tế
+                - generic: Làm Gốc
+                - generic: ", Lấy Chất"
+                - generic: Lượng Làm
+                - generic: Lời Gửi Trao
+            - generic:
+              - paragraph:
+                - generic: Chọn Điều Tử Tế
+                - generic: Làm Gốc
+                - generic: ", Lấy Chất"
+                - generic: Lượng Làm
+                - generic: Lời Gửi Trao
+            - generic:
+              - paragraph:
+                - generic: Chọn Điều Tử Tế
+                - generic: Làm Gốc
+                - generic: ", Lấy Chất"
+                - generic: Lượng Làm
+                - generic: Lời Gửi Trao
+            - generic:
+              - paragraph:
+                - generic: Chọn Điều Tử Tế
+                - generic: Làm Gốc
+                - generic: ", Lấy Chất"
+                - generic: Lượng Làm
+                - generic: Lời Gửi Trao
+      - generic [ref=e68]:
+        - heading "CÀ PHÊ" [level=2] [ref=e69]
+        - paragraph [ref=e70]: Sự kết hợp hài hòa giữa hạt Robusta và Arabica rang mộc tuyển chọn, ủ chậm qua từng chiếc phin nhôm truyền thống để giữ trọn hương cacao nướng đậm đà, hậu vị ngọt thanh và thật thà trong từng giọt cà phê 0205.
+        - link "MENU" [ref=e72] [cursor=pointer]:
+          - /url: /menu
+      - generic [ref=e85]:
+        - heading "TRÀ" [level=2] [ref=e86]
+        - paragraph [ref=e87]: Tuyển chọn từ những búp trà hái sớm, hoa cúc vàng, nhụy sen Trà Vinh và atiso đỏ ủ mới mỗi ca trong ngày, mang đến hương vị thanh nhiệt dịu mát, chát nhẹ đầu lưỡi và hậu ngọt êm bụng.
+        - link "MENU" [ref=e89] [cursor=pointer]:
+          - /url: /menu
+      - generic [ref=e92]:
+        - heading "KHÁC" [level=2] [ref=e93]
+        - paragraph [ref=e94]: Không dừng lại ở cà phê phin và trà thanh nhiệt, 0205 còn ấp ủ những thức uống đặc trưng mang đậm dấu ấn Tây Ninh và Trà Vinh từ hương dừa sáp béo thơm, thốt nốt ngọt dịu đến mãng cầu núi Bà thanh mát.
+        - link "MENU" [ref=e96] [cursor=pointer]:
+          - /url: /menu
+      - region "Bản đồ chỉ đường 0205 Coffee & Tea" [ref=e102]:
+        - generic [ref=e103]:
+          - iframe [ref=e106]
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - heading "Ghé Quán 0205" [level=2] [ref=e109]
+              - paragraph [ref=e110]: Một góc nhỏ bình yên giữa lòng Thới An, nơi hai đứa luôn chờ sẵn chiếc phin nhôm ấm nóng và những ly trà thanh mát đón bạn ghé chơi.
+            - generic [ref=e111]:
+              - paragraph [ref=e112]:
+                - generic [ref=e116]:
+                  - strong [ref=e117]: "Địa chỉ:"
+                  - text: 15/05, Đường TA05, Phường Thới An, Thành phố Hồ Chí Minh, Việt Nam
+              - paragraph [ref=e118]:
+                - generic [ref=e122]:
+                  - strong [ref=e123]: "Giờ mở cửa:"
+                  - text: 07:00 – 22:00 mỗi ngày
+              - paragraph [ref=e124]:
+                - generic [ref=e127]:
+                  - strong [ref=e128]: "Hotline:"
+                  - link "0394 950 934" [ref=e129] [cursor=pointer]:
+                    - /url: tel:0394950934
+            - generic [ref=e130]:
+              - link "Chỉ Đường Google Maps" [ref=e131] [cursor=pointer]:
+                - /url: https://www.google.com/maps/search/?api=1&query=15%2F05%2C%20%C4%90%C6%B0%E1%BB%9Dng%20TA05%2C%20Ph%C6%B0%E1%BB%9Dng%20Th%E1%BB%9Bi%20An%2C%20Th%C3%A0nh%20ph%E1%BB%91%20H%E1%BB%93%20Ch%C3%AD%20Minh%2C%20Vi%E1%BB%87t%20Nam
+              - button "Đặt Bàn" [ref=e136] [cursor=pointer]
+    - contentinfo [ref=e138]:
+      - generic [ref=e139]:
+        - generic [ref=e140]:
+          - link [ref=e141] [cursor=pointer]:
+            - /url: /
+            - img "0205 Coffee & Tea" [ref=e142]:
+              - generic [ref=e148]: COFFEE & TEA
+          - paragraph [ref=e149]: © 2026 0205 Coffee & Tea. All rights reserved.
+        - generic [ref=e150]:
+          - paragraph [ref=e151]:
+            - generic [ref=e155]:
+              - strong [ref=e156]: "Địa chỉ:"
+              - text: 15/05, Đường TA05, Phường Thới An, Thành phố Hồ Chí Minh, Việt Nam
+          - paragraph [ref=e157]:
+            - generic [ref=e161]:
+              - strong [ref=e162]: "Email liên hệ:"
+              - link "0205coffetea@gmail.com" [ref=e163] [cursor=pointer]:
+                - /url: mailto:0205coffetea@gmail.com
+          - paragraph [ref=e164]:
+            - generic [ref=e167]:
+              - strong [ref=e168]: "Hotline:"
+              - link "0394950934" [ref=e169] [cursor=pointer]:
+                - /url: tel:0394950934
+        - generic [ref=e170]:
+          - paragraph [ref=e171]: Theo dõi 0205
+          - generic [ref=e172]:
+            - link "Facebook" [ref=e173] [cursor=pointer]:
+              - /url: https://facebook.com
+            - link "TikTok" [ref=e176] [cursor=pointer]:
+              - /url: https://tiktok.com
+            - link "Instagram" [ref=e179] [cursor=pointer]:
+              - /url: https://instagram.com
+            - link "YouTube" [ref=e184] [cursor=pointer]:
+              - /url: https://youtube.com
+  - alert [ref=e187]

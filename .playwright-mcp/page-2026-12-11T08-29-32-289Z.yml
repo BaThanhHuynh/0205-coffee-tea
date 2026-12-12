@@ -1,0 +1,55 @@
+- generic [ref=e2]:
+  - heading "0205 Coffee & Tea — Kiểm chứng Logo & Xuất SVG" [level=1] [ref=e3]
+  - paragraph [ref=e4]:
+    - text: Chữ số
+    - strong [ref=e5]: "0205"
+    - text: dựng vector chuẩn theo mẫu · Chữ phụ
+    - strong [ref=e6]: Montserrat (700)
+  - generic [ref=e7]:
+    - img "Logo 0205 Coffee and Tea" [ref=e9]:
+      - generic [ref=e16]: COFFEE & TEA
+    - generic [ref=e17]:
+      - generic [ref=e18]:
+        - heading "Bảng màu kiểm chứng" [level=3] [ref=e19]
+        - generic [ref=e20]:
+          - button "Mực Nâu Kem" [ref=e21] [cursor=pointer]
+          - button "Nền Tối" [ref=e22] [cursor=pointer]
+          - button "Đen Đơn Sắc" [ref=e23] [cursor=pointer]
+          - button "Trắng Đơn Sắc" [ref=e24] [cursor=pointer]
+      - generic [ref=e25]:
+        - heading "Tinh chỉnh bố cục chữ phụ" [level=3] [ref=e26]
+        - generic [ref=e27]:
+          - generic [ref=e28]: Khoảng cách dòng
+          - slider "Khoảng cách dòng" [ref=e29]: "0"
+          - generic [ref=e30]: 0 px
+        - generic [ref=e31]:
+          - generic [ref=e32]: Giãn chữ phụ
+          - slider "Giãn chữ phụ" [ref=e33]: "0.175"
+          - generic [ref=e34]: "0.175"
+        - generic [ref=e35]:
+          - generic [ref=e36]: Cỡ chữ phụ
+          - slider "Cỡ chữ phụ" [ref=e37]: "37.5"
+          - generic [ref=e38]: 37.5 px
+    - generic [ref=e39]:
+      - generic [ref=e40] [cursor=pointer]:
+        - checkbox "Xuất SVG nền trong suốt (khuyên dùng cho in ấn & thiết kế)" [checked] [ref=e41]
+        - text: Xuất SVG nền trong suốt (khuyên dùng cho in ấn & thiết kế)
+      - generic [ref=e42]:
+        - button "Đặt lại tỷ lệ gốc" [ref=e43] [cursor=pointer]
+        - button "Sao chép mã SVG" [ref=e44] [cursor=pointer]
+        - button "Tải file SVG (.svg)" [ref=e45] [cursor=pointer]
+  - generic [ref=e46]:
+    - heading "Kiểm chứng độ dày nét ở các kích thước thực tế" [level=2] [ref=e47]
+    - generic [ref=e48]:
+      - generic [ref=e49]:
+        - img "Logo 0205 Coffee and Tea" [ref=e51]:
+          - generic [ref=e58]: COFFEE & TEA
+        - generic [ref=e59]: In ly / Menu (240px)
+      - generic [ref=e60]:
+        - img "Logo 0205 Coffee and Tea" [ref=e62]:
+          - generic [ref=e69]: COFFEE & TEA
+        - generic [ref=e70]: Tem dán nhỏ (140px)
+      - generic [ref=e71]:
+        - img "Logo 0205 Coffee and Tea" [ref=e73]:
+          - generic [ref=e80]: COFFEE & TEA
+        - generic [ref=e81]: Avatar tròn (84px)

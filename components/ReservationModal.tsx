@@ -82,7 +82,7 @@ export default function ReservationModal({
                     Hẹn Gặp {guestName || "Bạn"} Tại 0205
                   </p>
                   <p className="text-sm text-[#6E5647] font-light">
-                    Hai đứa đã giữ sẵn một bàn nhỏ cho {guests} vào lúc{" "}
+                    Chúng mình đã giữ sẵn một bàn nhỏ cho {guests} vào lúc{" "}
                     <span className="text-[#24160F] font-medium">{time}</span>{" "}
                     ngày{" "}
                     <span className="text-[#24160F] font-medium">{date}</span>.
@@ -155,11 +155,10 @@ export default function ReservationModal({
                         key={opt}
                         type="button"
                         onClick={() => setGuests(opt)}
-                        className={`rounded-lg py-2 text-xs border transition-colors cursor-pointer ${
-                          guests === opt
+                        className={`rounded-lg py-2 text-xs border transition-colors cursor-pointer ${guests === opt
                             ? "border-[#24160F] bg-[#24160F] text-[#FAF7F2]"
                             : "border-[rgba(36,22,15,0.12)] bg-[#F4EFE6]/50 text-[#24160F] hover:border-[#B57F4A]"
-                        }`}
+                          }`}
                       >
                         {opt}
                       </button>

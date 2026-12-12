@@ -1,0 +1,211 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - banner [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - link [ref=f1e5] [cursor=pointer]:
+          - /url: /
+          - img "0205 Coffee & Tea" [ref=f1e7]:
+            - generic [ref=f1e13]: COFFEE & TEA
+        - navigation "Điều hướng chính" [ref=f1e14]:
+          - link "Chọn Lọc Nguyên Liệu" [ref=f1e15] [cursor=pointer]:
+            - /url: /nguyen-lieu
+          - link "Về Chúng Mình" [ref=f1e17] [cursor=pointer]:
+            - /url: /ve-chung-minh
+          - link "Hành Trình" [ref=f1e18] [cursor=pointer]:
+            - /url: /hanh-trinh
+          - link "Menu" [ref=f1e19] [cursor=pointer]:
+            - /url: /menu
+          - button "Đặt Bàn" [ref=f1e20] [cursor=pointer]
+    - main [ref=f1e21]:
+      - generic [ref=f1e23]:
+        - heading "Từ Hạt Cà Phê Tươi, Lá Trà Thơm Đến Sự Nhất Quán Mỗi Ngày" [level=1] [ref=f1e24]:
+          - generic [aria-hidden] [ref=f1e25]:
+            - generic [ref=f1e26]: Từ
+            - generic [ref=f1e28]: Hạt
+            - generic [ref=f1e30]: Cà
+            - generic [ref=f1e32]: Phê
+            - generic [ref=f1e34]: Tươi,
+            - generic [ref=f1e36]: Lá
+            - generic [ref=f1e38]: Trà
+            - generic [ref=f1e40]: Thơm
+            - generic [ref=f1e42]: Đến
+            - generic [ref=f1e44]: Sự
+            - generic [ref=f1e46]: Nhất
+            - generic [ref=f1e48]: Quán
+            - generic [ref=f1e50]: Mỗi
+            - generic [ref=f1e52]: Ngày
+        - paragraph [ref=f1e54]: Một ly cà phê ngon không bắt đầu từ công thức cầu kỳ, mà bắt đầu từ việc chọn đúng nguyên liệu sạch và giữ kỷ luật nghiêm túc trong từng thao tác nhỏ nhất.
+      - generic [ref=f1e55]:
+        - generic [ref=f1e60]:
+          - generic [ref=f1e61]:
+            - heading "Sự chọn lọc cà phê kỹ càng, tươi mới" [level=2] [ref=f1e62]
+            - paragraph [ref=f1e63]: Hạt chín tuyển tay, rang mẻ nhỏ mỗi tuần và không dùng hương liệu hóa học.
+          - list [ref=f1e64]:
+            - listitem [ref=f1e65]:
+              - generic [ref=f1e69]: Chỉ thu mua những lô Robusta và Arabica đạt tỷ lệ trái chín cao, sàng lọc bỏ hạt lép, hạt lỗi trước khi đưa vào trống rang.
+            - listitem [ref=f1e70]:
+              - generic [ref=f1e74]: Rang mẻ nhỏ vừa đủ dùng trong tuần để giữ trọn tinh dầu tự nhiên, hương cacao rang và độ crema dày khi nhỏ giọt qua phin nhôm.
+            - listitem [ref=f1e75]:
+              - generic [ref=f1e79]: Không tẩm bơ, không bắp đậu nành độn, không chất tạo mùi — để từng ly phin sữa đá hay Phin Đen đều sạch vị và êm bụng.
+          - generic [ref=f1e80]:
+            - generic [ref=f1e81]:
+              - generic [ref=f1e82]: Độ tươi hạt
+              - generic [ref=f1e83]: Rang mới mỗi 5–7 ngày
+            - generic [ref=f1e84]:
+              - generic [ref=f1e85]: Nguyên tắc
+              - generic [ref=f1e86]: Rang mộc nguyên chất
+        - generic [ref=f1e91]:
+          - generic [ref=f1e92]:
+            - heading "Sự chọn lọc trà thơm tươi" [level=2] [ref=f1e93]
+            - paragraph [ref=f1e94]: Lá trà hái sớm giữ trọn hương sương thanh khiết, ủ mới theo từng ca trong ngày.
+          - list [ref=f1e95]:
+            - listitem [ref=f1e96]:
+              - generic [ref=f1e100]: Chọn lọc những búp trà Ô Long, trà xanh và thảo mộc sấy lạnh tự nhiên từ vùng nguyên liệu sạch, không ướp hương nhân tạo gắt mũi.
+            - listitem [ref=f1e101]:
+              - generic [ref=f1e105]: Kiểm soát nhiệt độ nước ủ trà riêng biệt cho từng dòng lá (85°C – 90°C) và bỏ phần nước cốt nếu đã qua khung giờ giữ hương tốt nhất.
+            - listitem [ref=f1e106]:
+              - generic [ref=f1e110]: Vị trà sau khi ủ luôn giữ được độ trong trẻo, chát dịu nhẹ ở đầu lưỡi và hậu ngọt thanh mát kéo dài.
+          - generic [ref=f1e111]:
+            - generic [ref=f1e112]:
+              - generic [ref=f1e113]: Thời gian giữ cốt
+              - generic [ref=f1e114]: Tối đa 4 giờ / mẻ ủ
+            - generic [ref=f1e115]:
+              - generic [ref=f1e116]: Hương vị
+              - generic [ref=f1e117]: Thanh tao, không gắt cổ
+        - generic [ref=f1e122]:
+          - generic [ref=f1e123]:
+            - heading "Sự nhất quán và tận tâm trong từng sản phẩm" [level=2] [ref=f1e124]
+            - paragraph [ref=f1e125]: Ly đầu tiên buổi sáng hay ly cuối cùng buổi tối đều phải đạt cùng một tiêu chuẩn chỉn chu.
+          - list [ref=f1e126]:
+            - listitem [ref=f1e127]:
+              - generic [ref=f1e131]: Mỗi chiếc phin đều được cân đúng gram bột cà phê, châm đúng lượng nước sôi 92°C–94°C theo hai nhịp ủ – rót để chiết xuất cân bằng.
+            - listitem [ref=f1e132]:
+              - generic [ref=f1e136]: Sữa đặc, sữa tươi thanh trùng và lớp kem muối đánh tay đều đong chuẩn định lượng bằng cân điện tử, không ước chừng theo cảm tính.
+            - listitem [ref=f1e137]:
+              - generic [ref=f1e141]: Ghi nhớ khẩu vị quen của khách — từ ít đá, ít ngọt đến đậm cà phê — để bạn luôn nhận được đúng hương vị mình thương.
+          - generic [ref=f1e142]:
+            - generic [ref=f1e143]:
+              - generic [ref=f1e144]: Nhiệt độ pha phin
+              - generic [ref=f1e145]: 92°C – 94°C ổn định
+            - generic [ref=f1e146]:
+              - generic [ref=f1e147]: Định lượng
+              - generic [ref=f1e148]: Cân chuẩn từng gram & ml
+        - generic [ref=f1e153]:
+          - generic [ref=f1e154]:
+            - heading "Mang đến trải nghiệm tốt nhất theo quy tắc đặt ra" [level=2] [ref=f1e155]
+            - paragraph [ref=f1e156]: Mọi nguyên liệu sạch và sự tỉ mỉ cuối cùng đều hướng về cảm giác an tâm, thoải mái của bạn.
+          - list [ref=f1e157]:
+            - listitem [ref=f1e158]:
+              - generic [ref=f1e162]: "Quy tắc 1 — Tươi mới mỗi ngày: Cà phê xay vừa đủ cho từng ca, trà ủ mới liên tục, đá viên và sữa bảo quản lạnh chuẩn vệ sinh."
+            - listitem [ref=f1e163]:
+              - generic [ref=f1e167]: "Quy tắc 2 — Phục vụ từ trái tim: Giữ thái độ lễ phép, chân thành và sẵn sàng hỗ trợ nhiệt tình nếu món nước chưa hợp khẩu vị của bạn."
+          - generic [ref=f1e168]:
+            - generic [ref=f1e169]:
+              - generic [ref=f1e170]: Phục vụ
+              - generic [ref=f1e171]: Sẵn sàng lắng nghe & hỗ trợ
+            - generic [ref=f1e172]:
+              - generic [ref=f1e173]: Giá trị cốt lõi
+              - generic [ref=f1e174]: Sạch sẽ • Tận tâm • Chu đáo
+    - region "Thông điệp nghệ nhân 0205":
+      - generic:
+        - generic:
+          - generic:
+            - paragraph:
+              - generic: Tất Cả
+              - generic: Tạo Nên
+              - generic: Một
+              - generic: Kiệt Tác
+              - generic: Dành Riêng
+              - generic: Cho Bạn
+          - generic:
+            - paragraph:
+              - generic: Tất Cả
+              - generic: Tạo Nên
+              - generic: Một
+              - generic: Kiệt Tác
+              - generic: Dành Riêng
+              - generic: Cho Bạn
+          - generic:
+            - paragraph:
+              - generic: Tất Cả
+              - generic: Tạo Nên
+              - generic: Một
+              - generic: Kiệt Tác
+              - generic: Dành Riêng
+              - generic: Cho Bạn
+          - generic:
+            - paragraph:
+              - generic: Tất Cả
+              - generic: Tạo Nên
+              - generic: Một
+              - generic: Kiệt Tác
+              - generic: Dành Riêng
+              - generic: Cho Bạn
+        - generic [aria-hidden]:
+          - generic:
+            - paragraph:
+              - generic: Tất Cả
+              - generic: Tạo Nên
+              - generic: Một
+              - generic: Kiệt Tác
+              - generic: Dành Riêng
+              - generic: Cho Bạn
+          - generic:
+            - paragraph:
+              - generic: Tất Cả
+              - generic: Tạo Nên
+              - generic: Một
+              - generic: Kiệt Tác
+              - generic: Dành Riêng
+              - generic: Cho Bạn
+          - generic:
+            - paragraph:
+              - generic: Tất Cả
+              - generic: Tạo Nên
+              - generic: Một
+              - generic: Kiệt Tác
+              - generic: Dành Riêng
+              - generic: Cho Bạn
+          - generic:
+            - paragraph:
+              - generic: Tất Cả
+              - generic: Tạo Nên
+              - generic: Một
+              - generic: Kiệt Tác
+              - generic: Dành Riêng
+              - generic: Cho Bạn
+    - contentinfo [ref=f1e175]:
+      - generic [ref=f1e176]:
+        - generic [ref=f1e177]:
+          - link [ref=f1e178] [cursor=pointer]:
+            - /url: /
+            - img "0205 Coffee & Tea" [ref=f1e179]:
+              - generic [ref=f1e185]: COFFEE & TEA
+          - paragraph [ref=f1e186]: © 2026 0205 Coffee & Tea. All rights reserved.
+        - generic [ref=f1e187]:
+          - paragraph [ref=f1e188]:
+            - generic [ref=f1e192]:
+              - strong [ref=f1e193]: "Địa chỉ:"
+              - text: 15/05, Đường TA05, Phường Thới An, Thành phố Hồ Chí Minh, Việt Nam
+          - paragraph [ref=f1e194]:
+            - generic [ref=f1e198]:
+              - strong [ref=f1e199]: "Email liên hệ:"
+              - link "0205coffetea@gmail.com" [ref=f1e200] [cursor=pointer]:
+                - /url: mailto:0205coffetea@gmail.com
+          - paragraph [ref=f1e201]:
+            - generic [ref=f1e204]:
+              - strong [ref=f1e205]: "Hotline:"
+              - link "0394950934" [ref=f1e206] [cursor=pointer]:
+                - /url: tel:0394950934
+        - generic [ref=f1e207]:
+          - paragraph [ref=f1e208]: Theo dõi 0205
+          - generic [ref=f1e209]:
+            - link "Facebook" [ref=f1e210] [cursor=pointer]:
+              - /url: https://facebook.com
+            - link "TikTok" [ref=f1e213] [cursor=pointer]:
+              - /url: https://tiktok.com
+            - link "Instagram" [ref=f1e216] [cursor=pointer]:
+              - /url: https://instagram.com
+            - link "YouTube" [ref=f1e221] [cursor=pointer]:
+              - /url: https://youtube.com
+  - alert [ref=f1e224]

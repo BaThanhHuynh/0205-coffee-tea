@@ -100,7 +100,7 @@ export function InlineLandmarkCarousel({
           </p>
         </button>
 
-        <div className="flex items-center justify-between pt-1.5 border-t border-[rgba(36,22,15,0.07)]">
+        <div className="flex items-center justify-between pt-1.5">
           <div className="flex items-center gap-1.5">
             {places.map((p, idx) => (
               <button

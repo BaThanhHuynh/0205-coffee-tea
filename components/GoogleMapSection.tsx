@@ -25,9 +25,9 @@ export default function GoogleMapSection({
     <section
       id="home-location-map"
       aria-label="Bản đồ chỉ đường 0205 Coffee & Tea"
-      className="relative z-[18] w-full bg-[#F4EFE6] text-[#24160F] pt-16 sm:pt-20 pb-16 sm:pb-20 border-t border-[rgba(36,22,15,0.08)]"
+      className="relative z-[18] w-full bg-[#F4EFE6] text-[#24160F] py-12 sm:py-14"
     >
-      <div className="max-w-[1260px] mx-auto px-6 sm:px-10 md:px-14 lg:px-20 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+      <div className="max-w-[1520px] mx-auto px-5 sm:px-8 md:px-10 lg:px-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
         {/* Interactive Google Map Embed (Left 7 cols) */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -67,7 +67,7 @@ export default function GoogleMapSection({
             </p>
           </div>
 
-          <div className="space-y-3.5 border-y border-[rgba(36,22,15,0.1)] py-5 text-sm text-[#24160F]">
+          <div className="space-y-3.5 py-1 text-sm text-[#24160F]">
             <p className="flex items-start gap-3 leading-relaxed">
               <MapPin
                 className="w-4 h-4 text-[#9E3228] shrink-0 mt-0.5"

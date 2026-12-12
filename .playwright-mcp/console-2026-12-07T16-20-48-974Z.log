@@ -1,0 +1,12 @@
+[  226827ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3099/images/ingredients/step1-coffee-beans.webp:0
+[  231382ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3099/images/ingredients/step2-fresh-tea.webp:0
+[  244817ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3099/images/ingredients/step1-coffee-beans.webp:0
+[  249316ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3099/images/ingredients/step3-drip.webp:0
+[  254238ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3099/images/ingredients/step1-coffee-beans.webp:0
+[  258346ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3099/images/ingredients/step2-fresh-tea.webp:0
+[  271814ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3099/images/ingredients/step1-coffee-beans.webp:0
+[  276328ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3099/images/ingredients/step3-drip.webp:0
+[  280865ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3099/images/ingredients/step1-coffee-beans.webp:0
+[  285393ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3099/images/ingredients/step2-fresh-tea.webp:0
+[  299080ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3099/images/ingredients/step1-coffee-beans.webp:0
+[  303329ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_REFUSED @ http://localhost:3099/images/ingredients/step3-drip.webp:0

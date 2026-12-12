@@ -15,20 +15,20 @@ const SELECTION_STEPS: IngredientBannerStep[] = [
     eyebrow: "BƯỚC 01 • CÀ PHÊ RANG MỘC",
     title: "Sự chọn lọc cà phê kỹ càng, tươi mới",
     accent: "#B57F4A",
-    imageUrl: "/images/ingredients/step1-wide-coffee.webp",
+    imageUrl: "/assets/images/ingredients/step1-wide-coffee.webp",
     imageAlt: "Hạt cà phê rang mộc tươi mới cùng muỗng đồng trong xưởng rang 0205",
     align: "left",
     scrimStyle:
       "linear-gradient(90deg, rgba(16,9,5,0.92) 0%, rgba(18,10,6,0.76) 52%, rgba(16,9,5,0.34) 100%)",
-    lead: "Hạt chín tuyển tay, rang mẻ nhỏ mỗi tuần và tuyệt đối nói không với hương liệu hóa học.",
+    lead: "Hạt chín tuyển tay, rang mẻ nhỏ mỗi tuần và không dùng hương liệu hóa học.",
     details: [
       "Chỉ thu mua những lô Robusta và Arabica đạt tỷ lệ trái chín cao, sàng lọc bỏ hạt lép, hạt lỗi trước khi đưa vào trống rang.",
       "Rang mẻ nhỏ vừa đủ dùng trong tuần để giữ trọn tinh dầu tự nhiên, hương cacao rang và độ crema dày khi nhỏ giọt qua phin nhôm.",
-      "Không tẩm bơ, không bắp đậu nành độn, không chất tạo mùi — để từng ly phin sữa đá hay phin đen không đường đều sạch vị và êm bụng.",
+      "Không tẩm bơ, không bắp đậu nành độn, không chất tạo mùi — để từng ly phin sữa đá hay Phin Đen đều sạch vị và êm bụng.",
     ],
     specs: [
       { label: "Độ tươi hạt", value: "Rang mới mỗi 5–7 ngày" },
-      { label: "Nguyên tắc", value: "100% rang mộc nguyên chất" },
+      { label: "Nguyên tắc", value: "Rang mộc nguyên chất" },
     ],
   },
   {
@@ -36,7 +36,7 @@ const SELECTION_STEPS: IngredientBannerStep[] = [
     eyebrow: "BƯỚC 02 • TRÀ LÁ TƯƠI",
     title: "Sự chọn lọc trà thơm tươi",
     accent: "#4B664C",
-    imageUrl: "/images/ingredients/step2-wide-tea.webp",
+    imageUrl: "/assets/images/ingredients/step2-wide-tea.webp",
     imageAlt: "Những búp lá trà xanh tươi đọng sương sớm được tuyển chọn cho 0205",
     align: "right",
     scrimStyle:
@@ -57,7 +57,7 @@ const SELECTION_STEPS: IngredientBannerStep[] = [
     eyebrow: "BƯỚC 03 • KỶ LUẬT PHIN NHÔM",
     title: "Sự nhất quán và tận tâm trong từng sản phẩm",
     accent: "#D9A36B",
-    imageUrl: "/images/ingredients/step3-wide-phin.webp",
+    imageUrl: "/assets/images/ingredients/step3-wide-phin.webp",
     imageAlt: "Hai chiếc phin nhôm pha cà phê nhỏ giọt trên cân điện tử chuẩn xác",
     align: "left",
     scrimStyle:
@@ -78,7 +78,7 @@ const SELECTION_STEPS: IngredientBannerStep[] = [
     eyebrow: "BƯỚC 04 • QUY TẮC 0205",
     title: "Mang đến trải nghiệm tốt nhất theo quy tắc đặt ra",
     accent: "#C85245",
-    imageUrl: "/images/ingredients/step4-wide-experience.webp",
+    imageUrl: "/assets/images/ingredients/step4-wide-experience.webp",
     imageAlt: "Đôi tay tận tâm mang ra ly cà phê sữa đá và trà thảo mộc thanh mát tại 0205",
     align: "left",
     scrimStyle:
@@ -86,12 +86,11 @@ const SELECTION_STEPS: IngredientBannerStep[] = [
     lead: "Mọi nguyên liệu sạch và sự tỉ mỉ cuối cùng đều hướng về cảm giác an tâm, thoải mái của bạn.",
     details: [
       "Quy tắc 1 — Tươi mới mỗi ngày: Cà phê xay vừa đủ cho từng ca, trà ủ mới liên tục, đá viên và sữa bảo quản lạnh chuẩn vệ sinh.",
-      "Quy tắc 2 — Trung thực nguồn gốc: Khách hàng luôn được biết rõ mình đang uống hạt gì, rang mức nào và pha theo tỷ lệ ra sao.",
-      "Quy tắc 3 — Phục vụ từ trái tim: Giữ thái độ lễ phép, chân thành và sẵn sàng pha lại miễn phí ngay lập tức nếu ly nước chưa hợp khẩu vị của bạn.",
+      "Quy tắc 2 — Phục vụ từ trái tim: Giữ thái độ lễ phép, chân thành và sẵn sàng hỗ trợ nhiệt tình nếu món nước chưa hợp khẩu vị của bạn.",
     ],
     specs: [
-      { label: "Cam kết", value: "Đổi / pha lại nếu chưa vừa vị" },
-      { label: "Giá trị cốt lõi", value: "Thật thà • Sạch sẽ • Tận tâm" },
+      { label: "Phục vụ", value: "Sẵn sàng lắng nghe & hỗ trợ" },
+      { label: "Giá trị cốt lõi", value: "Sạch sẽ • Tận tâm • Chu đáo" },
     ],
   },
 ];

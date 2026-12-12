@@ -10,6 +10,7 @@ import {
 } from "framer-motion";
 import { interpolate } from "flubber";
 import { MapPin } from "lucide-react";
+import BrandLogo from "@/components/BrandLogo";
 import {
   SceneryLandmark,
   TAY_NINH_PLACES,
@@ -37,12 +38,6 @@ export function IllustratedParchmentBackdrop() {
   );
 }
 
-// Morphing SVG paths for 5-point stars (arched flanking "Two Places • One Piece")
-const STAR_PATH_SHARP =
-  "M 0 -10 L 2.41 -3.32 L 9.51 -3.09 L 3.90 1.27 L 5.88 8.09 L 0 4.10 L -5.88 8.09 L -3.90 1.27 L -9.51 -3.09 L -2.41 -3.32 Z";
-const STAR_PATH_BLOOM =
-  "M 0 -9.5 L 3.06 -4.21 L 9.04 -2.94 L 4.95 1.61 L 5.58 7.69 L 0 5.20 L -5.58 7.69 L -4.95 1.61 L -9.04 -2.94 L -3.06 -4.21 Z";
-
 // Morphing SVG paths for the 3 coffee beans emblem
 const BEAN_PATH_PLUMP =
   "M24 5 C35 5 41 13.5 41 24 C41 34.5 35 43 24 43 C13 43 7 34.5 7 24 C7 13.5 13 5 24 5 Z";
@@ -61,25 +56,11 @@ function createSafeInterpolator(
   }
 }
 
-const STAR_INTERPOLATOR = createSafeInterpolator(
-  STAR_PATH_SHARP,
-  STAR_PATH_BLOOM,
-  1.5
-);
 const BEAN_INTERPOLATOR = createSafeInterpolator(
   BEAN_PATH_PLUMP,
   BEAN_PATH_ELONGATED,
   1.8
 );
-
-const HERO_STARS = [
-  { side: "left" as const, x: 81.9, y: 109.2, scale: 0.54, rotate: -29, opacity: 0.88, delay: 0.28, phase: 0 },
-  { side: "left" as const, x: 104.9, y: 96.5, scale: 0.84, rotate: -26, opacity: 0.94, delay: 0.2, phase: 1.1 },
-  { side: "left" as const, x: 133.1, y: 83.2, scale: 1.22, rotate: -22, opacity: 1, delay: 0.1, phase: 2.2 },
-  { side: "right" as const, x: 506.9, y: 83.2, scale: 1.22, rotate: 22, opacity: 1, delay: 0.1, phase: 0.6 },
-  { side: "right" as const, x: 535.1, y: 96.5, scale: 0.84, rotate: 26, opacity: 0.94, delay: 0.2, phase: 1.7 },
-  { side: "right" as const, x: 558.1, y: 109.2, scale: 0.54, rotate: 29, opacity: 0.88, delay: 0.28, phase: 2.8 },
-];
 
 const HERO_COFFEE_BEANS = [
   {
@@ -119,10 +100,9 @@ const HERO_COFFEE_BEANS = [
 
 /**
  * Chapter 1 Visual: Badge-style editorial layout over full-bleed phin coffee background:
- * 1) Curved "Two Places • One Piece" flanked by 3 arched 5-point stars on each side
- * 2) Two crisp horizontal lines framing the preserved "0205 Coffee & Tea" logo
- * 3) Tight cluster of 3 morphing coffee beans directly beneath the bottom rule
- * 4) Weaving curves from Tây Ninh & Trà Vinh into the Bordeaux heart below
+ * 1) Two crisp horizontal lines framing the "0205 COFFEE & TEA" logo
+ * 2) Tight cluster of 3 morphing coffee beans directly beneath the bottom rule
+ * 3) Weaving curves from Tây Ninh & Trà Vinh into the Bordeaux heart below
  */
 export function HeartWeaveHeroVisual({
   sectionRef,
@@ -139,7 +119,6 @@ export function HeartWeaveHeroVisual({
   const numberY = useTransform(scrollYProgress, [0, 0.5], [0, -24]);
   const lowerY = useTransform(scrollYProgress, [0, 0.5], [0, 14]);
 
-  const starRefs = useRef<Array<SVGPathElement | null>>([]);
   const beanRefs = useRef<Array<SVGPathElement | null>>([]);
 
   useEffect(() => {
@@ -151,14 +130,6 @@ export function HeartWeaveHeroVisual({
 
     const tick = (now: number) => {
       const elapsed = (now - start) / 1000;
-
-      HERO_STARS.forEach((star, idx) => {
-        const el = starRefs.current[idx];
-        if (el) {
-          const t = 0.5 + 0.5 * Math.sin(elapsed * 1.9 + star.phase);
-          el.setAttribute("d", STAR_INTERPOLATOR(t));
-        }
-      });
 
       HERO_COFFEE_BEANS.forEach((bean, idx) => {
         const el = beanRefs.current[idx];
@@ -177,92 +148,31 @@ export function HeartWeaveHeroVisual({
 
   return (
     <div className="relative w-full max-w-[820px] mx-auto flex flex-col items-center justify-center py-2 select-none">
-      {/* 1. Top Curved Arch: 3 5-point Stars + "Two Places • One Piece" + 3 5-point Stars */}
+      {/* 1. Top/Bottom Framing Rules sized tightly to match "0205 COFFEE & TEA" width */}
       <motion.div
         style={{ y: numberY }}
         className="w-full max-w-[780px] flex flex-col items-center"
       >
-        <motion.svg
-          viewBox="0 0 640 120"
-          className="w-full max-w-[660px] h-auto overflow-visible mb-1"
-          fill="none"
-          initial={{ opacity: 0, y: -12 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-        >
-          <defs>
-            <path id="hero-top-arch" d="M 132.90 94.77 A 460 460 0 0 1 507.10 94.77" />
-          </defs>
-
-          {/* 3 Left & 3 Right Arched 5-Point Stars (exact circular arc matching text) */}
-          {HERO_STARS.map((star, idx) => (
-            <g
-              key={`star-${idx}`}
-              transform={`translate(${star.x}, ${star.y}) rotate(${star.rotate}) scale(${star.scale})`}
-            >
-              <motion.g
-                initial={{
-                  opacity: 0,
-                  x: star.side === "left" ? -14 : 14,
-                }}
-                animate={{ opacity: star.opacity, x: 0 }}
-                transition={{
-                  duration: 0.7,
-                  delay: star.delay,
-                  ease: [0.22, 1, 0.36, 1],
-                }}
-              >
-                <path
-                  ref={(el) => {
-                    starRefs.current[idx] = el;
-                  }}
-                  d={STAR_PATH_SHARP}
-                  fill="#FAF7F2"
-                />
-              </motion.g>
-            </g>
-          ))}
-
-          {/* Arched Script/Italic Text along true circular arc */}
-          <text
-            fill="#FAF7F2"
-            fontSize="35"
-            fontWeight="600"
-            letterSpacing="1.2"
-            className="font-editorial italic drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)]"
-          >
-            <textPath
-              href="#hero-top-arch"
-              startOffset="50%"
-              textAnchor="middle"
-            >
-              Two Places • One Piece
-            </textPath>
-          </text>
-        </motion.svg>
-
-        {/* 2. Top/Bottom Framing Rules sized tightly to match "0205 Coffee & Tea" width */}
         <div className="inline-flex flex-col items-stretch max-w-full">
           <motion.div
             initial={{ scaleX: 0, opacity: 0 }}
             animate={{ scaleX: 1, opacity: 1 }}
             transition={{ duration: 0.75, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
-            className="w-full h-px bg-[#FAF7F2]/85 origin-center -mb-4 sm:-mb-6 md:-mb-7"
+            className="w-full h-px bg-[#FAF7F2]/85 origin-center mb-1.5 sm:mb-2"
           />
 
-          {/* Single-row "0205 Coffee & Tea" preserving original logo styling */}
+          {/* Stacked "0205 COFFEE & TEA" vector logo matching the new cup identity */}
           <motion.h1
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.75, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-row flex-wrap sm:flex-nowrap items-baseline justify-center gap-3 sm:gap-4 md:gap-5 px-1 sm:px-1.5 pt-0 pb-3.5 sm:pb-4 text-center"
+            className="flex flex-col items-center justify-center px-5 sm:px-8 py-3 sm:py-4 text-center"
           >
-            <span className="font-editorial font-bold italic text-[74px] sm:text-[106px] md:text-[128px] leading-none tracking-tight text-[#FAF7F2] drop-shadow-[0_10px_30px_rgba(0,0,0,0.5)]">
-              0205
-            </span>
-            <span className="text-2xl sm:text-[32px] md:text-[42px] lg:text-[50px] font-medium uppercase tracking-[0.15em] text-[#D7C3AE]/90 whitespace-nowrap drop-shadow-[0_4px_16px_rgba(0,0,0,0.45)]">
-              Coffee &amp; Tea
-            </span>
+            <span className="sr-only">0205 Coffee &amp; Tea</span>
+            <BrandLogo
+              aria-hidden={true}
+              className="w-[230px] sm:w-[330px] md:w-[410px] h-auto text-[#FAF7F2] drop-shadow-[0_10px_28px_rgba(0,0,0,0.5)]"
+            />
           </motion.h1>
 
           {/* Bottom Horizontal Framing Rule (snug against logo) */}
@@ -501,7 +411,7 @@ export function TayNinhScrollScene({
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/layers/tayninh-peak.png"
+          src="/assets/images/layers/tayninh-peak.png"
           alt="Minh họa Núi Bà Đen và tuyến cáp treo Tây Ninh"
           className="w-full h-full object-contain object-top drop-shadow-[0_12px_28px_rgba(36,22,15,0.08)]"
         />
@@ -546,7 +456,7 @@ export function TayNinhScrollScene({
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/layers/tayninh-fields.png"
+          src="/assets/images/layers/tayninh-fields.png"
           alt="Minh họa cánh đồng Tây Ninh"
           className="w-full h-full object-contain object-bottom"
         />
@@ -622,7 +532,7 @@ export function TraVinhScrollScene({
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/layers/travinh-pagoda.png"
+          src="/assets/images/layers/travinh-pagoda.png"
           alt="Minh họa Chùa Khmer và cây cổ thụ Trà Vinh"
           className="w-full h-full object-contain object-top drop-shadow-[0_12px_28px_rgba(36,22,15,0.08)]"
         />
@@ -653,7 +563,7 @@ export function TraVinhScrollScene({
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/images/layers/travinh-lotus.png"
+          src="/assets/images/layers/travinh-lotus.png"
           alt="Minh họa hồ sen Trà Vinh"
           className="w-full h-full object-contain object-bottom pointer-events-none"
         />

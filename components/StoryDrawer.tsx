@@ -95,7 +95,7 @@ export default function StoryDrawer({
             className="fixed right-0 top-0 bottom-0 z-50 w-full max-w-[460px] bg-[#FAF7F2]/95 backdrop-blur-md border-l border-[rgba(36,22,15,0.08)] shadow-[-16px_0_48px_rgba(36,22,15,0.08)] flex flex-col overflow-y-auto"
           >
             {/* Top Header Bar */}
-            <div className="flex items-center justify-between px-7 pt-6 pb-4 border-b border-[rgba(36,22,15,0.07)]">
+            <div className="flex items-center justify-between px-7 pt-6 pb-2">
               <div className="flex items-center gap-2">
                 <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#9E3228]" />
                 <span className="text-xs uppercase tracking-[0.2em] text-[#6E5647] font-medium">
@@ -179,7 +179,7 @@ export default function StoryDrawer({
               </p>
 
               {/* Hairline Spec Grid */}
-              <div className="border-t border-b border-[rgba(36,22,15,0.08)] py-5">
+              <div className="py-1">
                 <p className="text-xs uppercase tracking-[0.2em] text-[#6E5647] mb-4">
                   Thông Tin Địa Danh &amp; Cảm Hứng
                 </p>
@@ -236,7 +236,7 @@ export default function StoryDrawer({
             </div>
 
             {/* Bottom CTA */}
-            <div className="px-7 py-6 border-t border-[rgba(36,22,15,0.07)] bg-[#F4EFE6]/60">
+            <div className="px-7 py-5 bg-[#F4EFE6]/60">
               <button
                 type="button"
                 onClick={() => {

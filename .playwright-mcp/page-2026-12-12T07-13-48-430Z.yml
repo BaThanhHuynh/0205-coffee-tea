@@ -1,0 +1,133 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - banner [ref=f4e3]:
+      - generic [ref=f4e4]:
+        - link [ref=f4e5] [cursor=pointer]:
+          - /url: /
+          - img "0205 Coffee & Tea" [ref=f4e7]:
+            - generic [ref=f4e13]: COFFEE & TEA
+        - navigation "Điều hướng chính" [ref=f4e14]:
+          - link "Chọn Lọc Nguyên Liệu" [ref=f4e15] [cursor=pointer]:
+            - /url: /nguyen-lieu
+          - link "Về Chúng Mình" [ref=f4e16] [cursor=pointer]:
+            - /url: /ve-chung-minh
+          - link "Hành Trình" [ref=f4e17] [cursor=pointer]:
+            - /url: /hanh-trinh
+          - link "Menu" [ref=f4e19] [cursor=pointer]:
+            - /url: /menu
+          - button "Đặt Bàn" [ref=f4e20] [cursor=pointer]
+    - main [ref=f4e21]:
+      - generic [ref=f4e23]:
+        - heading "Hai Miền Đất, Một Điểm Hẹn" [level=1] [ref=f4e24]:
+          - generic [aria-hidden] [ref=f4e25]:
+            - generic [ref=f4e26]: Hai
+            - generic [ref=f4e28]: Miền
+            - generic [ref=f4e30]: Đất,
+            - generic [ref=f4e32]: Một
+            - generic [ref=f4e34]: Điểm
+            - generic [ref=f4e36]: Hẹn
+        - generic [ref=f4e38]:
+          - paragraph [ref=f4e39]: Where Our Story Begins
+          - paragraph [ref=f4e40]: Hai hành trình từ Tây Ninh và Trà Vinh gặp nhau ngay giữa một mái nhà 0205. Mỗi sáng mở cửa, hai đứa tự tay châm nước sôi lên từng chiếc phin nhôm, đợi giọt cà phê rơi chậm và giữ trọn sự thật thà trong từng câu chuyện — bởi chính từ chiếc phin nhỏ này, câu chuyện của 0205 và bạn bắt đầu.
+          - generic [ref=f4e41]:
+            - link "Đọc hành trình từ sinh viên mở quán 0205" [ref=f4e42] [cursor=pointer]:
+              - /url: /ve-chung-minh
+            - link "Cách chọn lọc nguyên liệu" [ref=f4e47] [cursor=pointer]:
+              - /url: /nguyen-lieu
+      - generic [ref=f4e53]:
+        - generic [ref=f4e54]:
+          - heading "Núi Bà Đen & Tuyến Cáp Treo" [level=2] [ref=f4e55]
+          - paragraph [ref=f4e56]: Dáng núi Bà Đen sừng sững giữa biển mây sớm, tuyến cáp treo vắt qua sườn dốc và những cánh đồng bình dị — nơi nuôi lớn ước mơ mộc mạc của đứa con Tây Ninh.
+          - generic [ref=f4e58]:
+            - button "Xem chi tiết Núi Bà Đen & Tuyến Cáp Treo" [ref=f4e60] [cursor=pointer]:
+              - img "Núi Bà Đen & Tuyến Cáp Treo" [ref=f4e61]
+              - generic [ref=f4e63]: Tây Ninh
+              - generic [ref=f4e68]: 01 / 03
+              - generic [ref=f4e69]: Chi tiết
+            - generic [ref=f4e74]:
+              - button [ref=f4e75] [cursor=pointer]:
+                - paragraph [ref=f4e76]: Núi Bà Đen & Tuyến Cáp Treo
+                - paragraph [ref=f4e77]: Nóc nhà Nam Bộ giữa biển mây sớm
+              - generic [ref=f4e78]:
+                - generic [ref=f4e79]:
+                  - 'button "Chọn ảnh 1: Núi Bà Đen & Tuyến Cáp Treo" [ref=f4e80] [cursor=pointer]'
+                  - 'button "Chọn ảnh 2: Tòa Thánh Cao Đài Tây Ninh" [ref=f4e81] [cursor=pointer]'
+                  - 'button "Chọn ảnh 3: Hồ Dầu Tiếng Soi Bóng Núi Bà" [ref=f4e82] [cursor=pointer]'
+                - generic [ref=f4e83]:
+                  - button "Ảnh trước của Tây Ninh" [ref=f4e84] [cursor=pointer]
+                  - button "Ảnh tiếp theo của Tây Ninh" [ref=f4e87] [cursor=pointer]
+        - generic [ref=f4e91]:
+          - generic [ref=f4e92]:
+            - img "Minh họa Núi Bà Đen và tuyến cáp treo Tây Ninh" [ref=f4e93]
+            - button "Khám phá Núi Bà Đen & Tuyến Cáp Treo" [ref=f4e94] [cursor=pointer]:
+              - generic [ref=f4e96]: Đỉnh 986m • Cáp Treo
+            - button "Khám phá Hồ Dầu Tiếng Tây Ninh" [ref=f4e97] [cursor=pointer]:
+              - generic [ref=f4e101]: Hồ Dầu Tiếng
+          - generic:
+            - img "Minh họa cánh đồng Tây Ninh"
+      - generic [ref=f4e103]:
+        - generic [ref=f4e105]:
+          - generic [ref=f4e106]:
+            - img "Minh họa Chùa Khmer và cây cổ thụ Trà Vinh" [ref=f4e107]
+            - button "Khám phá Chùa Âng Trà Vinh" [ref=f4e108] [cursor=pointer]:
+              - generic [ref=f4e110]: Chùa Khmer Cổ
+          - generic [ref=f4e111]:
+            - img "Minh họa hồ sen Trà Vinh"
+            - button "Khám phá Ao Bà Om & Hồ Sen Trà Vinh" [ref=f4e112] [cursor=pointer]:
+              - generic [ref=f4e116]: Ao Sen Cổ Thụ
+        - generic [ref=f4e117]:
+          - heading "Mái Chùa Khmer & Ao Sen" [level=2] [ref=f4e118]
+          - paragraph [ref=f4e119]: Dưới tán cây dầu trăm năm, mái chùa cổ kính soi bóng mặt ao sen tĩnh lặng — dạy cho đứa con Trà Vinh sự điềm đạm, thật thà và bền bỉ trong từng việc nhỏ.
+          - generic [ref=f4e121]:
+            - button "Xem chi tiết Chùa Âng (Wat Angkorajaborey)" [ref=f4e123] [cursor=pointer]:
+              - img "Chùa Âng (Wat Angkorajaborey)" [ref=f4e124]
+              - generic [ref=f4e126]: Trà Vinh
+              - generic [ref=f4e131]: 01 / 03
+              - generic [ref=f4e132]: Chi tiết
+            - generic [ref=f4e137]:
+              - button [ref=f4e138] [cursor=pointer]:
+                - paragraph [ref=f4e139]: Chùa Âng (Wat Angkorajaborey)
+                - paragraph [ref=f4e140]: Ngôi chùa Khmer cổ kính hơn một thiên niên kỷ
+              - generic [ref=f4e141]:
+                - generic [ref=f4e142]:
+                  - 'button "Chọn ảnh 1: Chùa Âng (Wat Angkorajaborey)" [ref=f4e143] [cursor=pointer]'
+                  - 'button "Chọn ảnh 2: Ao Bà Om & Rừng Cây Dầu Trăm Năm" [ref=f4e144] [cursor=pointer]'
+                  - 'button "Chọn ảnh 3: Chùa Hang (Kompông Chrây)" [ref=f4e145] [cursor=pointer]'
+                - generic [ref=f4e146]:
+                  - button "Ảnh trước của Trà Vinh" [ref=f4e147] [cursor=pointer]
+                  - button "Ảnh tiếp theo của Trà Vinh" [ref=f4e150] [cursor=pointer]
+    - contentinfo [ref=f4e153]:
+      - generic [ref=f4e154]:
+        - generic [ref=f4e155]:
+          - link [ref=f4e156] [cursor=pointer]:
+            - /url: /
+            - img "0205 Coffee & Tea" [ref=f4e157]:
+              - generic [ref=f4e163]: COFFEE & TEA
+          - paragraph [ref=f4e164]: © 2026 0205 Coffee & Tea. All rights reserved.
+        - generic [ref=f4e165]:
+          - paragraph [ref=f4e166]:
+            - generic [ref=f4e170]:
+              - strong [ref=f4e171]: "Địa chỉ:"
+              - text: 15/05, Đường TA05, Phường Thới An, Thành phố Hồ Chí Minh, Việt Nam
+          - paragraph [ref=f4e172]:
+            - generic [ref=f4e176]:
+              - strong [ref=f4e177]: "Email liên hệ:"
+              - link "0205coffetea@gmail.com" [ref=f4e178] [cursor=pointer]:
+                - /url: mailto:0205coffetea@gmail.com
+          - paragraph [ref=f4e179]:
+            - generic [ref=f4e182]:
+              - strong [ref=f4e183]: "Hotline:"
+              - link "0394950934" [ref=f4e184] [cursor=pointer]:
+                - /url: tel:0394950934
+        - generic [ref=f4e185]:
+          - paragraph [ref=f4e186]: Theo dõi 0205
+          - generic [ref=f4e187]:
+            - link "Facebook" [ref=f4e188] [cursor=pointer]:
+              - /url: https://facebook.com
+            - link "TikTok" [ref=f4e191] [cursor=pointer]:
+              - /url: https://tiktok.com
+            - link "Instagram" [ref=f4e194] [cursor=pointer]:
+              - /url: https://instagram.com
+            - link "YouTube" [ref=f4e199] [cursor=pointer]:
+              - /url: https://youtube.com
+  - alert [ref=f4e202]

@@ -9,6 +9,7 @@ import {
   useMotionValueEvent,
   useScroll,
 } from "framer-motion";
+import BrandLogo from "@/components/BrandLogo";
 
 export interface SiteHeaderProps {
   onOpenBooking?: () => void;
@@ -49,7 +50,7 @@ export default function SiteHeader({
       }`}
     >
       <div
-        className={`max-w-[1400px] mx-auto px-5 sm:px-8 md:px-12 flex items-center justify-between transition-[height] duration-300 ease-out ${
+        className={`max-w-[1520px] mx-auto px-5 sm:px-8 md:px-10 lg:px-12 flex items-center justify-between transition-[height] duration-300 ease-out ${
           isScrolled ? "h-[60px] sm:h-[64px]" : "h-[68px] sm:h-[76px]"
         }`}
       >
@@ -62,20 +63,19 @@ export default function SiteHeader({
               onScrollSection("#chapter-story-0205");
             }
           }}
-          className="flex items-baseline gap-2.5 group"
+          className="flex items-center group"
         >
-          <motion.span
+          <motion.div
             whileHover={{ scale: 1.04 }}
             transition={{ type: "spring", stiffness: 420, damping: 26 }}
-            className={`font-editorial font-bold italic leading-none tracking-tight text-[#FAF7F2] group-hover:text-[#E5B887] transition-all duration-300 ${
-              isScrolled ? "text-2xl sm:text-[34px]" : "text-3xl sm:text-[38px]"
-            }`}
+            className="flex items-center"
           >
-            0205
-          </motion.span>
-          <span className="text-xs sm:text-sm font-medium uppercase tracking-[0.22em] text-[#D7C3AE]/90">
-            Coffee &amp; Tea
-          </span>
+            <BrandLogo
+              className={`w-auto text-[#FAF7F2] group-hover:text-[#E5B887] transition-all duration-300 ${
+                isScrolled ? "h-[34px] sm:h-[38px]" : "h-[38px] sm:h-[44px]"
+              }`}
+            />
+          </motion.div>
         </Link>
 
         {/* Desktop Nav with Morphing Hover Pill & Active Indicator */}
@@ -225,7 +225,7 @@ export default function SiteHeader({
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
-            className="md:hidden overflow-hidden bg-[#1C110B]/98 border-t border-[#FAF7F2]/10"
+            className="md:hidden overflow-hidden bg-[#1C110B]/98"
           >
             <div className="px-6 py-5 flex flex-col gap-3.5">
               {NAV_ITEMS.map((item, idx) => {
@@ -265,7 +265,7 @@ export default function SiteHeader({
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 6 }}
                 transition={{ duration: 0.24, delay: 0.18 }}
-                className="pt-2 border-t border-[#FAF7F2]/10"
+                className="pt-2"
               >
                 {onOpenBooking ? (
                   <button
