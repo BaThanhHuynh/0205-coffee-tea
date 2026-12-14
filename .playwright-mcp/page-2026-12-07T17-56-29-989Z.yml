@@ -17,7 +17,7 @@
             - /url: /menu
           - button "Đặt Bàn" [ref=e14] [cursor=pointer]
     - main [ref=e15]:
-      - heading "Phin Đậm Đà, Trà Thơm & Đặc Sản Bản Địa" [level=1] [ref=e18]:
+      - heading "Phin Đậm Đà, Trà Thơm & Đặc Sản Bản Địa & Đặc Sản Bản Địa" [level=1] [ref=e18]:
         - generic [aria-hidden] [ref=e19]:
           - generic [ref=e20]: Phin
           - generic [ref=e22]: Đậm
@@ -158,14 +158,14 @@
                   - generic: "0205"
                   - generic: One piece
           - navigation "Chọn món nước nổi bật trong studio" [ref=e197]:
-            - button "/ Cà Phê Phin Phindi Hạnh Nhân" [ref=e198] [cursor=pointer]:
-              - generic [ref=e199]: / Cà Phê Phin
+            - button "/ Đặc trưng Phindi Hạnh Nhân" [ref=e198] [cursor=pointer]:
+              - generic [ref=e199]: / Đặc trưng
               - generic [ref=e200]: Phindi Hạnh Nhân
             - button "/ Nguyên Bản Phin Đen" [ref=e201] [cursor=pointer]:
               - generic [ref=e202]: / Nguyên Bản
               - generic [ref=e203]: Phin Đen
-            - button "/ Đặc Trưng 0205 Phin Đen Sữa" [ref=e204] [cursor=pointer]:
-              - generic [ref=e205]: / Đặc Trưng 0205
+            - button "/ Đặc trưng Phin Đen Sữa" [ref=e204] [cursor=pointer]:
+              - generic [ref=e205]: / Đặc trưng
               - generic [ref=e206]: Phin Đen Sữa
             - button "/ Trà Vinh Trà Sen Ngọc Diệp" [ref=e207] [cursor=pointer]:
               - generic [ref=e208]: / Trà Vinh
@@ -180,7 +180,7 @@
         - generic [ref=e219]:
           - generic [ref=e220]:
             - generic [ref=e221]:
-              - heading "CÀ PHÊ PHIN" [level=2] [ref=e222]
+              - heading "Đặc trưng" [level=2] [ref=e222]
               - generic [ref=e223]: 06 Món
             - generic [ref=e224]:
               - button "/ Bán chạy nhất 35.000₫ Phin Sữa Đá Cốt phin rang mộc • Sữa đặc ủ lạnh • Đá tinh khiết. Đậm vị cacao nướng, ngọt dịu kéo dài, chuẩn gu sáng của hai đứa(360 ml)" [ref=e225] [cursor=pointer]:
@@ -219,23 +219,23 @@
                   - paragraph [ref=e255]:
                     - text: Cốt phin nguyên bản • Pha nóng hoặc đá đập. Hương sô-cô-la đen, hậu vị sạch và tỉnh táo trọn buổi
                     - generic [ref=e256]: (280 ml)
-              - button "/ Thân quen 32.000₫ Phindi Hạnh Nhân Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu cà phê phin êm dịu(320 ml)" [ref=e257] [cursor=pointer]:
+              - button "/ Thân quen 32.000₫ Phindi Hạnh Nhân Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu Đặc trưng êm dịu(320 ml)" [ref=e257] [cursor=pointer]:
                 - generic [ref=e258]:
                   - generic [ref=e259]:
                     - generic [ref=e260]: / Thân quen
                     - generic [ref=e261]: 32.000₫
                   - heading "Phindi Hạnh Nhân" [level=3] [ref=e262]
                   - paragraph [ref=e263]:
-                    - text: Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu cà phê phin êm dịu
+                    - text: Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu Đặc trưng êm dịu
                     - generic [ref=e264]: (320 ml)
-              - button "/ Đặc biệt 42.000₫ Phin Kem Muối | Dẻo Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của cà phê phin(360 ml)" [ref=e265] [cursor=pointer]:
+              - button "/ Đặc biệt 42.000₫ Phin Kem Muối | Dẻo Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của Đặc trưng(360 ml)" [ref=e265] [cursor=pointer]:
                 - generic [ref=e266]:
                   - generic [ref=e267]:
                     - generic [ref=e268]: / Đặc biệt
                     - generic [ref=e269]: 42.000₫
                   - heading "Phin Kem Muối | Dẻo" [level=3] [ref=e270]
                   - paragraph [ref=e271]:
-                    - text: Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của cà phê phin
+                    - text: Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của Đặc trưng
                     - generic [ref=e272]: (360 ml)
           - generic [ref=e273]:
             - generic [ref=e274]:
@@ -357,7 +357,7 @@
                     - generic [ref=e378]: (450 ml)
         - complementary [ref=e379]:
           - navigation "Điều hướng nhóm thức uống" [ref=e381]:
-            - button "CÀ PHÊ PHIN" [ref=e382] [cursor=pointer]
+            - button "Đặc trưng" [ref=e382] [cursor=pointer]
             - button "TRÀ THANH NHIỆT" [ref=e385] [cursor=pointer]
             - button "ĐẶC TRƯNG & KHÁC" [ref=e388] [cursor=pointer]
           - generic:

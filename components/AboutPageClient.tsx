@@ -151,7 +151,7 @@ export default function AboutPageClient({
           <div className="max-w-[1520px] mx-auto px-5 sm:px-8 md:px-10 lg:px-12">
             <div className="max-w-[980px] space-y-4">
               <WordRevealHeading
-                text="0205 – Từ Một Ước Mơ Nhỏ Đến Một Góc Cà Phê Phin 0205"
+                text="0205 – Từ Một Ước Mơ Nhỏ Đến Một Góc Đặc trưng 0205"
                 className="font-editorial font-bold italic text-4xl sm:text-5xl lg:text-6xl leading-[1.12] text-[#24160F]"
               />
 

@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "0205 Coffee & Tea",
   description:
-    "Hành trình của hai đứa sinh viên từ Tây Ninh và Trà Vinh mở nên góc cà phê phin và trà thanh nhiệt 0205. Chuyên cà phê phin truyền thống, các biến thể từ phin cùng trà thảo mộc dịu mát.",
+    "Hành trình của hai đứa sinh viên từ Tây Ninh và Trà Vinh mở nên góc Đặc trưng và trà thanh nhiệt 0205. Chuyên Đặc trưng truyền thống, các biến thể từ phin cùng trà thảo mộc dịu mát.",
   alternates: {
     canonical: "/",
   },
@@ -45,11 +45,11 @@ export const metadata: Metadata = {
     siteName: "0205 Coffee & Tea",
     title: "0205 Coffee & Tea",
     description:
-      "Hành trình của hai đứa sinh viên từ Tây Ninh và Trà Vinh mở nên góc cà phê phin và trà thanh nhiệt 0205.",
+      "Hành trình của hai đứa sinh viên từ Tây Ninh và Trà Vinh mở nên góc Đặc trưng và trà thanh nhiệt 0205.",
     images: [
       {
         url: "/assets/images/brand/hero-phin-bg.webp",
-        alt: "0205 Coffee & Tea — Cà Phê Phin & Trà Thanh Nhiệt",
+        alt: "0205 Coffee & Tea — Đặc trưng & Trà Thanh Nhiệt",
       },
     ],
   },
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "0205 Coffee & Tea",
     description:
-      "Hành trình của hai đứa sinh viên từ Tây Ninh và Trà Vinh mở nên góc cà phê phin và trà thanh nhiệt 0205.",
+      "Hành trình của hai đứa sinh viên từ Tây Ninh và Trà Vinh mở nên góc Đặc trưng và trà thanh nhiệt 0205.",
     images: ["/assets/images/brand/hero-phin-bg.webp"],
   },
 };

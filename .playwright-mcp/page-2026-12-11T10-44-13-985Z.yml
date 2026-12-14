@@ -17,7 +17,7 @@
             - /url: /menu
           - button "Đặt Bàn" [ref=e20] [cursor=pointer]
     - main [ref=e21]:
-      - heading "Phin Đậm Đà, Trà Thơm & Đặc Sản Bản Địa" [level=1] [ref=e24]:
+      - heading "Phin Đậm Đà, Trà Thơm & Đặc Sản Bản Địa & Đặc Sản Bản Địa" [level=1] [ref=e24]:
         - generic [aria-hidden] [ref=e25]:
           - generic [ref=e26]: Phin
           - generic [ref=e28]: Đậm
@@ -54,31 +54,31 @@
         - generic [ref=e183]:
           - heading "MÓN NƯỚC NỔI BẬT" [level=2] [ref=e186]
           - generic [ref=e188]:
-            - img "Phin Sữa — Cà Phê Phin Đen Sữa 0205 đậm đà, béo ngậy, thơm lừng"
+            - img "Phin Sữa — Đặc trưng Đen Sữa 0205 đậm đà, béo ngậy, thơm lừng"
           - navigation "Chọn món nước nổi bật trong studio" [ref=e190]:
-            - button "/ Cà Phê Phin Phindi Hạnh Nhân" [ref=e191] [cursor=pointer]:
-              - generic [ref=e192]: / Cà Phê Phin
+            - button "/ Đặc trưng Phindi Hạnh Nhân" [ref=e191] [cursor=pointer]:
+              - generic [ref=e192]: / Đặc trưng
               - generic [ref=e193]: Phindi Hạnh Nhân
             - button "/ Nguyên Bản Phin Đen" [ref=e194] [cursor=pointer]:
               - generic [ref=e195]: / Nguyên Bản
               - generic [ref=e196]: Phin Đen
-            - button "/ Đặc Trưng 0205 Phin Đen Sữa" [pressed] [ref=e197] [cursor=pointer]:
-              - generic [ref=e198]: / Đặc Trưng 0205
+            - button "/ Đặc trưng Phin Đen Sữa" [pressed] [ref=e197] [cursor=pointer]:
+              - generic [ref=e198]: / Đặc trưng
               - generic [ref=e199]: Phin Đen Sữa
-            - button "/ Trà Lạnh • 0205 Trà Sen Vàng Kem Muối" [ref=e200] [cursor=pointer]:
-              - generic [ref=e201]: / Trà Lạnh • 0205
+            - button "/ Trà Lạnh Trà Sen Vàng Kem Muối" [ref=e200] [cursor=pointer]:
+              - generic [ref=e201]: / Trà Lạnh
               - generic [ref=e202]: Trà Sen Vàng Kem Muối
-            - button "/ Trà Lạnh • Tây Ninh Lục Trà Mãng Cầu" [ref=e203] [cursor=pointer]:
-              - generic [ref=e204]: / Trà Lạnh • Tây Ninh
+            - button "/ Trà Lạnh Lục Trà Mãng Cầu" [ref=e203] [cursor=pointer]:
+              - generic [ref=e204]: / Trà Lạnh
               - generic [ref=e205]: Lục Trà Mãng Cầu
-            - button "/ Trà Nóng • 0205 Trà Bạc Hà Mật Ong" [ref=e206] [cursor=pointer]:
-              - generic [ref=e207]: / Trà Nóng • 0205
+            - button "/ Trà nóng Trà Bạc Hà Mật Ong" [ref=e206] [cursor=pointer]:
+              - generic [ref=e207]: / Trà nóng
               - generic [ref=e208]: Trà Bạc Hà Mật Ong
       - generic [ref=e211]:
         - generic [ref=e212]:
           - generic [ref=e213]:
             - generic [ref=e214]:
-              - heading "CÀ PHÊ PHIN" [level=2] [ref=e215]
+              - heading "Đặc trưng" [level=2] [ref=e215]
               - generic [ref=e216]: 06 Món
             - generic [ref=e217]:
               - button "/ Bán chạy nhất 35.000₫ Phin Sữa Đá Cốt phin rang mộc • Sữa đặc ủ lạnh • Đá tinh khiết. Đậm vị cacao nướng, ngọt dịu kéo dài, chuẩn gu sáng của hai đứa(360 ml)" [ref=e218] [cursor=pointer]:
@@ -117,23 +117,23 @@
                   - paragraph [ref=e248]:
                     - text: Cốt phin nguyên bản • Pha nóng hoặc đá đập. Hương sô-cô-la đen, hậu vị sạch và tỉnh táo trọn buổi
                     - generic [ref=e249]: (280 ml)
-              - button "/ Thân quen 32.000₫ Phindi Hạnh Nhân Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu cà phê phin êm dịu(320 ml)" [ref=e250] [cursor=pointer]:
+              - button "/ Thân quen 32.000₫ Phindi Hạnh Nhân Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu Đặc trưng êm dịu(320 ml)" [ref=e250] [cursor=pointer]:
                 - generic [ref=e251]:
                   - generic [ref=e252]:
                     - generic [ref=e253]: / Thân quen
                     - generic [ref=e254]: 32.000₫
                   - heading "Phindi Hạnh Nhân" [level=3] [ref=e255]
                   - paragraph [ref=e256]:
-                    - text: Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu cà phê phin êm dịu
+                    - text: Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu Đặc trưng êm dịu
                     - generic [ref=e257]: (320 ml)
-              - button "/ Đặc biệt 42.000₫ Phin Kem Muối | Dẻo Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của cà phê phin(360 ml)" [ref=e258] [cursor=pointer]:
+              - button "/ Đặc biệt 42.000₫ Phin Kem Muối | Dẻo Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của Đặc trưng(360 ml)" [ref=e258] [cursor=pointer]:
                 - generic [ref=e259]:
                   - generic [ref=e260]:
                     - generic [ref=e261]: / Đặc biệt
                     - generic [ref=e262]: 42.000₫
                   - heading "Phin Kem Muối | Dẻo" [level=3] [ref=e263]
                   - paragraph [ref=e264]:
-                    - text: Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của cà phê phin
+                    - text: Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của Đặc trưng
                     - generic [ref=e265]: (360 ml)
           - generic [ref=e266]:
             - generic [ref=e267]:
@@ -325,7 +325,7 @@
                         - generic [ref=e436]: (450 ml)
         - complementary [ref=e437]:
           - navigation "Điều hướng nhóm thức uống" [ref=e439]:
-            - button "CÀ PHÊ PHIN" [ref=e440] [cursor=pointer]
+            - button "Đặc trưng" [ref=e440] [cursor=pointer]
             - button "TRÀ THANH NHIỆT" [ref=e443] [cursor=pointer]
             - button "ĐẶC TRƯNG & KHÁC" [ref=e446] [cursor=pointer]
     - contentinfo [ref=e449]:

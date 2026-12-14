@@ -33,8 +33,8 @@ const MENU_SECTIONS: MenuSectionConfig[] = [
   {
     id: "coffee",
     anchorId: "menu-coffee",
-    title: "CÀ PHÊ PHIN",
-    browseLabel: "CÀ PHÊ PHIN",
+    title: "Đặc trưng",
+    browseLabel: "Đặc trưng",
     accent: "#B57F4A",
     items: PHIN_MENU,
   },
@@ -113,7 +113,9 @@ export default function MenuPageClient() {
     const urls = new Set<string>();
     allItems.forEach((item) => {
       if (item.previewImage) urls.add(item.previewImage);
-      item.previewVariants?.forEach((variant) => urls.add(variant.previewImage));
+      item.previewVariants?.forEach((variant) => {
+        if (variant.previewImage) urls.add(variant.previewImage);
+      });
     });
     urls.forEach((src) => {
       const img = new window.Image();
@@ -401,7 +403,7 @@ export default function MenuPageClient() {
             {activeVariant && item.rotatingNamePrefix && item.previewVariants ? (
               <>
                 <span className="sr-only">{item.name}</span>
-                <span aria-hidden="true" className="inline-flex items-center gap-x-1.5">
+                <span aria-hidden="true" className="inline-flex flex-wrap items-center gap-x-1.5">
                   <span>{item.rotatingNamePrefix}</span>
                   <span className="relative inline-block overflow-hidden -my-0.5 leading-snug">
                     {/* Invisible sizer lấy chiều rộng lớn nhất trong các vị để không bị giật layout */}
@@ -482,11 +484,12 @@ export default function MenuPageClient() {
 
       <main className="relative z-10 flex-1">
         {/* Top Page Intro Header (moved to very top above cup parade) */}
-        <section className="relative pt-24 sm:pt-28 pb-8 sm:pb-10">
-          <div className="max-w-[1520px] mx-auto px-5 sm:px-8 md:px-10 lg:px-12">
+        <section className="relative pt-24 sm:pt-28 pb-4 sm:pb-5 overflow-x-clip">
+          <div className="w-full px-4 sm:px-6 lg:px-8">
             <WordRevealHeading
               text="Phin Đậm Đà, Trà Thơm & Đặc Sản Bản Địa"
-              className="font-editorial font-bold italic text-4xl sm:text-5xl leading-[1.1] text-[#24160F] max-w-[26ch]"
+              spread
+              className="menu-hero-heading font-editorial font-bold uppercase italic text-[#24160F] text-balance"
             />
           </div>
         </section>

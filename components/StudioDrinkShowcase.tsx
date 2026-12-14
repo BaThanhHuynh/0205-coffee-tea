@@ -15,7 +15,7 @@ interface StudioDrinkEntry {
 
 const STUDIO_DRINKS: StudioDrinkEntry[] = [
   {
-    region: "Cà Phê Phin",
+    region: "Đặc trưng",
     shortName: "Phindi Hạnh Nhân",
     item: PHIN_MENU[4], // phin-den-duong-nau
     bannerImage: "/assets/images/menu/banner-phindi-hanh-nhan.webp",
@@ -29,20 +29,20 @@ const STUDIO_DRINKS: StudioDrinkEntry[] = [
     item: PHIN_MENU[3], // phin-den-khong-duong
     bannerImage: "/assets/images/menu/banner-phin-den.webp",
     bannerAlt:
-      "Cà Phê Phin Đen 0205 — Pha phin truyền thống, 100% Robusta đậm đà, mát lạnh sảng khoái",
+      "Đặc trưng Đen 0205 — Pha phin truyền thống, 100% Robusta đậm đà, mát lạnh sảng khoái",
     spotlightPosition: "40% 52%",
   },
   {
-    region: "Đặc Trưng 0205",
+    region: "Đặc trưng",
     shortName: "Phin Đen Sữa",
     item: PHIN_MENU[0], // phin-sua-da
     bannerImage: "/assets/images/menu/banner-phin-den-sua.webp",
     bannerAlt:
-      "Phin Sữa — Cà Phê Phin Đen Sữa 0205 đậm đà, béo ngậy, thơm lừng",
+      "Phin Sữa — Đặc trưng Đen Sữa 0205 đậm đà, béo ngậy, thơm lừng",
     spotlightPosition: "50% 52%",
   },
   {
-    region: "Trà Lạnh • 0205",
+    region: "Trà Lạnh",
     shortName: "Trà Sen Vàng Kem Muối",
     item: TEA_MENU[1], // tra-sen-vang-kem-muoi
     bannerImage: "/assets/images/menu/banner-tra-sen-vang.webp",
@@ -51,7 +51,7 @@ const STUDIO_DRINKS: StudioDrinkEntry[] = [
     spotlightPosition: "50% 52%",
   },
   {
-    region: "Trà Lạnh • Tây Ninh",
+    region: "Trà Lạnh",
     shortName: "Lục Trà Mãng Cầu",
     item: TEA_MENU[3], // luc-tra-mang-cau
     bannerImage: "/assets/images/menu/banner-luc-tra-mang-cau.webp",
@@ -60,13 +60,22 @@ const STUDIO_DRINKS: StudioDrinkEntry[] = [
     spotlightPosition: "50% 52%",
   },
   {
-    region: "Trà Nóng • 0205",
+    region: "Trà nóng",
     shortName: "Trà Bạc Hà Mật Ong",
     item: TEA_MENU[5], // tra-bac-ha-mat-ong
     bannerImage: "/assets/images/menu/banner-tra-bac-ha-mat-ong.webp",
     bannerAlt:
       "Trà Bạc Hà Mật Ong 0205 — Lá bạc hà tươi hãm nóng, mật ong rừng thanh dịu",
     spotlightPosition: "50% 54%",
+  },
+  {
+    region: "Trà nóng",
+    shortName: "Trà Lê Đường Phèn & Kỷ Tử",
+    item: TEA_MENU[7], // tra-le-duong-phen-ky-tu
+    bannerImage: "/assets/images/menu/menu-tra-le-duong-phen-ky-tu.webp",
+    bannerAlt:
+      "Trà Lê Đường Phèn & Kỷ Tử 0205 — Lê tươi hầm chậm, đường phèn thanh dịu, kỷ tử đỏ dưỡng lành",
+    spotlightPosition: "50% 58%",
   },
 ];
 
@@ -162,7 +171,7 @@ export default function StudioDrinkShowcase() {
           </motion.div>
         </div>
 
-        {/* RIGHT: Desktop 6-Drink List + Mobile Active Title & Pagination Dots */}
+        {/* RIGHT: Desktop 7-Drink List + Mobile Active Title & Pagination Dots */}
         <div className="lg:self-center flex flex-col justify-center">
           {/* Mobile / Tablet Compact Carousel Label + Dots */}
           <div
@@ -232,7 +241,7 @@ export default function StudioDrinkShowcase() {
             </div>
           </div>
 
-          {/* Desktop Interactive 6-Drink Selector List */}
+          {/* Desktop Interactive 7-Drink Selector List */}
           <nav
             aria-label="Chọn món nước nổi bật trong studio"
             className="hidden lg:block lg:w-fit lg:ml-auto space-y-2.5 xl:space-y-3"
@@ -251,16 +260,16 @@ export default function StudioDrinkShowcase() {
                 >
                   <span
                     className={`block text-xs italic tracking-[0.06em] transition-opacity text-white drop-shadow-[0_1px_8px_rgba(0,0,0,0.8)] ${isSelected
-                        ? "font-semibold opacity-100"
-                        : "opacity-90 group-hover:opacity-100"
+                      ? "font-semibold opacity-100"
+                      : "opacity-90 group-hover:opacity-100"
                       }`}
                   >
                     / {entry.region}
                   </span>
                   <span
                     className={`relative inline-block font-sans font-bold text-[17px] xl:text-[18px] leading-snug pb-1 transition-opacity text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)] ${isSelected
-                        ? "opacity-100"
-                        : "opacity-90 group-hover:opacity-100"
+                      ? "opacity-100"
+                      : "opacity-90 group-hover:opacity-100"
                       }`}
                   >
                     {entry.shortName}

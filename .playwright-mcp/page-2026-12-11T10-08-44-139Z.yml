@@ -96,7 +96,7 @@
           - /url: /menu
       - generic [ref=e94]:
         - heading "KHÁC" [level=2] [ref=e95]
-        - paragraph [ref=e96]: Không dừng lại ở cà phê phin và trà thanh nhiệt, 0205 còn ấp ủ những thức uống đặc trưng mang đậm dấu ấn Tây Ninh và Trà Vinh từ hương dừa sáp béo thơm, thốt nốt ngọt dịu đến mãng cầu núi Bà thanh mát.
+        - paragraph [ref=e96]: Không dừng lại ở Đặc trưng và trà thanh nhiệt, 0205 còn ấp ủ những thức uống đặc trưng mang đậm dấu ấn Tây Ninh và Trà Vinh từ hương dừa sáp béo thơm, thốt nốt ngọt dịu đến mãng cầu núi Bà thanh mát.
         - link "MENU" [ref=e98] [cursor=pointer]:
           - /url: /menu
       - region "Bản đồ chỉ đường 0205 Coffee & Tea" [ref=e104]:

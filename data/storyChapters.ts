@@ -70,7 +70,7 @@ export interface StoryChapter {
 
 export interface MenuPreviewVariant {
   label: string;
-  previewImage: string;
+  previewImage?: string;
 }
 
 export interface PhinMenuItem {
@@ -135,7 +135,7 @@ export const STORY_CHAPTERS: StoryChapter[] = [
     indexLabel: "05",
     eyebrow: "05 / MENU",
     title: "Mời Bạn Chạm Vị Hai Miền",
-    copy: "Từ cà phê phin rang mộc giữ trọn độ đậm đà qua các dòng phin sữa đá, bạc xỉu, sữa tươi, đen không đường đến những ly trà thanh nhiệt dịu mát — hoa cúc, sen Trà Vinh, atiso đỏ, bí đao lá dứa và thảo mộc nhẹ bụng.",
+    copy: "Từ Đặc trưng rang mộc giữ trọn độ đậm đà qua các dòng phin sữa đá, bạc xỉu, sữa tươi, đen không đường đến những ly trà thanh nhiệt dịu mát — hoa cúc, sen Trà Vinh, atiso đỏ, bí đao lá dứa và thảo mộc nhẹ bụng.",
   },
 ];
 
@@ -386,7 +386,7 @@ export const PHIN_MENU: PhinMenuItem[] = [
     id: "phin-den-duong-nau",
     name: "Phindi Hạnh Nhân",
     subtitle: "Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi",
-    notes: "Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu cà phê phin êm dịu",
+    notes: "Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu Đặc trưng êm dịu",
     price: "32.000₫",
     volume: "320 ml",
     badge: "Thân quen",
@@ -404,7 +404,7 @@ export const PHIN_MENU: PhinMenuItem[] = [
     id: "phin-kem-muoi",
     name: "Phin Kem Muối | Dẻo",
     subtitle: "Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng",
-    notes: "Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của cà phê phin",
+    notes: "Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của Đặc trưng",
     price: "42.000₫",
     volume: "360 ml",
     badge: "Đặc biệt",
@@ -694,6 +694,22 @@ export const OTHER_MENU: PhinMenuItem[] = [
     price: "28.000₫",
     volume: "1 phần",
     badge: "Ăn vặt • Tây Ninh",
+    previewImage: "/assets/images/menu/menu-banh-trang-cham-me.webp",
+    rotatingNamePrefix: "Bánh Tráng Tây Ninh",
+    previewVariants: [
+      {
+        label: "Chấm Me",
+        previewImage: "/assets/images/menu/menu-banh-trang-cham-me.webp",
+      },
+      {
+        label: "Cuốn Bơ",
+        previewImage: "/assets/images/menu/menu-banh-trang-cuon-bo.webp",
+      },
+      {
+        label: "Trộn muối hành phi",
+        previewImage: "/assets/images/menu/menu-banh-trang-tron-muoi-hanh-phi.webp",
+      },
+    ],
     palette: {
       topColor: "#F3D3A6",
       midColor: "#D89A5B",
@@ -714,6 +730,7 @@ export const OTHER_MENU: PhinMenuItem[] = [
     price: "35.000₫",
     volume: "1 phần",
     badge: "Đặc sản • Trà Vinh",
+    previewImage: "/assets/images/menu/menu-banh-tet-tra-cuon.webp",
     palette: {
       topColor: "#8DB074",
       midColor: "#5C7D49",

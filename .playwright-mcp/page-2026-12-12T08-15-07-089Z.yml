@@ -8,7 +8,7 @@
             - generic [ref=f1e13]: COFFEE & TEA
         - button "Mở menu" [ref=f1e15] [cursor=pointer]
     - main [ref=f1e17]:
-      - heading "Phin Đậm Đà, Trà Thơm & Đặc Sản Bản Địa" [level=1] [ref=f1e20]:
+      - heading "Phin Đậm Đà, Trà Thơm & Đặc Sản Bản Địa & Đặc Sản Bản Địa" [level=1] [ref=f1e20]:
         - generic [aria-hidden] [ref=f1e21]:
           - generic [ref=f1e22]: Phin
           - generic [ref=f1e24]: Đậm
@@ -47,10 +47,10 @@
             - generic [ref=f1e183]: MÓN NƯỚC
             - generic [ref=f1e184]: NỔI BẬT
           - generic [ref=f1e186]:
-            - img "Phin Sữa — Cà Phê Phin Đen Sữa 0205 đậm đà, béo ngậy, thơm lừng"
+            - img "Phin Sữa — Đặc trưng Đen Sữa 0205 đậm đà, béo ngậy, thơm lừng"
           - generic [ref=f1e188]:
             - generic [ref=f1e189]:
-              - generic [ref=f1e190]: / Đặc Trưng 0205
+              - generic [ref=f1e190]: / Đặc trưng
               - generic [ref=f1e191]: Phin Đen Sữa
             - group "Chọn món nước nổi bật trong studio" [ref=f1e192]:
               - button "Phindi Hạnh Nhân" [ref=f1e193] [cursor=pointer]
@@ -60,12 +60,12 @@
               - button "Lục Trà Mãng Cầu" [ref=f1e202] [cursor=pointer]
               - button "Trà Bạc Hà Mật Ong" [ref=f1e204] [cursor=pointer]
       - generic [ref=f1e207]:
-        - button "CÀ PHÊ PHIN" [ref=f1e210] [cursor=pointer]
+        - button "Đặc trưng" [ref=f1e210] [cursor=pointer]
         - generic [ref=f1e214]:
           - generic [ref=f1e215]:
             - generic [ref=f1e216]:
               - generic [ref=f1e217]:
-                - heading "CÀ PHÊ PHIN" [level=2] [ref=f1e218]
+                - heading "Đặc trưng" [level=2] [ref=f1e218]
                 - generic [ref=f1e219]: 06 Món
               - generic [ref=f1e221]:
                 - button "/ Bán chạy nhất 35.000₫ Phin Sữa Đá" [ref=f1e222] [cursor=pointer]:

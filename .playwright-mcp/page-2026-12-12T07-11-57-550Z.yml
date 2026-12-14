@@ -17,7 +17,7 @@
             - /url: /menu
           - button "Đặt Bàn" [ref=e20] [cursor=pointer]
     - main [ref=e21]:
-      - heading "Phin Đậm Đà, Trà Thơm & Đặc Sản Bản Địa" [level=1] [ref=e24]:
+      - heading "Phin Đậm Đà, Trà Thơm & Đặc Sản Bản Địa & Đặc Sản Bản Địa" [level=1] [ref=e24]:
         - generic [aria-hidden] [ref=e25]:
           - generic [ref=e26]: Phin
           - generic [ref=e28]: Đậm
@@ -56,31 +56,31 @@
             - generic [ref=e187]: MÓN NƯỚC
             - generic [ref=e188]: NỔI BẬT
           - generic [ref=e190]:
-            - img "Phin Sữa — Cà Phê Phin Đen Sữa 0205 đậm đà, béo ngậy, thơm lừng"
+            - img "Phin Sữa — Đặc trưng Đen Sữa 0205 đậm đà, béo ngậy, thơm lừng"
           - navigation "Chọn món nước nổi bật trong studio" [ref=e192]:
-            - button "/ Cà Phê Phin Phindi Hạnh Nhân" [ref=e193] [cursor=pointer]:
-              - generic [ref=e194]: / Cà Phê Phin
+            - button "/ Đặc trưng Phindi Hạnh Nhân" [ref=e193] [cursor=pointer]:
+              - generic [ref=e194]: / Đặc trưng
               - generic [ref=e195]: Phindi Hạnh Nhân
             - button "/ Nguyên Bản Phin Đen" [ref=e196] [cursor=pointer]:
               - generic [ref=e197]: / Nguyên Bản
               - generic [ref=e198]: Phin Đen
-            - button "/ Đặc Trưng 0205 Phin Đen Sữa" [pressed] [ref=e199] [cursor=pointer]:
-              - generic [ref=e200]: / Đặc Trưng 0205
+            - button "/ Đặc trưng Phin Đen Sữa" [pressed] [ref=e199] [cursor=pointer]:
+              - generic [ref=e200]: / Đặc trưng
               - generic [ref=e201]: Phin Đen Sữa
-            - button "/ Trà Lạnh • 0205 Trà Sen Vàng Kem Muối" [ref=e202] [cursor=pointer]:
-              - generic [ref=e203]: / Trà Lạnh • 0205
+            - button "/ Trà Lạnh Trà Sen Vàng Kem Muối" [ref=e202] [cursor=pointer]:
+              - generic [ref=e203]: / Trà Lạnh
               - generic [ref=e204]: Trà Sen Vàng Kem Muối
-            - button "/ Trà Lạnh • Tây Ninh Lục Trà Mãng Cầu" [ref=e205] [cursor=pointer]:
-              - generic [ref=e206]: / Trà Lạnh • Tây Ninh
+            - button "/ Trà Lạnh Lục Trà Mãng Cầu" [ref=e205] [cursor=pointer]:
+              - generic [ref=e206]: / Trà Lạnh
               - generic [ref=e207]: Lục Trà Mãng Cầu
-            - button "/ Trà Nóng • 0205 Trà Bạc Hà Mật Ong" [ref=e208] [cursor=pointer]:
-              - generic [ref=e209]: / Trà Nóng • 0205
+            - button "/ Trà nóng Trà Bạc Hà Mật Ong" [ref=e208] [cursor=pointer]:
+              - generic [ref=e209]: / Trà nóng
               - generic [ref=e210]: Trà Bạc Hà Mật Ong
       - generic [ref=e213]:
         - generic [ref=e214]:
           - generic [ref=e215]:
             - generic [ref=e216]:
-              - heading "CÀ PHÊ PHIN" [level=2] [ref=e217]
+              - heading "Đặc trưng" [level=2] [ref=e217]
               - generic [ref=e218]: 06 Món
             - generic [ref=e219]:
               - button "/ Bán chạy nhất 35.000₫ Phin Sữa Đá Cốt phin rang mộc • Sữa đặc ủ lạnh • Đá tinh khiết. Đậm vị cacao nướng, ngọt dịu kéo dài, chuẩn gu sáng của hai đứa(360 ml)" [ref=e220] [cursor=pointer]:
@@ -119,23 +119,23 @@
                   - paragraph [ref=e250]:
                     - text: Cốt phin nguyên bản • Pha nóng hoặc đá đập. Hương sô-cô-la đen, hậu vị sạch và tỉnh táo trọn buổi
                     - generic [ref=e251]: (280 ml)
-              - button "/ Thân quen 32.000₫ Phindi Hạnh Nhân Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu cà phê phin êm dịu(320 ml)" [ref=e252] [cursor=pointer]:
+              - button "/ Thân quen 32.000₫ Phindi Hạnh Nhân Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu Đặc trưng êm dịu(320 ml)" [ref=e252] [cursor=pointer]:
                 - generic [ref=e253]:
                   - generic [ref=e254]:
                     - generic [ref=e255]: / Thân quen
                     - generic [ref=e256]: 32.000₫
                   - heading "Phindi Hạnh Nhân" [level=3] [ref=e257]
                   - paragraph [ref=e258]:
-                    - text: Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu cà phê phin êm dịu
+                    - text: Cốt phin rang mộc • Sữa tươi • Syrup hạnh nhân & hạnh nhân rang bùi. Béo nhẹ hương hạnh nhân rang, hòa quyện cùng hậu Đặc trưng êm dịu
                     - generic [ref=e259]: (320 ml)
-              - button "/ Đặc biệt 42.000₫ Phin Kem Muối | Dẻo Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của cà phê phin(360 ml)" [ref=e260] [cursor=pointer]:
+              - button "/ Đặc biệt 42.000₫ Phin Kem Muối | Dẻo Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của Đặc trưng(360 ml)" [ref=e260] [cursor=pointer]:
                 - generic [ref=e261]:
                   - generic [ref=e262]:
                     - generic [ref=e263]: / Đặc biệt
                     - generic [ref=e264]: 42.000₫
                   - heading "Phin Kem Muối | Dẻo" [level=3] [ref=e265]
                   - paragraph [ref=e266]:
-                    - text: Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của cà phê phin
+                    - text: Cốt phin đậm • Lớp kem phô mai muối biển đánh tay mỗi sáng. Mặn nhẹ đầu môi, hòa quyện vị đắng bùi của Đặc trưng
                     - generic [ref=e267]: (360 ml)
           - generic [ref=e268]:
             - generic [ref=e269]:
@@ -328,7 +328,7 @@
         - complementary [ref=e439]:
           - generic [ref=e440]:
             - navigation "Điều hướng nhóm thức uống" [ref=e442]:
-              - button "CÀ PHÊ PHIN" [ref=e443] [cursor=pointer]
+              - button "Đặc trưng" [ref=e443] [cursor=pointer]
               - button "TRÀ THANH NHIỆT" [ref=e446] [cursor=pointer]
               - button "ĐẶC TRƯNG & KHÁC" [ref=e449] [cursor=pointer]
             - generic:

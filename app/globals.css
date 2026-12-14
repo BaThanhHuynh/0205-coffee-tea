@@ -133,3 +133,34 @@ body,
     animation: none;
   }
 }
+
+.menu-hero-heading {
+  width: 100%;
+  font-family: var(--font-display), Georgia, serif;
+  font-weight: 700;
+  font-style: italic;
+  text-transform: uppercase;
+  font-size: clamp(32px, 6.6vw, 56px);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+}
+
+@media (min-width: 1024px) {
+  .menu-hero-heading {
+    font-size: clamp(38px, 4.25vw, 90px);
+    line-height: 1.06;
+    letter-spacing: -0.02em;
+  }
+
+  .menu-hero-heading-spread {
+    display: flex;
+    width: 100%;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.16em;
+  }
+
+  .menu-hero-heading-spread > span {
+    flex-shrink: 0;
+  }
+}

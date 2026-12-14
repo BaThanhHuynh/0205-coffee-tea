@@ -286,7 +286,7 @@ export default function EditorialExperience() {
               </h2>
 
               <p className="text-sm sm:text-base leading-[1.75] text-[#3E281C]/90 font-normal max-w-[48ch]">
-                Không dừng lại ở cà phê phin và trà thanh nhiệt, 0205 còn ấp ủ
+                Không dừng lại ở Đặc trưng và trà thanh nhiệt, 0205 còn ấp ủ
                 những thức uống đặc trưng mang đậm dấu ấn Tây Ninh và Trà Vinh
                 từ hương dừa sáp béo thơm, thốt nốt ngọt dịu đến mãng cầu núi
                 Bà thanh mát.

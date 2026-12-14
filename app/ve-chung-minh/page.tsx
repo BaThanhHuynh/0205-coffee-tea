@@ -5,7 +5,7 @@ import AboutPageClient, {
 
 export const metadata = {
   title:
-    "Về Chúng Mình — 0205 – Từ Một Ước Mơ Nhỏ Đến Một Góc Cà Phê Phin 0205",
+    "Về Chúng Mình — 0205 – Từ Một Ước Mơ Nhỏ Đến Một Góc Đặc trưng 0205",
   description:
     "Câu chuyện khởi đầu của 0205 từ tình yêu cà phê của cô gái Tây Ninh, những chuyến xe chở ước mơ và dấu ấn năm sinh của hai vợ chồng.",
 };
@@ -18,7 +18,7 @@ const NOTEBOOK_ENTRIES: AboutNotebookEntry[] = [
     imageUrl: "/assets/images/about/story-01-tayninh-coffee.webp",
     imageAlt:
       "Ly cà phê sữa đá trên khay gỗ bên cạnh cuốn sách và hai ly trà ấm trên mặt bàn gỗ",
-    caption: "01 • Giấc mơ đầu tiên bên ly cà phê phin ấm áp",
+    caption: "01 • Giấc mơ đầu tiên bên ly Đặc trưng ấm áp",
     paragraphs: [
       "Mỗi câu chuyện đều có một khởi đầu. Với 0205, khởi đầu ấy đến từ tình yêu cà phê của một cô gái đến từ Tây Ninh và ước mơ về một góc nhỏ cà phê mang dấu ấn riêng của mình.",
     ],
@@ -68,7 +68,7 @@ const NOTEBOOK_ENTRIES: AboutNotebookEntry[] = [
     title: "Góc nhỏ thành hiện thực",
     imageUrl: "/assets/images/about/story-05-shop-born.webp",
     imageAlt:
-      "Góc quán cà phê phin 0205 ấm áp ánh đèn vàng với hai vợ chồng đứng quầy mỉm cười chào đón khách ghé thăm",
+      "Góc quán Đặc trưng 0205 ấm áp ánh đèn vàng với hai vợ chồng đứng quầy mỉm cười chào đón khách ghé thăm",
     caption: "05 • Góc cà phê mang tên chúng mình chính thức đón bạn",
     paragraphs: [
       "Và rồi, điều từng chỉ xuất hiện trong những câu chuyện ngày ấy đã trở thành hiện thực.",
