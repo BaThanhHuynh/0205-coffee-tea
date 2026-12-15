@@ -20,22 +20,59 @@
 # production
 /build
 
-# misc
-.DS_Store
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# env files & secrets (chỉ giữ lại .env.example làm mẫu)
+.env
+.env.*
+!.env.example
 *.pem
-
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# env files (can opt-in for committing if needed)
-.env*
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+*.secret
+*credentials*.json
+*service-account*.json
+.npmrc
 
 # vercel
 .vercel
 
-# typescript
-*.tsbuildinfo
-next-env.d.ts
+# playwright & test artifacts
+.playwright-mcp/
+playwright-report/
+test-results/
+
+# local ai / agent tooling
+.claude/settings.local.json
+.gemini/
+
+# debug logs & temp files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+tmp/
+temp/
+
+# os & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# raw unoptimized media assets (giữ lại ảnh/icon/video bản build trong public/assets/ và app/)
+/public/assets/images/raw/
+/public/assets/videos/raw/
